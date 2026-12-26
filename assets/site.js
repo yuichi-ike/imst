@@ -1,3 +1,32 @@
+// 配色の切替。選んだ配色はブラウザに残す。端末の設定と同じ配色に戻したら記録を消し、また端末に合わせる
+const root = document.documentElement;
+const systemDark = matchMedia('(prefers-color-scheme: dark)');
+const systemTheme = () => (systemDark.matches ? 'dark' : 'light');
+const themeButton = document.querySelector('.toggle-theme');
+function showTheme(theme) {
+  root.dataset.theme = theme;
+  if (themeButton) themeButton.textContent = theme === 'dark' ? 'ライトモードにする' : 'ダークモードにする';
+}
+function savedTheme() {
+  try { return localStorage.getItem('imst-theme'); } catch { return null; }
+}
+const syncTheme = () => showTheme(savedTheme() ?? systemTheme());
+if (themeButton) {
+  themeButton.hidden = false;
+  themeButton.addEventListener('click', () => {
+    const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    showTheme(theme);
+    try {
+      if (theme === systemTheme()) localStorage.removeItem('imst-theme');
+      else localStorage.setItem('imst-theme', theme);
+    } catch { /* 保存できないブラウザでは、そのページだけ切り替わる */ }
+  });
+}
+syncTheme();
+systemDark.addEventListener('change', syncTheme);
+addEventListener('storage', syncTheme);
+addEventListener('pageshow', (e) => { if (e.persisted) syncTheme(); });
+
 // リンク先が閉じた証明の中にあるときは、証明を開いてからそこへ移動する
 function reveal() {
   const id = decodeURIComponent(location.hash.slice(1));
