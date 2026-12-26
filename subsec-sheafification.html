@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.1.2 層の定義と層化 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details open><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details open><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html" aria-current="page"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-sheaf_cohomology.html">1 層と層係数コホモロジー</a> › <a href="section-sheaf.html">1.1 前層と層</a></p><div class="title-row"><h1 id="subsec:sheafification"><span class="num">1.1.2</span> 層の定義と層化</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>この小節では前層にさらに条件を加えて層を定義します．また前層から「一番近い層」を構成する層化という操作について説明します． </p>
+<h4 id="a0000000023">層</h4>
+<p> 前層は開部分集合上の函数空間を対応させる対応の類似でした．層はそのクラスの函数に属することが局所的な性質であるような函数空間の対応を抽象化したものです．すなわち，層は前層であって貼り合わせ条件と呼ばれるものを満たすもののことです． </p>
+<section class="env env-definition" id="a0000000024"><h4 class="env-head"><span class="env-label">定義 1.1.6</span><span class="env-title">層</span></h4><div class="env-body">
+<p> \(X\)上の前層\(F\)が<b class="bfseries">層</b>（sheaf）であるとは次の貼り合わせ条件を満たすことをいう．<br/>（貼り合わせ条件）：任意の開部分集合\(U\)と任意の\(U\)の開被覆\((U_i)_{i \in I}\)に対して，\(s_i \in F(U_i)\)<span class="nobr">（\(i \in I\)）</span>が与えられていて任意の\(i,j \in I\)に対して\(s_i|_{U_i \cap U_j}=s_j|_{U_i \cap U_j}\)を満たすならば，\(s \in F(U)\)が<b class="bfseries">一意的に</b>存在して任意の\(i \in I\)に対して\(s|_{U_i}=s_i\)を満たす．</p>
+</div></section>
+<p>テキストによっては貼り合わせ条件は</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(S1)</span><p>\(s \in F(U)\)が任意の\(i \in I\)に対して\(s|_{U_i}=0\)を満たすなら<span class="nobr">\(s=0\)．</span></p>
+</li>
+<li class="labeled"><span class="item-label">(S2)</span><p>すべての\(i \in I\)に対して\(s_i \in F(U_i)\)が与えられていて任意の\(i,j \in I\)に対して\(s_i|_{U_i \cap U_j}=s_j|_{U_i \cap U_j}\)を満たすならば，\(s \in F(U)\)が存在して任意の\(i \in I\)に対して\(s|_{U_i}=s_i\)を満たす．</p>
+</li>
+</ul>
+<p> と2つに分解されていることもあります．ちなみに\(U=\emptyset \)のとき空な添字集合からなる開被覆をとれば\(F(\emptyset )=0\)であることもわかります．上で見た前層の例たちが層になるかを見てみましょう． </p>
+<section class="env env-example" id="example:sheaves"><h4 class="env-head"><a class="env-label" href="#example:sheaves">例 1.1.7</a><span class="env-title">層の例・層にならない前層の例</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>零前層\(0\)は層になる．\(s_i\)たちとして\(0\)しかとれないからである．\(0\)を<b class="bfseries">零層</b>（zero sheaf）とも呼ぶ．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(M\)をアーベル群としたとき\(M\)に対応する定数前層は一般には層ではない．たとえば\(X=\{  0,1 \} \)に離散位相を入れて\(M=\mathbb {Z}\)とすれば，\(U=X\)と<span class="nobr">\(U_0=\{ 0\} \)，</span><span class="nobr">\(s_0=0\)，</span><span class="nobr">\(U_1=\{ 1\} \)，</span>\(s_1=1\)とすれば\(s_0|_{U_0 \cap U_1}=0=s_1|_{U_0 \cap U_1}\)だが\(X\)上の定数函数\(s\)で\(s|_{U_i}=s_i\)<span class="nobr">（\(i=0,1\)）</span>となるものはとれない．定数前層の代わりに\(M_X(U)=\{  f \colon U \to M \mid {f\text{は}U\text{上の局所定数函数}} \} \)とすれば\(M_X\)は層になることがわかる．\(M_X\)を\(M\)に対応する（\(M\)を茎に持つ）<b class="bfseries">定数層</b>（constant sheaf）と呼ぶ．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>\(x \in X\)に対してアーベル群\(M_x\)が定まっているときに\(F(U)=\prod _{x \in U} M_x\)として制限写像を単なる制限として定めた前層\(F\)は層である．</p>
+</li>
+<li class="labeled"><span class="item-label">(iv)</span><p>\(C^0_X\)は層である．局所的に連続な函数を貼り合わせて作った函数も連続だからである．</p>
+</li>
+<li class="labeled"><span class="item-label">(v)</span><p>\(X\)が\(C^\infty \)級多様体のとき，\(C^\infty _X\)は層である．\(C^\infty \)級であるという性質も局所的なものだからである．</p>
+</li>
+<li class="labeled"><span class="item-label">(vi)</span><p>\(X\)が\(\mathbb {C}\)内の領域のとき，\(\mathcal O_X\)および\(\mathcal{M}_X\)は層である．</p>
+</li>
+<li class="labeled"><span class="item-label">(vii)</span><p>\(X=\mathbb {R}^n\)のとき，\(L^1\)は層ではない．有界領域上の\(0\)でない定数函数はその上で可積分だが，貼り合わせて非有界領域上の定数函数を作ると可積分ではないからである．可積分函数の前層の代わりに\(L^1_{\mathrm{loc}}(U)=\{  f \colon U \to \mathbb {R}\mid {f\text{は}U\text{上局所可積分}} \} \)とすれば\(L^1_{\mathrm{loc}}\)は層になることがわかる．</p>
+</li>
+</ol>
+</div></section>
+<p>上の例で見たように層であるというのは，そこに属していることが局所的な条件であるということに対応します．つまり局所的なものを貼り合わせて大域的なものを作れるということをあらわしているのが層というものなのです． </p>
+<p>層は次のように開部分集合に制限できます． </p>
+<section class="env env-definition" id="a0000000025"><h4 class="env-head"><span class="env-label">定義 1.1.8</span><span class="env-title">層の開部分集合への制限</span></h4><div class="env-body">
+<p> \(F\)を\(X\)上の層として\(U\)を\(X\)の開部分集合とする．このとき，\(U\)内の開部分集合\(V\)に対して\(F(V)\)を対応させることにより\(U\)上の層が定まる．これを\(F|_U\)と書いて，層\(F\)の開部分集合\(U\)への<b class="bfseries">制限</b>（restriction）と呼ぶ．</p>
+</div></section>
+<p>層に対してすぐわかる大切な性質として次があります． </p>
+<section class="env env-lemma" id="lemma:sheaf_section_equal"><h4 class="env-head"><a class="env-label" href="#lemma:sheaf_section_equal">補題 1.1.9</a></h4><div class="env-body">
+<p> \(F\)を\(X\)上の層として\(U\)を\(X\)の開部分集合とする．\(s,t \in F(U)\)に対して\(s=t \Longleftrightarrow s_x =t_x\)<span class="nobr">（\(\forall x \in U\)）</span>である．</p>
+</div></section>
+<details class="proof" id="a0000000026"><summary>証明</summary><div class="proof-body">
+<p>差を考えれば\(t=0\)の場合に示せば十分である．\(\Rightarrow \)はよい．\(s_x =0\)<span class="nobr">（\(\forall x \in U\)）</span>とすると\(x\)の\(U\)内の開近傍\(U_x\)が存在して\(s|_{U_x}=0\)である．\((U_x)_{x \in U}\)は\(U\)の開被覆なので\(s=0\)である．</p>
+</div></details>
+<p>上の補題から開部分集合\(V\)について任意の\(x \in V\)に対して\(F_x \simeq 0\)であれば\(F|_V \simeq 0\)となることもわかるので，次のように切断と層の台を定めることができます． </p>
+<section class="env env-definition" id="a0000000027"><h4 class="env-head"><span class="env-label">定義 1.1.10</span><span class="env-title">切断および層の台</span></h4><div class="env-body">
+<p> \(F \in \operatorname {\mathrm{Sh}}(X)\)とする．このとき，\(X\)の開部分集合\(U\)とその上の\(F\)の切断\(s \in F(U)\)に対して\(s|_V=0\)となる\(U\)内の最大の開部分集合\(V\)の\(U\)内の補集合\(U \setminus V\)を切断\(s\)の<b class="bfseries">台</b>（support）と呼び，\(\operatorname{supp}(s)\)であらわす．また，\(F|_V \simeq 0\)となる\(X\)内の最大の開部分集合\(V\)の補集合\(X \setminus V\)を層\(F\)の<b class="bfseries">台</b>（support）と呼び，\(\operatorname {Supp}(F)\)であらわす．</p>
+</div></section>
+<section class="env env-remark" id="a0000000028"><h4 class="env-head"><span class="env-label">注意 1.1.11</span><span class="env-title">台の記号・茎による表示</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>切断の台と層の台を同じ記号\(\operatorname{supp}\)で書く文献が多いが，ここでは記号を別にした．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>最大の開部分集合\(V\)の存在は貼り合わせ条件からわかる．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>\(s \in F(U)\)に対して\(\operatorname{supp}(s)=\{  x \in U \mid s_x \neq 0 \} \)であるが，\(\operatorname {Supp}(F)=\overline{\{ x \in X \mid F_x \neq 0 \} }\)である．後者は閉包をとらないと正しくない．</p>
+</li>
+</ol>
+</div></section>
+<p>層の間の射は前層の射と同じもので定義しておきます． </p>
+<section class="env env-definition" id="a0000000029"><h4 class="env-head"><span class="env-label">定義 1.1.12</span><span class="env-title">層の射</span></h4><div class="env-body">
+<p> \(X\)上の層\(F\)と\(G\)に対して<b class="bfseries">層の射</b>（morphism of sheaves）\(\varphi \colon F \to G\)とは\(F\)と\(G\)を前層と見たときの射のことである．このように射を定義した\(X\)上の層全体のなす圏を\(\operatorname {\mathrm{Sh}}(X)\)と書く．</p>
+</div></section>
+<p>言い換えると\(\operatorname {\mathrm{Sh}}(X)\)は\(\operatorname {\mathrm{PSh}}(X)\)の充満部分圏であるということです．前層のときと同様に射の集合には加法が定義できます．次の小節で\(\operatorname {\mathrm{Sh}}(X)\)がアーベル圏になることを見ます． </p>
+<h4 id="a0000000030">層化</h4>
+<p> さて，上の例 <a href="subsec-sheafification.html#example:sheaves">1.1.7</a>で見たように前層であって層ではないものがあります．定数前層に対して定数層を，\(L^1\)に対して\(L^1_{\mathrm{loc}}\)を与えるような「与えられた前層に<b class="bfseries">一番近い層</b>」を作る操作がほしくなってきます．このような操作が存在するというのが次の定理です． </p>
+<section class="env env-theorem" id="theorem:sheafification"><h4 class="env-head"><a class="env-label" href="#theorem:sheafification">定理 1.1.13</a><span class="env-title">層化の存在</span></h4><div class="env-body">
+<p> \(X\)上の前層\(F\)に対して，\(X\)上の層\(F^+\)と前層の射\(\theta \colon F \to F^+\)の組\((F^+,\theta )\)であって次の条件（普遍性）を満たすものがただ1つ存在する． </p>
+<p>（普遍性）：任意の\(X\)上の層\(G\)と前層の射\(\varphi \colon F \to G\)に対して，層の射\(\widetilde\varphi \colon F^+ \to G\)が一意的に存在して\(\varphi = \widetilde\varphi \circ \theta \)を満たす．すなわち，次の図式を可換にする層の射\(\widetilde\varphi \)が一意的に存在する：</p>
+<div class="display diagram"><img alt="\xymatrix{
+        F \ar[d]_{\theta} \ar[r]^{\varphi} &amp; G \\
+        F^+. \ar@{--&gt;}[ru]_{\widetilde \varphi}   
+    }" loading="lazy" src="img/da3ee08162399.svg" style="width:7.65em"/></div>
+<p> さらに任意の\(x \in X\)に対して茎に誘導される射\(\theta _x \colon F_x \to F^+_x\)は同型である．</p>
+</div></section>
+<p>定理中の条件は\(F\)からどんな層\(G\)への射も必ず層\(F^+\)を通って行けということを言っているので，この意味で「\(F\)に一番近い層」と言えるのです．また，普遍性から\(F\)が層なら\(F^+ \simeq F\)となります． </p>
+<details class="proof" id="a0000000031"><summary>証明（概略）</summary><div class="proof-body">
+<p> 茎を並べて作った層\([F](U)=\prod _{x \in U}F_x\)を考える（これは一般的な記号ではない）．これが層になることは上の例 <a href="subsec-sheafification.html#example:sheaves">1.1.7</a>で見た．\(F(U) \ni s \mapsto (s_x)_{x \in U} \in [F](U)\)により前層の射\(\varepsilon \colon F \to [F]\)が定まる．この\([F]\)の切断は近くの点でもバラバラに茎の元を対応させてよいので，とんでもなく大きな層である．もっともとの\(F\)に近づけるために各点近傍で\(F\)の切断でコントロールされているように条件を加えて\(F^+\)を定義する．つまり</p>
+<div class="display" id="a0000000032">
+  \[  F^+(U) \coloneqq \{  f \in [F](U) \mid \forall x \in U, {\exists V\text{: }x\text{の}U\text{内の開近傍，}\exists s \in F(V)\text{，}f(y)=s_y \  (\forall y \in V)} \}   \]
+</div>
+<p> と定義する．\(F^+\)を定義するときの条件は局所的だから\(F^+\)は層になる．\(\varepsilon \)の像は\(F^+\)に入るので値域を制限して\(\theta \)が得られる．定義から各点の近傍では\(F\)の切断から来ているものなので\(\theta _x\)が同型であることはすぐわかる． </p>
+<p>普遍性の条件をチェックするために開部分集合\(U\)と\(f \in F^+(U)\)に対して\(\widetilde\varphi _U(f)\)を定めよう．定義から\(U\)の開被覆\((U_i)_{i \in I}\)と\(s_i \in F(U_i)\)<span class="nobr">（\(i \in I\)）</span>で\(f(x)=(s_i)_x\)<span class="nobr">（\(x \in U_i\)）</span>を満たすものが存在する．すると</p>
+<div class="display" id="a0000000033">
+  \[  (\varphi _{U_i}(s_i)|_{U_i \cap U_j}-\varphi _{U_j}(s_j)|_{U_i \cap U_j})_x=\varphi _x((s_i|_{U_i \cap U_j}-s_j|_{U_i \cap U_j})_x)=0  \]
+</div>
+<p> であり\(G\)は層なので，補題 <a href="subsec-sheafification.html#lemma:sheaf_section_equal">1.1.9</a>から\(\varphi _{U_i}(s_i)|_{U_i \cap U_j}-\varphi _{U_j}(s_j)|_{U_i \cap U_j}=0\)である．再び\(G\)が層であることを用いればある\(t \in G(U)\)が存在して\(t|_{U_i}=\varphi _{U_i}(s_i)\)<span class="nobr">（\(i \in I\)）</span>を満たす．\(t\)は\((U_i)_{i \in I}\)と\(s_i\)のとり方によらず\(f\)のみによることがチェックできるので\(\widetilde\varphi _U(f) \coloneqq t\)と定めればよい．作り方から\(\varphi = \widetilde\varphi \circ \theta \)を満たすことがわかり，射の一意性もやはり補題 <a href="subsec-sheafification.html#lemma:sheaf_section_equal">1.1.9</a>を用いればわかる．</p>
+</div></details>
+<section class="env env-definition" id="a0000000034"><h4 class="env-head"><span class="env-label">定義 1.1.14</span><span class="env-title">層化</span></h4><div class="env-body">
+<p> \(F\)を\(X\)上の前層とする．定理 <a href="subsec-sheafification.html#theorem:sheafification">1.1.13</a>の条件を満たす層と前層の射の組\((F^+,\theta )\)を\(F\)の<b class="bfseries">層化</b>（sheafification），または<b class="bfseries">付随した層</b>（associated sheaf）と呼ぶ．多くの場合\(\theta \)は省略して単に\(F^+\)を\(F\)の層化という．</p>
+</div></section>
+<section class="env env-example" id="a0000000035"><h4 class="env-head"><span class="env-label">例 1.1.15</span><span class="env-title">層化の例</span></h4><div class="env-body">
+<p> (i) 定数層は定数前層の層化である．(ii) \(L^1_{\mathrm{loc}}\)は\(L^1\)の層化である．</p>
+</div></section>
+<p>このようにして層でない前層が現れても層化することで層を作り出すことができるのです．実は前層の圏をアーベル圏だとみなしたときに出てきた\(K\)は層ですが，\(I\)は層ではないという問題があります．それでは層としての像をここから作るにはどうすればよいでしょうか？答えは層化をとることです．これは次の小節で考えます． </p>
+<section class="env env-remark" id="a0000000036"><h4 class="env-head"><span class="env-label">注意 1.1.16</span></h4><div class="env-body">
+<p>層化の普遍性は層の圏から前層の圏への埋め込み函手\(\operatorname {\mathrm{Sh}}(X) \hookrightarrow \operatorname {\mathrm{PSh}}(X)\)との随伴ともみなせる．実際，\(F \in \operatorname {\mathrm{PSh}}(X)\)と\(G \in \operatorname {\mathrm{Sh}}(X)\)に対して定理 <a href="subsec-sheafification.html#theorem:sheafification">1.1.13</a>から</p>
+<div class="display" id="a0000000037">
+  \[  \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(X)}(F^+,G) \simeq \operatorname {Hom}_{\operatorname {\mathrm{PSh}}(X)}(F, G)  \]
+</div>
+<p> は自然同値であることがわかる．</p>
+</div></section>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-presheaf_stalk.html"><small>前</small>1.1.1 前層と茎</a><a class="next" href="subsec-abelian_category_sheaves.html"><small>次</small>1.1.3 層のアーベル圏と層の完全列</a></nav></main></div>
+</body>
+</html>

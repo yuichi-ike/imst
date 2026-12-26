@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.1.2 導来圏における導来函手 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details open><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html" aria-current="page"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-derived_category.html">2 導来圏と層理論</a> › <a href="section-derived_cat.html">2.1 導来圏と導来函手</a></p><div class="title-row"><h1 id="subsec:derived_functor_derived_cat"><span class="num">2.1.2</span> 導来圏における導来函手</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>アーベル圏の間の加法函手\(T \colon \mathcal{A}\to \mathcal{B}\)を導来圏の間に持ち上げることを考えましょう．\(T\)は複体の圏の間の函手\(\mathsf{C}^*(\mathcal{A}) \to \mathsf{C}^*(\mathcal{B})\)とホモトピー圏の間の函手\(\mathsf{K}^*(\mathcal{A}) \to \mathsf{K}^*(\mathcal{B})\)を誘導します．これらも同じ記号\(T\)と書いてしまいます．もし\(T\)が<b class="bfseries">完全函手ならば</b>，写像錐を考えることで\(\mathsf{K}^*(\mathcal{A})\)の擬同型を\(\mathsf{K}^*(\mathcal{B})\)の擬同型に送ることがわかるので，導来圏の間の函手\(T \colon \mathsf{D}^*(\mathcal{A}) \to \mathsf{D}^*(\mathcal{B})\)を誘導します（同じ記号\(T\)であらわします）．この場合は複体にただ\(T\)を施しているだけなので，函手\(T\)は有界性を保ちます． </p>
+<section class="env env-example" id="a0000000275"><h4 class="env-head"><span class="env-label">例 2.1.23</span><span class="env-title">導来圏の間の逆像函手</span></h4><div class="env-body">
+<p> 連続写像\(f \colon X \to Y\)に対して，逆像函手\(f^{-1} \colon \operatorname {\mathrm{Sh}}(Y) \to \operatorname {\mathrm{Sh}}(X)\)は完全函手であった（命題 <a href="subsec-direct_inverse_image.html#proposition:inverse_direct_exactness">1.3.26</a>）．ゆえに，導来圏の間の函手\(f^{-1} \colon \mathsf{D}^*(\operatorname {\mathrm{Sh}}(Y)) \to \mathsf{D}^*(\operatorname {\mathrm{Sh}}(X))\)<span class="nobr">（\(*=\emptyset , +, -, \mathrm{b}\)）</span>が誘導される．</p>
+</div></section>
+<p>問題は一般には函手\(T\)は\(\mathsf{K}^*(\mathcal{A})\)の擬同型を\(\mathsf{K}^*(\mathcal{B})\)の擬同型に送るとは限らないことです．導来圏\(\mathsf{D}^+(\mathcal{A})\)では同型だったものを\(\mathsf{D}^+(\mathcal{B})\)で同型なものに送るかわからないので導来圏の函手は一般には誘導されません．これを回避するのが導来圏の間の導来函手というものです． </p>
+<h4 id="a0000000276">導来函手と存在条件</h4>
+<p> さて，第<a href="subsec-derived_functor.html">1.2.2</a>小節で考えた導来函手の作り方を思い出してみましょう．\(\mathcal{A}\)が十分多くの入射的対象を持つ場合は，アーベル圏の間の左完全函手\(T \colon \mathcal{A}\to \mathcal{B}\)に対して，以前の意味での導来函手は</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">1.</span><p>\(A \in \mathcal{A}\)に対して入射分解\(A \underset {\text{qis}}{\overset {\sim }{\to }} I\)をとる．</p>
+</li>
+<li class="labeled"><span class="item-label">2.</span><p>\(T(I) \in \mathsf{D}^+(\mathcal{B})\)という複体を考える．実際，2つの入射分解はホモトピー同値なので分解のとり方によらない．</p>
+</li>
+<li class="labeled"><span class="item-label">3.</span><p>そのコホモロジー\(H^n(T(I))\)をとり\(\mathrm{R}^nT(A)\)と定める．</p>
+</li>
+</ul>
+<p> という手順で定義したのでした．我々はもうコホモロジーをとらずともコホモロジーが同じものは同一視できているので最後の3番目のステップは要らなさそうです．下に有界な複体\(L \in \mathsf{K}^+(\mathcal{A})\)に対しても，上の命題 <a href="subsec-derived_cat_abelian.html#proposition:enough_injective_equivalence">2.1.22</a>の証明中で使ったように\(I \in \mathsf{K}^+(\mathcal{I}_\mathcal{A})\)と擬同型\(L \underset {\text{qis}}{\overset {\sim }{\to }} I\)が作れるので，\(T(I)\)を導来函手の出力として採用すればよさそうです（取り替えが存在するところに下に有界であることを使いました）．この手順がなぜうまく働いて上で述べた問題を回避しているかを説明するのがここでの目標です． </p>
+<p>上の説明は導来函手の手順としてはわかった気がしますが，これでは導来函手の定義としてはなんだか気持ちが悪いし，前に見たように入射分解でしか導来函手が計算できないわけでもありませんでした．そこで一度抽象的に導来函手を考え直してみたくなります．ここで思い出したいのが普遍\(\delta \)函手というものです．右導来函手は普遍\(\delta \)函手として特徴づけられたのでした（定理 <a href="subsec-derived_functor.html#theorem:derived_functor_universal">1.2.34</a>）．この特徴づけを導来圏を使ってもうちょっとだけ抽象化してみます． </p>
+<section class="env env-definition" id="a0000000277"><h4 class="env-head"><span class="env-label">定義 2.1.24</span><span class="env-title">導来圏の間の導来函手</span></h4><div class="env-body">
+<p> \(T \colon \mathcal{A}\to \mathcal{B}\)をアーベル圏の間の左完全函手とする．\(T\)によってホモトピー圏の間に誘導される函手も\(T \colon \mathsf{K}^+(\mathcal{A}) \to \mathsf{K}^+(\mathcal{B})\)と書く．このとき，\(\mathrm{R}T \colon \mathsf{D}^+(\mathcal{A}) \to \mathsf{D}^+(\mathcal{B})\)と自然変換\(\tau \colon Q_\mathcal{B}\circ T \to \mathrm{R}T \circ Q_\mathcal{A}\)の組\((\mathrm{R}T,\tau )\)であって次の普遍性を満たすものを\(T\)の<b class="bfseries">右導来函手</b>（right derived functor）と呼ぶ：<br/>（普遍性）：任意の加法函手\(U \colon \mathsf{D}^+(\mathcal{A}) \to \mathsf{D}^+(\mathcal{B})\)と自然変換\(\sigma \colon Q_\mathcal{B}\circ T \to U \circ Q_\mathcal{A}\)に対して，自然変換\(\widetilde{\sigma } \colon \mathrm{R}T \to U\)が一意的に存在して\(\widetilde{\sigma } Q_\mathcal{A}\circ \tau = \sigma \)を満たす．</p>
+</div></section>
+<section class="env env-remark" id="a0000000278"><h4 class="env-head"><span class="env-label">注意 2.1.25</span><span class="env-title">導来函手とKan拡張</span></h4><div class="env-body">
+<p> 図式で書くと</p>
+<div class="display diagram"><img alt="\xymatrix@R=10pt{
+        \Kp(\cA) \ar[r]^-{T} \ar[dd]_-{Q_\cA} &amp; \Kp(\cB) \ar[r]^-{Q_\cB} \ar@{=&gt;}[d]^-{\tau} &amp; \Dp(\cB) \\
+        &amp; &amp; &amp; \\
+        \Dp(\cA) \ar@{--&gt;}[rruu]_-{\rR T} &amp; &amp; 
+    }" loading="lazy" src="img/d70f6b42099df.svg" style="width:21.97em"/></div>
+<p> である．これは加法性を無視すれば，\(Q_\mathcal{A}\)に沿った\(Q_\mathcal{B}\circ T\)の左Kan拡張の定義である．</p>
+</div></section>
+<p>\(0\)次の射が全体に持ち上がるというのが少し変わっただけで，持ち上がる写像の向きは普遍\(\delta \)函手のときと一緒になっています．普遍性から\(\mathrm{R}T\)は存在すれば同型を除いて一意的に定まります．射の向きを全部逆にすることで右完全函手\(T\)の左導来函手\(\mathrm{L}T\)も定義されます． </p>
+<p>さて定義はこれでよいとして，右導来函手が存在するための十分条件を考えましょう．これを考える中で導来函手の計算の仕方も明らかになってくるのです． </p>
+<section class="env env-definition" id="a0000000279"><h4 class="env-head"><span class="env-label">定義 2.1.26</span><span class="env-title">函手に関して入射的な部分圏</span></h4><div class="env-body">
+<p> \(T \colon \mathcal{A}\to \mathcal{B}\)をアーベル圏の間の左完全函手とする．このとき，\(\mathcal{A}\)の加法的充満部分圏\(\mathcal{J}\)が\(T\)<b class="bfseries">入射的</b>（\(T\)-injective）であるとは次の3つの条件を満たすことをいう：</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p>任意の対象\(A \in \mathcal{A}\)に対して，\(J \in \mathcal{J}\)と単射\(A \to J\)が存在する．</p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>\(0 \to A \to B \to C \to 0\)が\(\mathcal{A}\)における短完全列で\(A,B \in \mathcal{J}\)ならば\(C \in \mathcal{J}\)である．</p>
+</li>
+<li class="labeled"><span class="item-label">(3)</span><p>\(0 \to A \to B \to C \to 0\)が\(\mathcal{A}\)における短完全列で\(A \in \mathcal{J}\)ならば\(0 \to T(A) \to T(B) \to T(C) \to 0\)は\(\mathcal{B}\)における短完全列である．</p>
+</li>
+</ul>
+</div></section>
+<section class="env env-example" id="a0000000280"><h4 class="env-head"><span class="env-label">例 2.1.27</span><span class="env-title">函手に関して入射的な部分圏の例</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p><span class="nobr">\(\mathcal{A}=\operatorname {\mathrm{Sh}}(X)\)，</span>\(T=\Gamma (X;\ast ) \colon \operatorname {\mathrm{Sh}}(X) \to Ab\)とすると，脆弱層からなる\(\operatorname {\mathrm{Sh}}(X)\)の加法的充満部分圏は\(\Gamma (X;\ast )\)入射的である．実際，任意の層は脆弱層に単射に埋め込める（補題 <a href="subsec-flabby_cohomology.html#lemma:enough_flabby">1.2.4</a>）ことから条件(1)はわかり，条件(2)と(3)は命題 <a href="subsec-flabby_cohomology.html#proposition:flabby">1.2.6</a>そのものである．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(\mathcal{A}\)が十分多くの入射的対象を持つならば，\(\mathcal{A}\)の入射的対象からなる加法的充満部分圏\(\mathcal{I}_\mathcal{A}\)は任意の左完全函手\(T \colon \mathcal{A}\to \mathcal{B}\)について\(T\)入射的である．実際，条件(1)が十分多くの入射的対象を持つことそのもので，(2)と(3)は\(A\)が入射的ならば短完全列\(0 \to A \to B \to C \to 0\)が分裂することから従う．</p>
+</li>
+</ol>
+</div></section>
+<p>この\(T\)入射的な部分圏を用いて右導来函手\(\mathrm{R}T\)の存在の十分条件が次のように述べられます．ここでやっている証明も下に有界であることを使っています． </p>
+<section class="env env-theorem" id="theorem:derived_functor_existence"><h4 class="env-head"><a class="env-label" href="#theorem:derived_functor_existence">定理 2.1.28</a><span class="env-title">右導来函手の存在の十分条件</span></h4><div class="env-body">
+<p> \(T \colon \mathcal{A}\to \mathcal{B}\)をアーベル圏の間の左完全函手として，\(\mathcal{A}\)の\(T\)入射的な加法的充満部分圏\(\mathcal{J}\)が存在すると仮定する．このとき，\(T\)の右導来函手\(\mathrm{R}T \colon \mathsf{D}^+(\mathcal{A}) \to \mathsf{D}^+(\mathcal{B})\)が存在する．しかも，この\(\mathrm{R}T\)は\(\mathsf{D}^+(\mathcal{A})\)の完全三角を\(\mathsf{D}^+(\mathcal{B})\)の完全三角に送る．</p>
+</div></section>
+<details class="proof" id="a0000000281"><summary>証明（概略）</summary><div class="proof-body">
+<p> \(T\)入射的な部分圏の条件(1)を用いると，任意の\(L \in \mathsf{K}^+(\mathcal{A})\)に対して，\(J \in \mathsf{K}^+(\mathcal{J})\)と擬同型\(L \underset {\text{qis}}{\overset {\sim }{\to }} J\)が作れる．これを用いると\(S_\mathcal{J}\)を\(\mathsf{K}^+(\mathcal{J})\)の擬同型の集まりとして，\(\mathsf{K}^+(\mathcal{J})[S_\mathcal{J}^{-1}] \to \mathsf{D}^+(\mathcal{A})\)は圏同値となる． </p>
+<p>\(T\)入射的な部分圏の条件(2)と(3)を用いると，\(J \in \mathsf{K}^+(\mathcal{J})\)で\(H^n(J)=0\)<span class="nobr">（\(n \in \mathbb {Z}\)）</span>を満たすものに対して\(T(J)\)は\(\mathsf{D}^+(\mathcal{B})\)において\(0\)に擬同型，すなわち\(H^n(T(J))=0\)<span class="nobr">（\(n \in \mathbb {Z}\)）</span>である．実際，短完全列に分解すると(2)より分解した各項も\(\mathcal{J}\)に入り，(3)から各短完全列に\(T\)を施しても完全となるからである．よって，写像錐を考えれば函手\(Q_\mathcal{B}\circ T \colon \mathsf{K}^+(\mathcal{J}) \to \mathsf{D}^+(\mathcal{B})\)は\(S_\mathcal{J}\)に入る射を\(\mathsf{D}^+(\mathcal{B})\)の同型に送るので，函手\(\widetilde{T} \colon \mathsf{K}^+(\mathcal{J})[S_\mathcal{J}^{-1}] \to \mathsf{D}^+(\mathcal{B})\)であって\(\widetilde{T} \circ Q_\mathcal{J}=Q_\mathcal{B}\circ T\)を満たすものが誘導される． </p>
+<p>したがって，圏同値\(\mathsf{K}^+(\mathcal{J})[S_\mathcal{J}^{-1}] \to \mathsf{D}^+(\mathcal{A})\)の逆を使って，\(\mathsf{D}^+(\mathcal{A}) \xrightarrow {\sim }\mathsf{K}^+(\mathcal{J})[S_\mathcal{J}^{-1}] \xrightarrow {\widetilde{T}} \mathsf{D}^+(\mathcal{B})\)を\(\mathrm{R}T\)とすればよい．図式では以下のようになる：</p>
+<div class="display diagram"><img alt="\xymatrix{
+        \Kp(\cJ) \ar[r]^-{T} \ar[d]_-{Q_\cJ} &amp; \Kp(\cB) \ar[r]^-{Q_\cB} &amp; \Dp(\cB) \\
+        \Kp(\cJ)[S_\cJ^{-1}] \ar[rru]_-{\tl{T}} \ar[d]_-{\rotatebox{90}{$\sim$}} &amp; &amp; \\
+        \Dp(\cA). \ar@{--&gt;}[rruu]_-{\rR T} &amp; &amp;  
+    }" loading="lazy" src="img/d8d70726aa91a.svg" style="width:21.13em"/></div>
+<p> これは具体的には\(L \in \mathsf{D}^+(\mathcal{A})\)に対して，\(J \in \mathsf{K}^+(\mathcal{J})\)と擬同型\(L \underset {\text{qis}}{\overset {\sim }{\to }} J\)をとり，\(\mathrm{R}T(L) \coloneqq Q_\mathcal{B}\circ T(J)\)とすることである．</p>
+</div></details>
+<section class="env env-remark" id="a0000000282"><h4 class="env-head"><span class="env-label">注意 2.1.29</span><span class="env-title">右導来函手は有界導来圏に落ちるかはわからない</span></h4><div class="env-body">
+<p> 上の条件のもとで\(L \in \mathsf{D}^\mathrm {b}(\mathcal{A})\)という有界な複体に対して，一般には\(J \in \mathsf{K}^\mathrm {b}(\mathcal{J})\)という<b class="bfseries">有界な</b>複体に擬同型\(L \underset {\text{qis}}{\overset {\sim }{\to }} J\)で取り替えられるかはわからないので，値域が有界導来圏の\(\mathrm{R}T \colon \mathsf{D}^\mathrm {b}(\mathcal{A}) \to \mathsf{D}^\mathrm {b}(\mathcal{B})\)が誘導されるかもわからない．これにはもっと条件が要る．層の導来圏においては層の演算が有界導来圏に落ちることは次節で見る．</p>
+</div></section>
+<p>上の定理は，もし左完全函手\(T\)に対して完全にふるまうような十分大きな部分圏\(\mathcal{J}\)があれば，複体をその部分圏の対象からなる複体に取り替えて\(T\)を施せばそれが右導来函手になることを言っています．\(T\)が\(\mathcal{J}\)では完全にふるまうことから\(\mathcal{J}\)の対象からなる複体の間の擬同型は\(T\)で送っても擬同型なのでwell-definedになるわけです．普遍性によって\(\mathrm{R}T\)は\(\mathcal{J}\)のとり方によりません．これが今までも何回か出てきた脆弱分解でも非輪状分解でも入射分解でも右導来函手が計算できることの説明なのです． </p>
+<section class="env env-example" id="example:derived_functor_derived_cat"><h4 class="env-head"><a class="env-label" href="#example:derived_functor_derived_cat">例 2.1.30</a><span class="env-title">右導来函手が存在する例</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p><span class="nobr">\(\mathcal{A}=\operatorname {\mathrm{Sh}}(X)\)，</span>\(T=\Gamma (X;\ast ) \colon \operatorname {\mathrm{Sh}}(X) \to Ab\)とすると，脆弱層からなる\(\operatorname {\mathrm{Sh}}(X)\)の加法的充満部分圏は\(\Gamma (X;\ast )\)入射的だったので，右導来函手\(\mathrm{R}\Gamma (X;\ast ) \colon \mathsf{D}^+(\operatorname {\mathrm{Sh}}(X)) \to \mathsf{D}^+(Ab)\)が存在する．計算の仕方から\(H^n \circ \mathrm{R}\Gamma (X;\ast ) = H^n(X;\ast )\)である．これで層係数コホモロジーが導来圏の間の函手として持ち上がった．連続写像\(f \colon X \to Y\)に対して脆弱層からなる\(\operatorname {\mathrm{Sh}}(X)\)の部分圏は\(f_*\)入射的でもあるので，右導来函手\(\mathrm{R}f_* \colon \mathsf{D}^+(\operatorname {\mathrm{Sh}}(X)) \to \mathsf{D}^+(\operatorname {\mathrm{Sh}}(Y))\)も存在する．これは脆弱層からなる複体に擬同型で取り替えて\(f_*\)を施すことで計算できる．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(T \colon \mathcal{A}\to \mathcal{B}\)を左完全函手とする．\(\mathcal{A}\)が十分多くの入射的対象を持つならば，\(\mathcal{A}\)の入射的対象からなる加法的充満部分圏\(\mathcal{I}_\mathcal{A}\)は任意の\(T\)について\(T\)入射的だったので，右導来函手\(\mathrm{R}T \colon \mathsf{D}^+(\mathcal{A}) \to \mathsf{D}^+(\mathcal{B})\)が存在する．これは入射的対象からなる複体に擬同型で取り替えて\(T\)を施すことで計算されるので，第<a href="subsec-derived_functor.html">1.2.2</a>小節で説明した古典的な導来函手と同じ作り方である．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>右導来函手\(\mathrm{R}T\)が存在すれば，\(\mathrm{R}^nT(A) \coloneqq H^n\mathrm{R}T(A)=0\)<span class="nobr">（\(n \in \mathbb {Z}_{\ge 1}\)）</span>を満たす\(\mathcal{A}\)の対象（\(T\)<b class="bfseries">非輪状</b>な対象という）からなる\(\mathcal{A}\)の部分圏は\(T\)入射的である．よって，このような対象からなる複体に擬同型で取り替えてやって\(T\)を施すことで導来函手は計算できる．</p>
+</li>
+</ol>
+</div></section>
+<p>大事なのでもう一回述べると，上の定理 <a href="subsec-derived_functor_derived_cat.html#theorem:derived_functor_existence">2.1.28</a>で右導来函手\(\mathrm{R}T\)の存在がわかれば\(\mathsf{D}^+(\mathcal{A})\)の完全三角\(L \to M \to N \to L[1]\)に対して\(\mathrm{R}T(L) \to \mathrm{R}T(M) \to \mathrm{R}T(N) \to \mathrm{R}T(L)[1]\)は\(\mathsf{D}^+(\mathcal{B})\)の完全三角となります．\(n \in \mathbb {Z}\)に対して\(\mathrm{R}^nT \coloneqq H^n \circ \mathrm{R}T \colon \mathsf{D}^+(\mathcal{A}) \to \mathcal{B}\)と定めると，\(H^0\)はコホモロジー的函手だったので</p>
+<div class="display" id="a0000000283">
+  \[  \cdots \to \mathrm{R}^{n-1}T(N) \to \mathrm{R}^nT(L) \to \mathrm{R}^nT(M) \to \mathrm{R}^nT(N) \to \mathrm{R}^{n+1}T(L) \to \cdots  \]
+</div>
+<p> という長完全列が得られます．\(\mathcal{A}\)における短完全列は\(\mathsf{D}^+(\mathcal{A})\)における完全三角を与えたので，これで古典的な導来函手を完全に復元できたことになります． </p>
+<p>さて，コホモロジーをとる古典的な導来函手のもったいない点は合成の導来函手は導来函手の合成そのものにならないことでした．この問題が解決していることを見ましょう． </p>
+<section class="env env-proposition" id="proposition:derived_functor_composition"><h4 class="env-head"><a class="env-label" href="#proposition:derived_functor_composition">命題 2.1.31</a><span class="env-title">合成の導来函手が導来函手の合成になる十分条件</span></h4><div class="env-body">
+<p> \(T \colon \mathcal{A}\to \mathcal{B}\)と\(U \colon \mathcal{B}\to \mathcal{C}\)をアーベル圏の間の2つの左完全函手とする．さらに，\(T\)入射的な\(\mathcal{A}\)の部分圏\(\mathcal{J}_\mathcal{A}\)と\(U\)入射的な\(\mathcal{B}\)の部分圏\(\mathcal{J}_\mathcal{B}\)が存在して，<span class="nobr">\(T(\mathcal{J}_\mathcal{A}) \subset \mathcal{J}_\mathcal{B}\)，</span>すなわち\(T\)が\(\mathcal{J}_\mathcal{A}\)の対象を\(\mathcal{J}_\mathcal{B}\)の対象に送ると仮定する．このとき，\(\mathcal{J}_\mathcal{A}\)は\((U \circ T)\)入射的で自然同値\(\mathrm{R}(U \circ T) \simeq \mathrm{R}U \circ \mathrm{R}T\)が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000284"><summary>証明</summary><div class="proof-body">
+<p>定義と\(T(\mathcal{J}_\mathcal{A}) \subset \mathcal{J}_\mathcal{B}\)より，\(\mathcal{J}_\mathcal{A}\)は\((U \circ T)\)入射的である． </p>
+<p>\(L \in \mathsf{D}^+(\mathcal{A})\)に対して\(\mathrm{R}T(L)\)は\(J \in \mathsf{K}^+(\mathcal{J}_\mathcal{A})\)と擬同型\(L \underset {\text{qis}}{\overset {\sim }{\to }} J\)をとって\(T(J)\)で計算できたのであった．これをさらに\(\mathrm{R}U\)で送るには\(\mathsf{K}^+(\mathcal{J}_\mathcal{B})\)に擬同型に取り替えて\(U\)で送ればよいが，条件から既に\(T(J) \in \mathsf{K}^+(\mathcal{J}_\mathcal{B})\)なので取り替える必要がない．ゆえに，\(\mathrm{R}U(\mathrm{R}T(L))\)は\(U(T(J))\)で計算できる．\(\mathcal{J}_\mathcal{A}\)は\((U \circ T)\)入射的だったので，これは\(\mathrm{R}(U \circ T)(L)\)の結果でもある．</p>
+</div></details>
+<section class="env env-example" id="a0000000285"><h4 class="env-head"><span class="env-label">例 2.1.32</span><span class="env-title">合成の導来函手が導来函手の合成になる例</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(f \colon X \to Y\)を連続写像とすると，\(f_* \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(Y)\)は脆弱層を脆弱層に送るのであった（補題 <a href="subsec-direct_inverse_image.html#lemma:push_flabby">1.3.15</a>）．よって，上の例 <a href="subsec-derived_functor_derived_cat.html#example:derived_functor_derived_cat">2.1.30</a>の(i)で述べたことと命題 <a href="subsec-derived_functor_derived_cat.html#proposition:derived_functor_composition">2.1.31</a>から自然同値\(\mathrm{R}\Gamma (X;\ast ) = \mathrm{R}(\Gamma (Y;\ast ) \circ f_*) \simeq \mathrm{R}\Gamma (Y;\ast ) \circ \mathrm{R}f_*\)が成り立つ．つまり，\(F \in \mathsf{D}^+(\operatorname {\mathrm{Sh}}(X))\)に対して\(\mathrm{R}\Gamma (X;F) \simeq \mathrm{R}\Gamma (Y;\mathrm{R}f_*F)\)である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(T \colon \mathcal{A}\to \mathcal{B}\)と\(U \colon \mathcal{B}\to \mathcal{C}\)をアーベル圏の間の2つの左完全函手として，\(\mathcal{A}\)と\(\mathcal{B}\)がそれぞれ十分多くの入射的対象を持つと仮定する．さらに\(T\)が\(\mathcal{A}\)の入射的対象を\(\mathcal{B}\)の\(U\)非輪状な対象に送ると仮定すると，上の命題 <a href="subsec-derived_functor_derived_cat.html#proposition:derived_functor_composition">2.1.31</a>から自然同値\(\mathrm{R}(U \circ T) \simeq \mathrm{R}U \circ \mathrm{R}T\)が成り立つ．これがGrothendieckスペクトル系列が存在する条件であった．</p>
+</li>
+</ol>
+</div></section>
+<h4 id="a0000000286">Hom函手の右導来函手</h4>
+<p> ここでは大事なHom函手の導来函手について説明しておきます．実は2変数の函手の導来函手について一般論も展開できるのですが，ここでは主に計算の仕方だけを説明します． </p>
+<p>以下，\(\mathcal{A}\)をアーベル圏とします．Hom函手は\(\mathcal{A}^\mathrm{op}\times \mathcal{A}\to Ab\)という函手でした．この右導来函手として</p>
+<div class="display" id="a0000000287">
+  \[  \mathop{\mathrm{R}\mathrm{Hom}}\nolimits _{\mathcal{A}}(\ast ,\ast ) \colon \mathsf{D}(\mathcal{A})^\mathrm{op}\times \mathsf{D}^+(\mathcal{A}) \to \mathsf{D}(Ab)  \]
+</div>
+<p> というものが作りたいわけです．しかし，Hom函手は2変数の函手なので両方の引数に複体を入れると出力が二重複体になります．そこでその<b class="bfseries">全複体</b>（total complex）をとった普通の複体を考えましょう．すなわち，\(L,M \in \mathsf{C}(\mathcal{A})\)に対して</p>
+<div class="display" id="a0000000288">
+  \[  \operatorname {Hom}_{\mathcal{A}}^\bullet (L,M)^n \coloneqq \prod _{k \in \mathbb {Z}} \operatorname {Hom}_{\mathcal{A}}(L^k, M^{n+k})  \]
+</div>
+<p> として，\(f=(f^k)_k \in \operatorname {Hom}_{\mathcal{A}}^\bullet (L,M)^n\)に対して\((d^n f)^k \coloneqq d_M^{n+k} \circ f^k + (-1)^{n+1} f^{k+1} \circ d_L^{k}\)とすることで，複体\(\operatorname {Hom}_{\mathcal{A}}^\bullet (L,M) \in \mathsf{C}(Ab)\)が定まります．これにより，複体の圏の間の2変数の函手\(\operatorname {Hom}_{\mathcal{A}}^\bullet (\ast ,\ast ) \colon \mathsf{C}(\mathcal{A})^\mathrm{op}\times \mathsf{C}(\mathcal{A}) \to \mathsf{C}(Ab)\)が定まります．しかも，計算してみると\(\operatorname {Ker}d^0\)が複体の射の集合\(\operatorname {Hom}_{\mathsf{C}(\mathcal{A})}(L,M)\)で\(\operatorname {Im}d^{-1}\)が\(0\)にチェインホモトピックな射の集合なので</p>
+<div class="display" id="a0000000289">
+  \[  H^0(\operatorname {Hom}_{\mathcal{A}}^\bullet (L,M)) \simeq \operatorname {Hom}_{\mathsf{K}(\mathcal{A})}(L,M)  \]
+</div>
+<p> となることがわかります．さらに，この函手はホモトピー同値なものをホモトピー同値なものに送るので，ホモトピー圏の間の2変数の函手\(\operatorname {Hom}_{\mathcal{A}}^\bullet (\ast ,\ast ) \colon \mathsf{K}(\mathcal{A})^\mathrm{op}\times \mathsf{K}(\mathcal{A}) \to \mathsf{K}(Ab)\)を誘導します． </p>
+<p>さて，\(\mathcal{A}\)は十分多くの入射的対象を持つと仮定して\(\mathcal{I}_\mathcal{A}\)で入射的対象からなる\(\mathcal{A}\)の充満部分圏をあらわします．このとき，\(I \in \mathsf{K}^+(\mathcal{I}_\mathcal{A})\)とすれば，\(L \in \mathsf{K}(\mathcal{A})\)が非輪状（\(0\)に擬同型）または\(I\)が非輪状ならば\(\operatorname {Hom}_\mathcal{A}^\bullet (L,I)\)も非輪状になることがチェックできます（\(I\)が下に有界であることを使いました）．これより写像錐を考えることで，\(L \in \mathsf{K}(\mathcal{A})\)と\(M \in \mathsf{D}^+(\mathcal{A})\)に対して\(I \in \mathsf{K}^+(\mathcal{I}_\mathcal{A})\)で\(M \underset {\text{qis}}{\overset {\sim }{\to }} I\)となるものをとって，\(\mathop{\mathrm{R}\mathrm{Hom}}\nolimits _{\mathcal{A}}(L,M) \coloneqq Q_{Ab} \circ \operatorname {Hom}_{\mathcal{A}}^\bullet (L,I) \in \mathsf{D}(Ab)\)とすればwell-definedになります．擬同型で取り替えるときにも下に有界であることを使いました．このようにして導来圏の間のHom函手の右導来函手</p>
+<div class="display" id="a0000000290">
+  \[  \mathop{\mathrm{R}\mathrm{Hom}}\nolimits _{\mathcal{A}}(\ast ,\ast ) \colon \mathsf{D}(\mathcal{A})^\mathrm{op}\times \mathsf{D}^+(\mathcal{A}) \to \mathsf{D}(Ab)  \]
+</div>
+<p> が得られました．誤解がない場合は\(\mathop{\mathrm{R}\mathrm{Hom}}\nolimits _\mathcal{A}\)の\(\mathcal{A}\)は省略する場合もあります．アウトプットの複体\(\mathop{\mathrm{R}\mathrm{Hom}}\nolimits _{\mathcal{A}}(L,M)\)のコホモロジーは導来圏\(\mathsf{D}(\mathcal{A})\)のHomを次のように回復します． </p>
+<section class="env env-proposition" id="a0000000291"><h4 class="env-head"><span class="env-label">命題 2.1.33</span><span class="env-title">RHomの0次コホモロジーは導来圏のHom集合</span></h4><div class="env-body">
+<p> \(L \in \mathsf{D}(\mathcal{A})\)と\(M \in \mathsf{D}^+(\mathcal{A})\)に対して，同型</p>
+<div class="display" id="a0000000292">
+  \[  H^0(\mathop{\mathrm{R}\mathrm{Hom}}\nolimits _{\mathcal{A}}(L,M)) \simeq \operatorname {Hom}_{\mathsf{D}(\mathcal{A})}(L,M)  \]
+</div>
+<p> が成立する．</p>
+</div></section>
+<details class="proof" id="a0000000293"><summary>証明（概略）</summary><div class="proof-body">
+<p> \(I \in \mathsf{K}^+(\mathcal{I}_\mathcal{A})\)で\(M \underset {\text{qis}}{\overset {\sim }{\to }} I\)となるものをとると，\(\mathop{\mathrm{R}\mathrm{Hom}}\nolimits _{\mathcal{A}}(L,M)=Q_{Ab} \circ \operatorname {Hom}_{\mathcal{A}}^\bullet (L,I)\)であった．上で見たことから，\(H^0(\operatorname {Hom}_{\mathcal{A}}^\bullet (L,I)) \simeq \operatorname {Hom}_{\mathsf{K}(\mathcal{A})}(L,I)\)である．もし\(L \in \mathsf{D}^+(\mathcal{A})\)ならば，命題 <a href="subsec-derived_cat_abelian.html#proposition:enough_injective_equivalence">2.1.22</a>より圏同値\(\mathsf{K}^+(\mathcal{I}_\mathcal{A}) \xrightarrow {\sim }\mathsf{D}^+(\mathcal{A})\)が成り立つので\(\operatorname {Hom}_{\mathsf{K}^+(\mathcal{A})}(L,I) \simeq \operatorname {Hom}_{\mathsf{D}^+(\mathcal{A})}(L,I)\)である．一般の場合も\(N \in \mathsf{K}(\mathcal{A})\)が非輪状のとき，\(\operatorname {Hom}_{\mathsf{K}(\mathcal{A})}(N,I)=0\)であることから，写像錐を考えることで\(\operatorname {Hom}_{\mathsf{K}(\mathcal{A})}(L,I) \simeq \operatorname {Hom}_{\mathsf{D}(\mathcal{A})}(L,I)\)がわかる．\(\mathsf{D}(\mathcal{A})\)において\(M \simeq I\)であるから結果が得られる．</p>
+</div></details>
+<section class="env env-remark" id="a0000000294"><h4 class="env-head"><span class="env-label">注意 2.1.34</span><span class="env-title">2変数函手の導来函手の存在定理</span></h4><div class="env-body">
+<p> アーベル圏の間の2変数の左完全函手\(T \colon \mathcal{A}\times \mathcal{B}\to \mathcal{C}\)に対する右導来函手\(\mathrm{R}T\)が存在する十分条件は，任意の\(B \in \mathcal{B}\)を固定したときに\(T(\ast ,B)\)入射的になる充満部分圏\(\mathcal{J}_\mathcal{A}\subset \mathcal{A}\)と任意の\(A \in \mathcal{A}\)を固定したときに\(T(A,\ast )\)入射的になる充満部分圏\(\mathcal{J}_\mathcal{B}\subset \mathcal{B}\)が存在することと述べられる．上でHom函手については，第1変数と第2変数に対してそれぞれ\(\mathcal{A}\subset \mathcal{A}\)と\(\mathcal{I}_\mathcal{A}\subset \mathcal{A}\)を使った．</p>
+</div></section>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-derived_cat_abelian.html"><small>前</small>2.1.1 アーベル圏の導来圏</a><a class="next" href="sect0005.html"><small>次</small> まとめ</a></nav></main></div>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.1.3 層のアーベル圏と層の完全列 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details open><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details open><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html" aria-current="page"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-sheaf_cohomology.html">1 層と層係数コホモロジー</a> › <a href="section-sheaf.html">1.1 前層と層</a></p><div class="title-row"><h1 id="subsec:abelian_category_sheaves"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>この小節では層の圏\(\operatorname {\mathrm{Sh}}(X)\)についてもう少し詳しく調べます．特にこの圏がアーベル圏になることを見て，そこでの完全列の性質について説明します． </p>
+<h4 id="a0000000038">層の射についてもう少し</h4>
+<p> 層の射についてもう少し調べておきます．今後は\(F\)が\(X\)上の層であることを\(F \in \operatorname {\mathrm{Sh}}(X)\)と書いてしまいます． </p>
+<section class="env env-proposition" id="proposition:isom_stalk"><h4 class="env-head"><a class="env-label" href="#proposition:isom_stalk">命題 1.1.17</a><span class="env-title">層の同型は茎の同型</span></h4><div class="env-body">
+<p> \(F,G \in \operatorname {\mathrm{Sh}}(X)\)と層の射\(\varphi \colon F \to G\)について，\(\varphi \)は同型であることと任意の\(x \in X\)に対して\(\varphi _x \colon F_x \to G_x\)は同型であることは同値である．</p>
+</div></section>
+<details class="proof" id="a0000000039"><summary>証明</summary><div class="proof-body">
+<p>層の射\(\varphi \colon F \to G\)が同型であるとは，逆射\(\psi \colon G \to F\)が存在することである．これは，任意の開部分集合\(U\)に対して\(\varphi _U \colon F(U) \to G(U)\)が同型であることと同値である． </p>
+<p>\(\Rightarrow \): 逆射\(\psi \colon G \to F\)が存在する．\(\psi \circ \varphi =\operatorname {id}_F\)かつ\(\varphi \circ \psi =\operatorname {id}_G\)であるから，\(x\)での茎をとれば\(\psi _x \circ \varphi _x = \operatorname {id}_{F_x}\)かつ\(\varphi _x \circ \psi _x =\operatorname {id}_{G_x}\)である．したがって，\(\varphi _x\)は同型．証明を読み直してみると，これは茎をとる操作が函手であることから従っている． </p>
+<p>\(\Leftarrow \): \(U\)を\(X\)の開部分集合として，\(\varphi _U\)が同型であることを示す． </p>
+<p>まず単射性を示す．\(s \in F(U)\)が\(\varphi _U(s)=0\)を満たしたとすると，任意の\(x \in U\)に対して\(\varphi _x(s_x)=\varphi _U(s)_x=0\)で\(\varphi _x\)は単射だから<span class="nobr">\(s_x=0\)．</span>ゆえに補題 <a href="subsec-sheafification.html#lemma:sheaf_section_equal">1.1.9</a>より\(s=0\)である． </p>
+<p>次に全射性を示す．\(t \in G(U)\)とする．任意の\(x \in U\)に対して\(\varphi _x\)は全射だから\(t_x=\varphi _x(s_x)\)と書けて，\(s_x\)はある\(U\)内の\(x\)の開近傍\(U_x\)と\(s_{U_x} \in F(U_x)\)を使って\(s_x=(s_{U_x})_x\)となる．すると\(t_x=\varphi _x(s_x)=\varphi _{U_x}(s_{U_x})_x\)となるので，ある\(U_x\)内の\(x\)の開近傍\(V_x\)が存在して\(t|_{V_x}=\varphi _{V_x}(s_{U_x}|_{V_x})\)となる．記号を簡単にするため\(s_{V_x} \coloneqq s_{U_x}|_{V_x}\)とおきなおそう．すると，任意の\(x,y\)に対して</p>
+<div class="display" id="a0000000040">
+  \[  \varphi _{V_x \cap V_y}(s_{V_x}|_{V_x \cap V_y}) = \varphi _{V_x}(s_{V_x})|_{V_x \cap V_y} = t|_{V_x \cap V_y} = \varphi _{V_x \cap V_y}(s_{V_y}|_{V_x \cap V_y})  \]
+</div>
+<p> であり，前半で示したことから\(\varphi _{V_x \cap V_y}\)は単射だから\(s_{V_x}|_{V_x \cap V_y}=s_{V_y}|_{V_x \cap V_y}\)である．\((V_x)_x\)は\(U\)の開被覆で\(F\)は層だから，ある\(s \in F(U)\)が存在して\(x \in U\)に対して\(s|_{V_x}=s_{V_x}\)となる．すると，任意の\(x \in U\)に対して\(\varphi _U(s)|_{V_x}=\varphi _{V_x}(s|_{V_x})=\varphi _{V_x}(s_{V_x})=t|_{V_x}\)であり，\(G\)は層だから\(\varphi _U(s)=t\)を得る．</p>
+</div></details>
+<section class="env env-remark" id="a0000000041"><h4 class="env-head"><span class="env-label">注意 1.1.18</span><span class="env-title">層化のもっとマシな証明</span></h4><div class="env-body">
+<p> 上の命題 <a href="subsec-abelian_category_sheaves.html#proposition:isom_stalk">1.1.17</a>を先に得ておけば層化の証明を次のように少しだけスマートにできる．定理 <a href="subsec-sheafification.html#theorem:sheafification">1.1.13</a>の記号\([F]\)を用いる． </p>
+<p>一般に，前層の射\(\varphi \colon F \to G\)に対して\([\varphi ] \colon [F] \to [G]\)が誘導され，これは\(\varphi ^+ \colon F^+ \to G^+\)に落ちていることがわかる．\(\theta ^G \colon G \to G^+\)はすべての茎で同型になることが示されているので，\(G\)が層ならば命題 <a href="subsec-abelian_category_sheaves.html#proposition:isom_stalk">1.1.17</a>より\(\theta ^G\)は同型である．この同型の逆射を合成して\(\widetilde{\varphi }\colon F^+ \to G\)が得られる．</p>
+</div></section>
+<h4 id="a0000000042">層の核と像</h4>
+<p> さて\(\operatorname {\mathrm{PSh}}(X)\)は前層の射に対して開部分集合ごとに核や像を定義することでアーベル圏になるのでした．層の場合にも同じことができるかを見てみましょう． </p>
+<section class="env env-lemma" id="a0000000043"><h4 class="env-head"><span class="env-label">補題 1.1.19</span><span class="env-title">層の射の開部分集合ごとの核は層</span></h4><div class="env-body">
+<p> \(\varphi \colon F \to G\)を層の射とする．\(K(U) \coloneqq \operatorname {Ker}\varphi _U\)と定めると\(K\)は層である．</p>
+</div></section>
+<details class="proof" id="a0000000044"><summary>証明</summary><div class="proof-body">
+<p>開部分集合の組\(U \subset V\)に対して，\(F\)の制限写像\(F(V) \to F(U)\)は\(K\)の制限写像\(K(V) \to K(U)\)を誘導する．貼り合わせ条件を確かめよう．開部分集合\(U\)と\(U\)の開被覆\((U_i)_{i \in I}\)に対して\(s_i \in K(U_i)\)が与えられ任意の\(i,j \in I\)に対して\(s_i|_{U_i \cap U_j}=s_j|_{U_i \cap U_j} \in K(U_i \cap U_j)\)を満たすとする．これらを\(s_i \in F(U_i)\)とみなせば，\(K\)の制限写像は\(F\)から誘導されたものなので\(F\)で貼り合わせ条件の仮定を満たすことがわかる．\(F\)は層だから，一意的に\(s \in F(U)\)が存在して任意の\(i \in I\)に対して\(s|_{U_i}=s_i\)を満たす．すると，任意の\(i \in I\)に対して\(s_i \in K(U_i)\)であったから\(\varphi _U(s)|_{U_i}=\varphi _{U_i}(s|_{U_i})=\varphi _{U_i}(s_i)=0\)である．\(G\)は層だから，これは\(\varphi _U(s)=0\)を意味する．ゆえに\(s \in K(U)\)である．</p>
+</div></details>
+<section class="env env-remark" id="a0000000045"><h4 class="env-head"><span class="env-label">注意 1.1.20</span><span class="env-title">層化の随伴との関係</span></h4><div class="env-body">
+<p> 層化函手は埋め込み函手\(\operatorname {\mathrm{Sh}}(X) \hookrightarrow \operatorname {\mathrm{PSh}}(X)\)の左随伴であった．上の補題は右随伴函手であるこの埋め込みが核を保つということからもわかる．</p>
+</div></section>
+<p>核については開部分集合ごとに考えることでめでたく層になりましたが，残念なことに像については次の例が示すように一般には層にはなりません． </p>
+<section class="env env-example" id="a0000000046"><h4 class="env-head"><span class="env-label">例 1.1.21</span><span class="env-title">層の射の開部分集合ごとの像は層とは限らない</span></h4><div class="env-body">
+<p> \(X=\mathbb {C}\)として\(X\)上の正則函数のなす層\(\mathcal{O}_X\)を考える．\(f \in \mathcal{O}_X(U)\)に対して\((d/dz)_U(f)=df/dz\)と定めると\(d/dz \colon \mathcal{O}_X \to \mathcal{O}_X\)は層の射である（微分は局所的！）．各開部分集合\(U\)に対して\(I(U)=\operatorname {Im}(d/dz)_U\)とすると，\(I\)は前層を定めるが層ではない． </p>
+<p>前層であることは上の補題のように普遍性から定まる写像を考えればよい．<span class="nobr">\(U=\mathbb {C}\setminus \{ 0\} \)，</span><span class="nobr">\(U_0=\mathbb {C}\setminus (-\infty ,0]\)，</span>\(U_1=\mathbb {C}\setminus [0,+\infty )\)とすると\((U_0,U_1)\)は\(U\)の開被覆である．\(U_0\)と\(U_1\)はどちらも単連結だから，\(1/z\)は\(U_0\)上でも\(U_1\)上でも原始函数を持つ．つまり\(1/z \in I(U_i)\)<span class="nobr">（\(i =0,1\)）</span>である．しかし\(1/z \not\in I(U)\)である．</p>
+</div></section>
+<p>層の射に対して開部分集合ごとの像の対応は層ではないですが，我々は前層に対して「一番近い層」を対応させる層化という道具を手に入れていたのでした．これを使って層の射の像を定義します． </p>
+<section class="env env-definition" id="a0000000047"><h4 class="env-head"><span class="env-label">定義 1.1.22</span><span class="env-title">層の核・像</span></h4><div class="env-body">
+<p> \(\varphi \colon F \to G\)を層の射とする．\(K(U) \coloneqq \operatorname {Ker}\varphi _U\)で定義した層を\(\operatorname {Ker}\varphi \)と書き，\(\varphi \)の<b class="bfseries">核</b>（kernel）と呼ぶ．さらに，\(I(U) \coloneqq \operatorname {Im}\varphi _U\)で定義した前層\(I\)の層化\(I^+\)を\(\operatorname {Im}\varphi \)と書き，\(\varphi \)の<b class="bfseries">像</b>（image）と呼ぶ．</p>
+</div></section>
+<p>次は茎をとる函手が完全であることと層化で茎は変わらないことから得られます． </p>
+<section class="env env-lemma" id="lemma:kernel_image_stalk"><h4 class="env-head"><a class="env-label" href="#lemma:kernel_image_stalk">補題 1.1.23</a><span class="env-title">核・像の茎は茎ごとの核・像</span></h4><div class="env-body">
+<p> 層の射\(\varphi \colon F \to G\)に対して，同型</p>
+<div class="display" id="a0000000048">
+  \[  (\operatorname {Ker}\varphi )_x \simeq \operatorname {Ker}\varphi _x, \quad (\operatorname {Im}\varphi )_x \simeq \operatorname {Im}\varphi _x  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<p>層化の普遍性から，このように定義した核と像が満たしてほしい普遍性を満たすこともチェックできます．こうして次がわかりました． </p>
+<section class="env env-theorem" id="a0000000049"><h4 class="env-head"><span class="env-label">定理 1.1.24</span><span class="env-title">層の圏はアーベル圏</span></h4><div class="env-body">
+<p> \(\operatorname {\mathrm{Sh}}(X)\)はアーベル圏である．</p>
+</div></section>
+<p>ここで後のために部分層・商層について準備しておきます． </p>
+<section class="env env-definition" id="a0000000050"><h4 class="env-head"><span class="env-label">定義 1.1.25</span><span class="env-title">商層</span></h4><div class="env-body">
+<p> \(F,G \in \operatorname {\mathrm{Sh}}(X)\)とする．\(F\)が\(G\)の<b class="bfseries">部分層</b>（subsheaf）であるとは，任意の開部分集合\(U\)に対して\(F(U) \subset G(U)\)であり任意の開部分集合の組\(U \subset V\)に対して\(\rho ^F_{U,V}=\rho ^G_{U,V}|_{F(V)}\)であることをいう．単射な層の射\(\iota \colon F \to G\)が存在すると言ってもよい．このとき，\(G/F\)を\(U\)に\(G(U)/F(U)\)を対応させる前層の層化として定めて\(G\)の\(F\)による<b class="bfseries">商層</b>（quotient sheaf）と呼ぶ．\(G/F =\operatorname{Coker}\iota \)と言ってもよい．</p>
+</div></section>
+<h4 id="a0000000051">層の完全列</h4>
+<p> 層の圏\(\operatorname {\mathrm{Sh}}(X)\)がアーベル圏であることがわかったので次のように層の完全列を考えることができます． </p>
+<section class="env env-definition" id="a0000000052"><h4 class="env-head"><span class="env-label">定義 1.1.26</span><span class="env-title">層の完全列</span></h4><div class="env-body">
+<p> 層の射の列\(F \xrightarrow {\varphi } G \xrightarrow {\psi } H\)が<b class="bfseries">完全</b>（exact）であるとは\(\operatorname {Ker}\psi = \operatorname {Im}\varphi \)を満たすことをいう．さらに長い列が完全であるとは，任意の連続する2つの射の列が完全であることをいう．</p>
+</div></section>
+<p>次は命題 <a href="subsec-abelian_category_sheaves.html#proposition:isom_stalk">1.1.17</a>と補題 <a href="subsec-abelian_category_sheaves.html#lemma:kernel_image_stalk">1.1.23</a>から従います． </p>
+<section class="env env-proposition" id="proposition:exact_stalk"><h4 class="env-head"><a class="env-label" href="#proposition:exact_stalk">命題 1.1.27</a><span class="env-title">層の列が完全であることは茎が完全であることと同値</span></h4><div class="env-body">
+<p> 層の射の列\(F \xrightarrow {\varphi } G \xrightarrow {\psi } H\)が完全であることと任意の\(x \in X\)に対して\(F_x \xrightarrow {\varphi _x} G_x \xrightarrow {\psi _x} H_x\)が完全であることは同値である．</p>
+</div></section>
+<p>上の命題 <a href="subsec-abelian_category_sheaves.html#proposition:exact_stalk">1.1.27</a>は，層の列が完全であることを知るには任意の点の近傍だけを見ればよいことを述べており，非常に役立つものです．これを使って次のような層の完全列を得ることができます． </p>
+<section class="env env-example" id="example:sheaf_exact_sequence"><h4 class="env-head"><a class="env-label" href="#example:sheaf_exact_sequence">例 1.1.28</a><span class="env-title">層の完全列の例</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(F\)を\(G\)の部分層とすると\(0 \to F \to G \to G/F \to 0\)は完全である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(X\)を\(\mathbb {C}\)の領域とする．このとき正則函数の層\(\mathcal{O}_X\)は有理型函数の層\(\mathcal{M}_X\)の部分層である．したがって，(i)の特殊な場合として\(0 \to \mathcal{O}_X \to \mathcal{M}_X \to \mathcal{M}_X /\mathcal{O}_X \to 0\)は完全である．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>再び\(X\)を\(\mathbb {C}\)の領域とする．\(\mathcal{O}^\times _X\)を\(0\)をとらない正則函数のなす層として乗法に関してアーベル群の層とみなす．層の射\(\psi \colon \mathcal{O}_X \to \mathcal{O}^\times _X\)を\(\psi _U(f) \coloneqq \exp (2\pi \sqrt{-1} f)\)と定めると\(0 \to \mathbb {Z}_X \to \mathcal{O}_X \xrightarrow {\psi } \mathcal{O}^\times _X \to 0\)は層の完全列である．実際，命題 <a href="subsec-abelian_category_sheaves.html#proposition:exact_stalk">1.1.27</a>より完全性を示すには任意の点の十分小さい開円盤での完全性を言えばよいが，このときは\(\log \)がとれるのでよい．</p>
+</li>
+<li class="labeled"><span class="item-label">(iv)</span><p>\(X\)を\(C^\infty \)級多様体として\(\mathcal{A}^k_X\)<span class="nobr">（\(k \in \mathbb {Z}_{\ge 0}\)）</span>を\(k\)次微分形式のなす層とする．外微分の写像\(d^k \colon \mathcal A^k_X \to \mathcal A^{k+1}_X\)は層の射である．また\(\mathbb {R}\)に付随する定数層\(\mathbb {R}_X\)は\(\mathcal A^0_X\)の部分層とみなせる．このとき，</p>
+<div class="display" id="a0000000053">
+  \[  0 \to \mathbb {R}_X \to \mathcal A^0_X \xrightarrow {d^0} \mathcal A^1_X \xrightarrow {d^1} \mathcal A^2_X \to \cdots  \]
+</div>
+<p> は層の完全列である．実際，命題 <a href="subsec-abelian_category_sheaves.html#proposition:exact_stalk">1.1.27</a>より完全性を示すには任意の点の十分小さい開球での完全性を言えばよいが，これはPoincaréの補題より正しい．</p>
+</li>
+<li class="labeled"><span class="item-label">(v)</span><p>\(P\)を正則函数係数の線形微分作用素として層の射\(P \colon \mathcal{O}_X \to \mathcal{O}_X\)とみなす．このとき，\(\mathcal{O}_X \xrightarrow {P} \mathcal{O}_X \to 0\)が完全，すなわち\(P\)が全射であることは微分方程式\(Pf=g\)が任意の\(g\)に対して局所可解であることと同値である．これはCauchy–Kovalevskayaの定理などに現れる状況である．</p>
+</li>
+</ol>
+</div></section>
+<p>上の例のように層の列が完全であるという状況はよく起こりチェックは容易ですが，それを\(U\)上の切断にすると完全かどうかわからなくなってしまいます．実際，上の例の(iii)では\(X\)が単連結でなければ\(\psi _X \colon \mathcal{O}_X(X) \to \mathcal{O}^\times _X(X)\)は全射ではありません．一般に</p>
+<div class="display" id="a0000000054">
+  \[  {\text{層の射}\varphi \colon F \to G\text{が全射}} \Longleftrightarrow \begin{aligned} &amp;  {\text{任意の開部分集合}U\text{と任意の}t \in G(U)\text{に対して，}} \\ &amp;  {U\text{の開被覆}(U_i)_{i \in I}\text{が存在して}t|_{U_i} \in \operatorname {Im}\varphi _{U_i}} \end{aligned}  \]
+</div>
+<p> しかわからないのです．まとめておくと，切断をとる函手については一般には次の左完全性しかわかりません． </p>
+<section class="env env-proposition" id="proposition:global_section_left_exact"><h4 class="env-head"><a class="env-label" href="#proposition:global_section_left_exact">命題 1.1.29</a><span class="env-title">切断函手の左完全性</span></h4><div class="env-body">
+<p> 任意の開部分集合\(U\)に対して，\(U\)上の切断を与える函手\(\Gamma (U;\ast ) \colon \operatorname {\mathrm{Sh}}(X) \to Ab\)は左完全函手である．すなわち，層の完全列\(0 \to F \xrightarrow {\varphi } G \xrightarrow {\psi } H \to 0\)に対して，\(0 \to F(U) \xrightarrow {\varphi _U} G(U) \xrightarrow {\psi _U} H(U)\)は完全である．</p>
+</div></section>
+<p>この命題は命題 <a href="subsec-abelian_category_sheaves.html#proposition:isom_stalk">1.1.17</a>と同様の議論で元をとることで証明できます．別のやり方として埋め込み函手\(\iota \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{PSh}}(X)\)は層化函手の右随伴なので左完全で\(\operatorname {\mathrm{PSh}}(X)\)の完全性は開部分集合ごとの完全性であることからも従います．命題 <a href="subsec-abelian_category_sheaves.html#proposition:global_section_left_exact">1.1.29</a>の最後\(\psi _U\)の全射性がわからないのはなんだか悲しいことです．たとえば上の例での\((\mathcal{M}_X/\mathcal{O}_X)(X)\)の元が\(\mathcal{M}_X(X)\)で大域的に書けるかや局所的には常に可解な微分方程式\(Pf=g\)が大域的に解けるかは興味があることだからです．これがいつ全射になるかの条件がわかるようになればうれしいですが判定する道具はあるのでしょうか？これが<b class="bfseries">（層係数）コホモロジー</b>というものです．実は左完全でしかなかった列の右側に<span class="nobr">\(H^1(U;F)\)，</span><span class="nobr">\(H^1(U;G)\)，</span><span class="nobr">\(H^1(U;H)\)，</span><span class="nobr">\(H^2(U;F)\)，</span>\(\dots \)と付け足していって</p>
+<div class="display" id="a0000000055">
+  \[  0 \to F(U) \xrightarrow {\varphi _U} G(U) \xrightarrow {\psi _U} H(U) \to H^1(U;F) \to H^1(U;G) \to H^1(U;H) \to H^2(U;F) \to \cdots  \]
+</div>
+<p> が完全になるようにできます．すると，\(H^1(U;F)\)を見ることで\(\psi _U\)の「全射でない具合」を見ることができます．うれしいですね．次節で説明します． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-sheafification.html"><small>前</small>1.1.2 層の定義と層化</a><a class="next" href="sect0002.html"><small>次</small> まとめ</a></nav></main></div>
+</body>
+</html>

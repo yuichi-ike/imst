@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.3.4 台の切り落としと相対コホモロジー – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details open><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html" aria-current="page"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-sheaf_cohomology.html">1 層と層係数コホモロジー</a> › <a href="section-operation.html">1.3 層に対する様々な演算</a></p><div class="title-row"><h1 id="subsec:relative_cohomology"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>Grothendieckの6演算には含まれていないものの便利な2つの演算について説明しておきます． </p>
+<h4 id="a0000000214">台の切り落とし操作</h4>
+<p> 局所閉部分集合の包含写像の固有順像を考えることで，茎が全く染み出さないように全体に広げる零延長が考えられたのでした．これを制限と合成することで次の台の切り落としを定義します． </p>
+<section class="env env-definition" id="a0000000215"><h4 class="env-head"><span class="env-label">定義 1.3.39</span><span class="env-title">台の切り落とし</span></h4><div class="env-body">
+<p> \(i \colon Z \hookrightarrow X\)を局所閉部分集合の包含写像とする．このとき，\(X\)上の層\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して</p>
+<div class="display" id="a0000000216">
+  \[  F_Z \coloneqq i_!i^{-1}F \in \operatorname {\mathrm{Sh}}(X)  \]
+</div>
+<p> と定める．また，\(X\)上の定数層\(M_X \in \operatorname {\mathrm{Sh}}(X)\)に対して，\((M_X)_Z\)を単に\(M_Z\)と書く．</p>
+</div></section>
+<section class="env env-remark" id="a0000000217"><h4 class="env-head"><span class="env-label">注意 1.3.40</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>「台の切り落とし函手」という用語は一般的ではないここだけの呼び方である．（プロ向けの釈明：超局所切り落とし（microlocal cut-off）という操作が別にあるが，こちらは底空間方向の切り落としなので単に切り落としと呼んだ．）</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>完全函手の合成として函手\((\ast )_Z \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(X)\)は完全函手である．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>\(M_Z\)の記号は文脈により\(Z\)上の層をあらわすことも\(X\)上の層をあらわすこともあるので注意が必要である．たとえば\(\mathbb {Z}_{[0,1]}\)は\([0,1]\)上の層かもしれないし\(\mathbb {R}\)上の層かもしれない．しかし，この記号は非常に便利なので<span class="cite">[<a href="sect0013.html#KS90">KS90</a>]</span>にならって用いる．</p>
+</li>
+<li class="labeled"><span class="item-label">(iv)</span><p>局所閉部分集合\(Z\)と\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して，\(\mathbb {Z}_Z \otimes F \simeq F_Z\)である．</p>
+</li>
+</ol>
+</div></section>
+<section class="env env-example" id="a0000000218"><h4 class="env-head"><span class="env-label">例 1.3.41</span><span class="env-title">開部分集合上の切断の空間もHomで回復可能</span></h4><div class="env-body">
+<p> \(j \colon U \hookrightarrow X\)を開部分集合の包含写像として\(F \in \operatorname {\mathrm{Sh}}(X)\)とすると，\(\mathop{{\mathcal{H}}om}\nolimits _X(\mathbb {Z}_U,F) \simeq j_* \mathop{{\mathcal{H}}om}\nolimits _U(\mathbb {Z}_U,F|_U) \simeq j_*F|_U\)である．特に\(\operatorname {Hom}(\mathbb {Z}_U,F) \simeq \Gamma (U;F)\)となる．</p>
+</div></section>
+<p>特異空間\(S\)があったとき，これを多様体\(X\)に\(i \colon S \hookrightarrow X\)と閉に埋め込んで\(\mathbb {Z}_S = i_*\mathbb {Z}_S \in \operatorname {\mathrm{Sh}}(X)\)を考えれば，\(H^n(X;\mathbb {Z}_S) \simeq H^n(S;\mathbb {Z}_S)\)なので\(X\)上の層のコホモロジーとして\(S\)のコホモロジーを取り出すことができます．実際，\(0 \to \mathbb {Z}_S \to I^\bullet \)を\(\operatorname {\mathrm{Sh}}(S)\)における入射分解（または脆弱分解）とすると，\(0 \to \mathbb {Z}_S \to i_*I^\bullet \)は\(\operatorname {\mathrm{Sh}}(X)\)における入射分解（または脆弱分解）だから上の同型が成り立ちます． </p>
+<p>たとえば固有基底変換を使うことで，2つの\(X\)の局所閉部分集合\(Z\)と\(Z'\)に対して\((F_Z)_{Z'} \simeq F_{Z \cap Z'}\)となることがわかります．閉部分集合の包含写像\(i \colon Z \hookrightarrow X\)に対しては\(F_Z \simeq i_*i^{-1}F\)なので，随伴から定まる自然な層の射\(F \to F_Z\)が存在します．この射は\(Z\)上の茎では恒等写像を誘導するものです．一方で開部分集合の包含写像\(j \colon U \hookrightarrow X\)に対しては，零延長と制限の随伴から定まる自然な層の射\(F_U \to F\)が存在します．これも\(U\)上の茎では恒等写像を誘導します．つまり，<b class="bfseries">閉の場合は大きい方から小さい方に</b>射があり，<b class="bfseries">開の場合は小さい方から大きい方に</b>射があります．どちらかの随伴を思い出してやることですぐにどっち向きか判断できます（ちなみに著者は閉の場合の随伴を思い出して開は逆だとやっています）．これらの誘導された射について次の完全列たちが存在します．1つ目は切除・2つ目と3つ目はMayer–Vietorisの層理論版だと思うことができます． </p>
+<section class="env env-proposition" id="proposition:cut-off_exact"><h4 class="env-head"><a class="env-label" href="#proposition:cut-off_exact">命題 1.3.42</a><span class="env-title">台の切り落としに付随する完全列</span></h4><div class="env-body">
+<p> \(F \in \operatorname {\mathrm{Sh}}(X)\)とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(Z\)を\(X\)の閉部分集合とすると，層の列</p>
+<div class="display" id="a0000000219">
+  \[  0 \to F_{X \setminus Z} \to F \to F_Z \to 0  \]
+</div>
+<p> は完全である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(Z_1\)と\(Z_2\)を\(X\)の2つの閉部分集合とすると，層の列</p>
+<div class="display" id="a0000000220">
+  \[  0 \to F_{Z_1 \cup Z_2} \to F_{Z_1} \oplus F_{Z_2} \to F_{Z_1 \cap Z_2} \to 0  \]
+</div>
+<p> は完全である．ここで，1つ目の射は自然な射\(F_{Z_1 \cup Z_2} \to F_{Z_1}\)と\(F_{Z_1 \cup Z_2} \to F_{Z_2}\)の直和で，2つ目の射は自然な射\(F_{Z_1} \to F_{Z_1 \cap Z_2}\)と\(F_{Z_2} \to F_{Z_1 \cap Z_2}\)の差で定まるものである．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>\(U_1\)と\(U_2\)を\(X\)の2つの開部分集合とすると，層の列</p>
+<div class="display" id="a0000000221">
+  \[  0 \to F_{U_1 \cap U_2} \to F_{U_1} \oplus F_{U_2} \to F_{U_1 \cup U_2} \to 0  \]
+</div>
+<p> は完全である．射は(ii)と類似のものである．</p>
+</li>
+</ol>
+</div></section>
+<p>こうして，層のレベルで切除やMayer–Vietorisを考えることで，ある意味で「仮想的に」空間を切ったり貼ったりというような操作ができることが層理論の良いところのひとつだと思います． </p>
+<section class="env env-example" id="example:cohomology_computation"><h4 class="env-head"><a class="env-label" href="#example:cohomology_computation">例 1.3.43</a><span class="env-title">定数層コホモロジーの計算例</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(n \in \mathbb {Z}_{\ge 1}\)として\(S^n\)を\(n\)次元球面とすると，</p>
+<div class="display" id="a0000000222">
+  \[  H^k(S^n;\mathbb {Z}_{S^n}) = \begin{cases}  \mathbb {Z}&amp;  (k=0,n) \\ 0 &amp;  (k \neq 0,n) \end{cases}  \]
+</div>
+<p> である（上の層のMayer–Vietorisを使うか特異コホモロジーと同型であることを使えばよい）．\(S^n\)上の層の完全列\(0 \to \mathbb {Z}_{S^n \setminus \mathrm{pt}} \to \mathbb {Z}_{S^n} \to \mathbb {Z}_{\mathrm{pt}} \to 0\)のコンパクト台コホモロジーの長完全列を考えて，零延長のところで述べた注意の同型を用いると</p>
+<div class="display diagram"><img alt="\xymatrix{
+          0 \ar[r] &amp; H^0_c(S^n \setminus \pt;\bZ_{S^n \setminus \pt}) \ar[r] &amp; H^0_c(S^n;\bZ_{S^n}) \ar[r] &amp; H^0_c(\pt;\bZ_\pt) \ar `[rd] `[l] `[dlll] `^r[dll] [dll] &amp; \\
+          &amp; H^1_c(S^n \setminus \pt;\bZ_{S^n \setminus \pt}) \ar[r] &amp; H^1_c(S^n;\bZ_{S^n}) \ar[r] &amp; \cdots &amp; \\
+          &amp; &amp; \cdots \ar[r] &amp; H^{k-1}_c(\pt;\bZ_\pt) \ar `[rd] `[l] `[dlll] `^r[dll] [dll] &amp; \\
+          &amp; H^k_c(S^n \setminus \pt;\bZ_{S^n \setminus \pt}) \ar[r] &amp;  H^k_c(S^n;\bZ_{S^n}) \ar[r] &amp; H^k_c(\pt;\bZ_\pt) \ar `[rd] `[l] `[dlll] `^r[dlll] [dll] &amp; \\
+          &amp; H^{k+1}_c(S^n \setminus \pt;\bZ_{S^n \setminus \pt}) \ar[r] &amp; \cdots &amp; &amp;
+        }" loading="lazy" src="img/dfbf827835e9e.svg" style="width:40.90em"/></div>
+<p> が得られる．\(S^n\)と\(\mathrm{pt}\)はコンパクトなので，これらについては普通のコホモロジーと等しく，\(S^n \setminus \mathrm{pt}\)は\(\mathbb {R}^n\)と同相なので\(H^k_c(S^n \setminus \mathrm{pt};\mathbb {Z}_{S^n \setminus \mathrm{pt}}) \simeq H^k_c(\mathbb {R}^n;\mathbb {Z}_{\mathbb {R}^n})\)であることに注意する．\(H^k(\mathrm{pt};\mathbb {Z}_\mathrm{pt})=0\)<span class="nobr">（\(k \ge 1\)）</span>であることと，\(\mathbb {Z}=H^0(S^n;\mathbb {Z}_{S^n}) \to H^0_c(\mathrm{pt};\mathbb {Z}_\mathrm{pt}) = \mathbb {Z}\)は恒等写像であることを用いると</p>
+<div class="display" id="a0000000223">
+  \[  H^k_c(\mathbb {R}^n;\mathbb {Z}_{\mathbb {R}^n}) = \begin{cases}  \mathbb {Z}&amp;  (k=n) \\ 0 &amp;  (k \neq n) \end{cases}  \]
+</div>
+<p> が得られる．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(n\ge 2\)として\(X = \bigvee _{i=1}^\mu S^n\)を考え，\(\mathrm{pt}\)でウエッジ和の基点をあらわす．\(X\)上の層の完全列\(0 \to \mathbb {Z}_{X \setminus \mathrm{pt}} \to \mathbb {Z}_X \to \mathbb {Z}_\mathrm{pt}\to 0\)のコンパクト台コホモロジーの長完全列を考えて，\(X \setminus \mathrm{pt}\)が\(\bigsqcup _{i=1}^\mu \mathbb {R}^n\)と同相であることおよび(i)の計算結果を用いると</p>
+<div class="display" id="a0000000224">
+  \[  H^k(X;\mathbb {Z}_X)= \begin{cases}  \mathbb {Z}&amp;  (k=0) \\ \mathbb {Z}^\mu &amp;  (k=n) \\ 0 &amp;  (k \neq 0,n) \end{cases}  \]
+</div>
+<p> が得られる（\(n=1\)でも同じ結果が成立するがもう少し議論が必要）．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>\(\mathbb {Z}_{(0,\infty )} \in \operatorname {\mathrm{Sh}}(\mathbb {R})\)を考える（これは\(\mathbb {R}\)上の層の意味）．零延長のところで述べた注意から\(H^k_c(\mathbb {R};\mathbb {Z}_{(0,\infty )}) \simeq H^k_c((0,\infty );\mathbb {Z}_{(0,\infty )})\)（右辺の層は\((0,\infty )\)上の意味）で\((0,\infty )\)は\(\mathbb {R}\)と同相だから</p>
+<div class="display" id="a0000000225">
+  \[  H^k_c(\mathbb {R};\mathbb {Z}_{(0,\infty )}) = \begin{cases}  \mathbb {Z}&amp;  (k=1) \\ 0 &amp;  (k \neq 1) \end{cases}  \]
+</div>
+<p> である．一方で，\(\mathbb {R}\)上の層の完全列\(0 \to \mathbb {Z}_{(0,\infty )} \to \mathbb {Z}_\mathbb {R}\to \mathbb {Z}_{(-\infty ,0]} \to 0\)のコホモロジー長完全列を考えると，\(H^k(\mathbb {R};\mathbb {Z}_\mathbb {R}) \to H^k(\mathbb {R};\mathbb {Z}_{(-\infty ,0]}) \simeq H^k((-\infty ,0];\mathbb {Z}_{(-\infty ,0]})\)は\(k=0\)で\(\operatorname {id}\colon \mathbb {Z}\xrightarrow {\sim }\mathbb {Z}\)で\(k\neq 0\)で両者とも\(0\)で常に同型であることから，\(H^k(\mathbb {R};\mathbb {Z}_{(0,\infty )})=0\)<span class="nobr">（\(k \in \mathbb {Z}_{\ge 0}\)）</span>である．コンパクト台の場合と通常の場合で異なることに注意する．</p>
+</li>
+</ol>
+</div></section>
+<h4 id="a0000000226">相対コホモロジー</h4>
+<p> ここでは位相空間の対のコホモロジーの層バージョンである相対コホモロジーというものについて説明します．まずモチベーションについて話します． </p>
+<p>\(U\)を\(X\)の開部分集合，\(F \in \operatorname {\mathrm{Sh}}(X)\)を\(X\)上の層とします．このとき，制限写像\(\Gamma (X;F) \to \Gamma (U;F)\)に興味があるとしましょう．たとえば，\(U\)上の切断を\(X\)上にのばせるか？・のばせる際にそれは一意か？などに興味があることがあります．もっと一般に任意の\(n \in \mathbb {Z}_{\ge 0}\)に対して，コホモロジーの間に写像\(H^n(X;F) \to H^n(U;F)\)が誘導されています．実際，\(F\)の入射分解\(0 \to F \to I^\bullet \)をとれば，補題 <a href="subsec-proper_direct_image.html#lemma:injective_restriction">1.3.35</a>より\(0 \to F|_U \to I^\bullet |_U\)は\(F|_U\)の入射分解で，制限写像\(\Gamma (X;I^\bullet ) \to \Gamma (U;I^\bullet |_U)\)がコホモロジーにも制限写像を引き起こします．このとき，\(U\)上のコホモロジー類を\(X\)上にのばせるか？・それは一意か？を調べるためにこれらの写像に興味があるとします．これは写像に関する問いですが，この問いを調べることができる対象があったらうれしいわけです．これを可能にするのが相対コホモロジーというものです．結論からいうと\(Z=X \setminus U\)として\(H^n_Z(X;F)\)というアーベル群を定めて，長完全列</p>
+<div class="display diagram"><img alt="\xymatrix{
+      0 \ar[r] &amp; H^0_Z(X;F) \ar[r] &amp; \Gamma(X;F) \ar[r] &amp; \Gamma(U;F) \ar `[rd] `[l] `[dlll] `^r[dll]^{\delta^0} [dll] &amp; \\
+      &amp; H^1_Z(X;F) \ar[r] &amp; H^1(X;F) \ar[r] &amp; \cdots &amp; \\
+      &amp; &amp; \cdots \ar[r] &amp; H^{n-1}(U;F) \ar `[rd] `[l] `[dlll] `^r[dll]^{\delta^{n-1}} [dll] &amp; \\
+      &amp; H^n_Z(X;F) \ar[r] &amp;  H^n(X;F) \ar[r] &amp; H^n(U;F) \ar `[rd] `[l] `[dlll] `^r[dlll]^{\delta^n} [dll] &amp; \\
+      &amp; H^{n+1}_Z(X;F) \ar[r] &amp; \cdots &amp; &amp;
+    }" loading="lazy" src="img/deee481413ddd.svg" style="width:33.53em"/></div>
+<p> が得られます．すると，\(H^n_Z(X;F)\)たちを見ることでコホモロジーに誘導される制限写像が単射・全射・同型かがわかるという仕組みになります．このように射に関する情報をエンコードする対象があるとうれしいわけです． </p>
+<p>より一般に\(Z\)を\(X\)の局所閉部分集合，\(F \in \operatorname {\mathrm{Sh}}(X)\)として，\(H^n_Z(X;F)\)を定義しましょう．まず\(0\)次について\(\Gamma _Z(X;F)\)を定めて，その右導来函手として\(H^n_Z(X;F)\)を定めます．\(Z\)を閉部分集合として含む\(X\)の開部分集合\(U\)をとって，</p>
+<div class="display" id="a0000000227">
+  \[  \Gamma _Z(U;F) \coloneqq \operatorname {Ker}(\rho _{U \setminus Z, U} \colon \Gamma (U;F) \to \Gamma (U \setminus Z;F))  \]
+</div>
+<p> と定めます．すなわち，\(U\)上の\(F\)の切断\(s\)であって\(\operatorname{supp}(s) \subset Z\)となるものです．上で見た長完全列の最初の部分がほしいので，このように定義しました．\(Z\)を閉部分集合として含み\(V \subset U\)を満たす\(X\)の開部分集合\(V\)をとってくると，制限写像から誘導される自然な写像\(\Gamma _Z(U;F) \to \Gamma _Z(V;F)\)は同型になります．実際，単射は切断の台が\(Z\)に含まれていることから，全射は\(U \setminus Z\)で\(0\)として貼り合わせればよいからです．したがって，\(\Gamma _Z(U;F)\)は\(Z\)を閉部分集合として含む\(X\)の開部分集合\(U\)のとり方によらないので，これを\(\Gamma _Z(X;F)\)と書きます．\(\Gamma _Z(X;F)\)は\(\Gamma (U;F)\)の部分加群であることから，函手\(\Gamma _Z(X;\ast ) \colon \operatorname {\mathrm{Sh}}(X) \to Ab\)は左完全函手です．また，\(U \mapsto \Gamma _{Z \cap U}(U;F)\)という対応は\(X\)上の層を定めることがチェックできます． </p>
+<section class="env env-definition" id="a0000000228"><h4 class="env-head"><span class="env-label">定義 1.3.44</span><span class="env-title">相対（局所）コホモロジー</span></h4><div class="env-body">
+<p> \(Z\)を\(X\)の局所閉部分集合，\(F \in \operatorname {\mathrm{Sh}}(X)\)を\(X\)上の層とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>上で定めた左完全函手\(\Gamma _Z(X;\ast ) \colon \operatorname {\mathrm{Sh}}(X) \to Ab\)の右導来函手\(\mathrm{R}^n\Gamma _Z(X;\ast ) \colon \operatorname {\mathrm{Sh}}(X) \to Ab\)を考える．\(H^n_Z(X;F) \coloneqq \mathrm{R}^n\Gamma _Z(X;F)\)と書き，\(n\)次の\(Z\)に台を持つ<b class="bfseries">相対コホモロジー</b>（relative cohomology）または<b class="bfseries">局所コホモロジー</b>（local cohomology）と呼ぶ．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(U \mapsto \Gamma _{Z \cap U}(U;F)\)なる対応で定まる層を\(\Gamma _Z(F)\)と書き，\(Z\)に台を持つ切断の層とも呼ぶ．</p>
+</li>
+</ol>
+</div></section>
+<section class="env env-remark" id="a0000000229"><h4 class="env-head"><span class="env-label">注意 1.3.45</span><span class="env-title">相対・局所コホモロジーの名称について</span></h4><div class="env-body">
+<p> 佐藤幹夫の系列は\(H^n_Z(X;F)\)のことを相対コホモロジーと呼ぶことが多く，Grothendieckの系列は局所コホモロジーと呼ぶことが多いようである．以下では相対コホモロジーと呼称する．</p>
+</div></section>
+<p>定義から\(\Gamma (X;\Gamma _Z(F)) \simeq \Gamma _Z(X;F)\)となります．函手\(\Gamma _Z \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(X), F \mapsto \Gamma _Z(F)\)も左完全函手となることがわかるので，その右導来函手\(\mathrm{R}^n\Gamma _Z\)も考えることができ\(H^n_Z \coloneqq \mathrm{R}^n\Gamma _Z\)と書きます．これらの函手について基本的な性質をまとめておきましょう． </p>
+<section class="env env-proposition" id="a0000000230"><h4 class="env-head"><span class="env-label">命題 1.3.46</span><span class="env-title">局所閉部分集合に台を持つ切断の層の性質</span></h4><div class="env-body">
+<p> \(Z\)を\(X\)の局所閉部分集合，\(F \in \operatorname {\mathrm{Sh}}(X)\)を\(X\)上の層とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(Z=U\)が\(X\)の開部分集合で\(j \colon U \hookrightarrow X\)を包含写像とすると，同型\(\Gamma _U(F) \simeq j_*j^{-1}F\)が成り立つ．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(Z'\)を別の\(X\)の局所閉部分集合とすると，自然同値\(\Gamma _{Z \cap Z'} \simeq \Gamma _{Z'} \circ \Gamma _Z\)が成り立つ．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>\(Z'\)を\(Z\)の閉部分集合とすると，層の列\(0 \to \Gamma _{Z'}(F) \to \Gamma _Z(F) \to \Gamma _{Z \setminus Z'}(F)\)は完全である．</p>
+</li>
+<li class="labeled"><span class="item-label">(iv)</span><p>同型\(\mathop{{\mathcal{H}}om}\nolimits (\mathbb {Z}_Z,F) \simeq \Gamma _Z(F)\)が成り立つ．</p>
+</li>
+<li class="labeled"><span class="item-label">(v)</span><p>\(G \in \operatorname {\mathrm{Sh}}(X)\)を別の\(X\)上の層とすると，自然な同型\(\mathop{{\mathcal{H}}om}\nolimits (F_Z,G) \simeq \mathop{{\mathcal{H}}om}\nolimits (F,\Gamma _Z(G))\)が成り立つ．</p>
+</li>
+</ol>
+</div></section>
+<details class="proof" id="a0000000231"><summary>証明（概略）</summary><div class="proof-body">
+<p> (i)：\(U\)を閉部分集合として含む\(X\)の開部分集合として\(U\)自身がとれることから従う． </p>
+<p>(ii)と(iii)：やればできるので省略． </p>
+<p>(iv)：\(Z=U\)が開部分集合の場合は，\(j \colon U \hookrightarrow X\)を包含写像として\(\mathop{{\mathcal{H}}om}\nolimits _X(\mathbb {Z}_Z,F) \simeq j_* \mathop{{\mathcal{H}}om}\nolimits _U(\mathbb {Z}_U,j^{-1}F) \simeq j_*j^{-1}F\)であるからよい．\(Z\)が閉部分集合の場合は層の完全列\(0 \to \mathbb {Z}_{X \setminus Z} \to \mathbb {Z}_X \to \mathbb {Z}_Z \to 0\)に左完全函手\(\mathop{{\mathcal{H}}om}\nolimits (\ast ,F)\)を施すと，層の完全列</p>
+<div class="display diagram"><img alt="\xymatrix{
+      0 \ar[r] &amp; \cHom(\bZ_Z,F) \ar[r] &amp; \cHom(\bZ_X,F) \ar[r] \ar@{=}[d] &amp; \cHom(\bZ_{X \setminus Z},F) \ar@{=}[d] \\
+      &amp; &amp; F \ar[r] &amp; \Gamma_{X \setminus Z}(F)
+    }" loading="lazy" src="img/dd087ff2e109c.svg" style="width:33.31em"/></div>
+<p> が得られる．層の完全列\(0 \to \Gamma _Z(F) \to F \to \Gamma _{X \setminus Z}(F)\)と比較するとほしい同型が得られる．一般の局所閉部分集合の場合は(ii)を使えばよい． </p>
+<p>(v)：\(F_Z \simeq F \otimes \mathbb {Z}_Z\)であったので，</p>
+<div class="display" id="a0000000232">
+  \[  \mathop{{\mathcal{H}}om}\nolimits (F_Z, G) \simeq \mathop{{\mathcal{H}}om}\nolimits (F \otimes \mathbb {Z}_Z,G) \simeq \mathop{{\mathcal{H}}om}\nolimits (F,\mathop{{\mathcal{H}}om}\nolimits (\mathbb {Z}_Z,G)) \simeq \mathop{{\mathcal{H}}om}\nolimits (F,\Gamma _Z(G))  \]
+</div>
+<p> が得られる．</p>
+</div></details>
+<p>脆弱層に対しては次もすぐにチェックできます． </p>
+<section class="env env-lemma" id="lemma:relative_exact_flabby"><h4 class="env-head"><a class="env-label" href="#lemma:relative_exact_flabby">補題 1.3.47</a><span class="env-title">脆弱層に対する相対コホモロジーの完全列</span></h4><div class="env-body">
+<p> \(F \in \operatorname {\mathrm{Sh}}(X)\)を\(X\)上の脆弱層とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(Z\)を\(X\)の局所閉部分集合とすると，\(\Gamma _Z(F)\)も脆弱層である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(Z\)を\(X\)の局所閉部分集合，\(Z'\)を\(Z\)の閉部分集合とすると層の列</p>
+<div class="display" id="a0000000233">
+  \[  0 \to \Gamma _{Z'}(F) \to \Gamma _Z(F) \to \Gamma _{Z \setminus Z'}(F) \to 0  \]
+</div>
+<p> は完全である．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>\(Z_1\)と\(Z_2\)を\(X\)の2つの閉部分集合とすると，層の列</p>
+<div class="display" id="a0000000234">
+  \[  0 \to \Gamma _{Z_1 \cap Z_2}(F) \to \Gamma _{Z_1}(F) \oplus \Gamma _{Z_2}(F) \to \Gamma _{Z_1 \cup Z_2}(F) \to 0  \]
+</div>
+<p> は完全である．ここで1つ目の射は自然な射の直和で2つ目の射は自然な射の差である．</p>
+</li>
+<li class="labeled"><span class="item-label">(iv)</span><p>\(U_1\)と\(U_2\)を\(X\)の2つの開部分集合とすると，層の列</p>
+<div class="display" id="a0000000235">
+  \[  0 \to \Gamma _{U_1 \cup U_2}(F) \to \Gamma _{U_1}(F) \oplus \Gamma _{U_2}(F) \to \Gamma _{U_1 \cap U_2}(F) \to 0  \]
+</div>
+<p> は完全である．射は(iii)と類似のものである．</p>
+</li>
+</ol>
+</div></section>
+<p>上の補題の(i)を使えば，(ii)–(iv)の大域切断をとったものも完全列となることに注意しましょう．台の切り落としのときとは逆で，<b class="bfseries">閉の場合は小さい方から大きい方に</b>射があり，<b class="bfseries">開の場合は大きい方から小さい方に</b>射があることにも注意します． </p>
+<p>さて，左完全函手の右導来函手は入射分解をとって，そこに函手を施してコホモロジーをとるのでした．入射的層は脆弱なので，\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して入射分解\(0 \to F \to I^\bullet \)をとり，たとえば上の補題の(ii)を使うと</p>
+<div class="display" id="a0000000236">
+  \[  0 \to \Gamma _{Z'}(X;I^\bullet ) \to \Gamma _Z(X;I^\bullet ) \to \Gamma _{Z \setminus Z'}(X;I^\bullet ) \to 0  \]
+</div>
+<p> は複体の完全列になります．ここから，相対コホモロジーの長完全列</p>
+<div class="display diagram"><img alt="\xymatrix{
+      0 \ar[r] &amp; \Gamma_{Z'}(X;F) \ar[r] &amp; \Gamma_Z(X;F) \ar[r] &amp; \Gamma_{Z \setminus Z'}(X;F) \ar `[rd] `[l] `[dlll] `^r[dll]^{\delta^0} [dll] &amp; \\
+      &amp; H^1_{Z'}(X;F) \ar[r] &amp; H^1_Z(X;F) \ar[r] &amp; \cdots &amp; \\
+      &amp; &amp; \cdots \ar[r] &amp; H^{n-1}_{Z \setminus Z'}(X;F) \ar `[rd] `[l] `[dlll] `^r[dll]^{\delta^{n-1}} [dll] &amp; \\
+      &amp; H^n_{Z'}(X;F) \ar[r] &amp;  H^n_Z(X;F) \ar[r] &amp; H^n_{Z \setminus Z'}(X;F) \ar `[rd] `[l] `[dlll] `^r[dlll]^{\delta^n} [dll] &amp; \\
+      &amp; H^{n+1}_{Z'}(X;F) \ar[r] &amp; \cdots &amp; &amp;
+    }" loading="lazy" src="img/d5a4bc69a0a82.svg" style="width:34.01em"/></div>
+<p> が得られます．\(Z=X\)の場合が最初にほしいと言った長完全列でした．(iii)と(iv)を使えばMayer–Vietoris長完全列の類似が得られます． </p>
+<section class="env env-example" id="example:hyperfunction"><h4 class="env-head"><a class="env-label" href="#example:hyperfunction">例 1.3.48</a><span class="env-title">相対コホモロジーと佐藤超函数</span></h4><div class="env-body">
+<p> \(\mathbb {C}\)上の正則函数の層\(\mathcal{O}_\mathbb {C}\)と\(\mathbb {R}\subset \mathbb {C}\)に関する相対コホモロジーを考えると，完全列</p>
+<div class="display" id="a0000000237">
+  \[  0 \to \Gamma _\mathbb {R}(\mathbb {C};\mathcal{O}_\mathbb {C}) \to \Gamma (\mathbb {C};\mathcal{O}_\mathbb {C}) \to \Gamma (\mathbb {C}\setminus \mathbb {R};\mathcal{O}_\mathbb {C}) \to H^1_\mathbb {R}(\mathbb {C};\mathcal{O}_\mathbb {C}) \to H^1(\mathbb {C};\mathcal{O}_\mathbb {C})  \]
+</div>
+<p> が得られる．解析接続の一意性から\(\Gamma _\mathbb {R}(\mathbb {C};\mathcal{O}_\mathbb {C})=0\)であり，定理 <a href="subsec-flabby_cohomology.html#theorem:mittag-leffler">1.2.20</a>の証明中で示したように，\(H^1(\mathbb {C};\mathcal{O}_\mathbb {C})=0\)である．ゆえに，\(H^1_\mathbb {R}(\mathbb {C};\mathcal{O}_\mathbb {C}) \simeq \Gamma (\mathbb {C}\setminus \mathbb {R};\mathcal{O}_\mathbb {C}) /\Gamma (\mathbb {C};\mathcal{O}_\mathbb {C})\)である．これを\(\mathbb {R}\)上の佐藤超函数の空間\(\mathcal{B}_\mathbb {R}(\mathbb {R})\)と呼ぶのであった．相対コホモロジーの層バージョンを使えば，\(\mathcal{B}_\mathbb {R}\coloneqq H^1_\mathbb {R}(\mathcal{O}_\mathbb {C})\)として\(\mathbb {R}\)上の<b class="bfseries">佐藤超函数の層</b>\(\mathcal{B}_\mathbb {R}\)も定義できる．高次元でも\(\mathcal{B}_{\mathbb {R}^n} \coloneqq H^n_{\mathbb {R}^n}(\mathcal{O}_{\mathbb {C}^n})\)と定めて，\(\mathbb {R}^n\)上の佐藤超函数の層と呼ぶ（本当は相対向き付け層をテンソルしないといけない）．余談だが高次元でも\(H^k_{\mathbb {R}^n}(\mathcal{O}_{\mathbb {C}^n})=0\)<span class="nobr">（\(k \neq n\)）</span>という消滅定理が成り立ち，消えていない相対コホモロジーの層を佐藤超函数の層と定義する．</p>
+</div></section>
+<p>さて，相対コホモロジーの層を使うことで上で得た切断の長完全列を局所的に見ることもできます．たとえば<span class="nobr">\(X=\mathbb {R}^2\)，</span><span class="nobr">\(Z=\{  (x,y) \in \mathbb {R}^2 \mid y \ge 0 \} \)，</span><span class="nobr">\(U \coloneqq X \setminus Z\)，</span>\(F \in \operatorname {\mathrm{Sh}}(X)\)としてみます．もし，相対コホモロジーの層\(H^n_Z(F)\)の\(0 =(0,0) \in X\)での茎が\(H^n_Z(F)_0 =0\)<span class="nobr">（\(n \in \mathbb {Z}_{\ge 0}\)）</span>を満たしたとしましょう．すると，長完全列で帰納極限をとることで</p>
+<div class="display" id="a0000000238">
+  \[  0= \varinjlim _{0 \in B} H^n_Z(B;F) \to \varinjlim _{0 \in B} H^n(B;F) \xrightarrow {\sim }\varinjlim _{0 \in B} H^n(U \cap B;F) \to \varinjlim _{0 \in B} H^{n+1}_Z(B;F)=0  \]
+</div>
+<p> という同型が得られます．これは何を言っているかというと\(U=\{ (x,y) \in \mathbb {R}^2 \mid y \lt 0\} \)上の任意のコホモロジー類は\(0\)の近傍に一意的に拡張できるということです．これは\(0\)において\((0,1)\)の方向に一意的に拡張できると思うことができます（\((0,1)\)の方向に「解析接続できる」という気持ち）．\(Z\)を他の半空間にすればいろいろな方向への一意拡張可能性を調べられると思いませんか？これが超局所層理論で重要な道具である<b class="bfseries">マイクロ台</b>の考え方そのものなのです．詳しくは第<a href="chapter-microlocal.html">3</a>章で説明します． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-proper_direct_image.html"><small>前</small>1.3.3 固有順像</a><a class="next" href="sect0004.html"><small>次</small> まとめ</a></nav></main></div>
+</body>
+</html>

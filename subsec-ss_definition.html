@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.1.1 マイクロ台の定義 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details open><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html" aria-current="page"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-microlocal.html">3 超局所層理論</a> › <a href="section-ss.html">3.1 層のマイクロ台と圏論的超局所化</a></p><div class="title-row"><h1 id="subsec:ss_definition"><span class="num">3.1.1</span> マイクロ台の定義</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>超局所層理論は何かというといろいろな答えがありうると思うのですが，ひとつの捉え方は「<b class="bfseries">層に対するモース理論</b>」（のようなもの）というものです．モース理論は多様体上のモース函数\(\varphi \colon X \to \mathbb {R}\)があったときに，その劣位集合\(\{ \varphi \lt c\} =\{ x \in X \mid \varphi (x)\lt c \} \)のトポロジーが\(c \in \mathbb {R}\)によってどのように変化するかを知ることができるものでした．そこでは\(c\)が\(\varphi \)の臨界値を越えるときのみにトポロジーの変化が起こるのでした．特に，モース理論によって\(\mathbf{k}\)係数のコホモロジー\(H^n(\{ \varphi \lt c\} ;\mathbf{k})\)の変化も知ることができます．ここで係数を定数層\(\mathbf{k}_X\)から一般の層（正確には層の導来圏の対象）\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に取り替えて，\(F\)係数の劣位集合のコホモロジー\(H^n(\{ \varphi \lt c\} ;F)\)については何がわかるだろうか？という問いが考えられます．このとき，\(c\)がどんな値を越えるときにコホモロジーが変化しうるでしょうか？これを記述するのが層のマイクロ台というものなのです． </p>
+<p>さてマイクロ台を定義するために，以下\(X\)を境界のない\(C^\infty \)級多様体とします．このとき，\(\pi \colon T^*X \to X\)で\(X\)の余接束をあらわし，その局所斉次座標を\((x;\xi )\)であらわします．「<b class="bfseries">超局所</b>（microlocal）」という言葉は「余接束内で局所」という意味で佐藤幹夫一派が使いだしたと言われています．つまり超局所とは考えている多様体\(X\)内で局所的に考えるのみならず，その（余）方向である余接束も考えて解析することをいいます．層\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)のマイクロ台\(\operatorname{SS}(F)\)は余接束\(T^*X\)内の部分集合として定義されます．正確な定義を与える前に，マイクロ台の気持ちを説明しておきましょう．\(X=\mathbb {R}\)のとき，余接束の点\(p=(x_0;\xi _0) \in T^*X\)がマイクロ台に入っていない，つまり\(p \not\in \operatorname{SS}(F)\)であるとは\(p\)の方向にすべてのコホモロジー類が少しは一意的に拡張できることをいいます．もっと正確に言うと，\(p\)が定める半空間\(\Omega =\{ x \in X \mid \langle \xi _0, x-x_0 \rangle \lt 0 \} \)上の任意のコホモロジー類が\(x_0\)を中心とした十分小さい球\(B\)を付け加えた空間に一意的に拡張できる，すなわち任意の\(n \in \mathbb {Z}\)に対して，制限写像</p>
+<div class="display" id="a0000000528">
+  \[  \varinjlim _{x_0 \in B} H^n(\Omega \cup B;F) \to H^n(\Omega ;F)  \]
+</div>
+<p> が同型になることをいいます（図 <a href="subsec-ss_definition.html#fig:microsupport1">3.1.1</a>を参照）． </p>
+<figure id="fig:microsupport1">
+<div class="centered"><img alt="マイクロ台の気持ち" class="photo" loading="lazy" src="img/ss_half.PNG" style="width:80%"/> <figcaption>
+<span class="caption_title">図</span>
+<span class="caption_ref">3.1.1</span>
+<span class="caption_text">マイクロ台の気持ち</span>
+</figcaption> </div>
+</figure>
+<p>気持ちとしては\(p\)の方向に「解析接続できる」といった感じでしょうか（実際マイクロ台の定義は微分方程式の解の解析接続がもともとの動機になっています）．Kashiwara–Schapiraではマイクロ台は「コホモロジーが伝播しない（余）方向」と表現されています．上記の条件は開部分集合への制限が同型になることを判定すればよいので，相対コホモロジーで書き下すことができそうです．しかもごく小さい近傍に一意的に拡張できるという話なので，層バージョンの相対コホモロジーを使って，その茎を調べればよさそうです．というわけで正確には次のように定義ができます． </p>
+<section class="env env-definition" id="definition:ss"><h4 class="env-head"><a class="env-label" href="#definition:ss">定義 3.1.1</a><span class="env-title">層のマイクロ台</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に対して，その<b class="bfseries">マイクロ台</b>（microsupport）\(\operatorname{SS}(F) \subset T^*X\)を次のように定める．\(p \not\in \operatorname{SS}(F)\)であるとは，\(T^*X\)内の\(p\)の開近傍\(U\)が存在して，任意の\(x_0 \in X\)と任意の\(C^\infty \)級函数\(\varphi \colon X \to \mathbb {R}\)で\(d\varphi (x_0) \in U\)を満たすものに対して</p>
+<div class="display" id="a0000000529">
+  \[  \mathrm{R}\Gamma _{\{  x \in X \mid \varphi (x) \ge \varphi (x_0) \} }(F)_{x_0} \simeq 0  \]
+</div>
+<p> を満たすことをいう．別の言い方をすると，</p>
+<div class="display" id="a0000000530">
+  \[  \operatorname{SS}(F) \coloneqq \overline{\left\{  (x_0;\xi _0) \;  \middle | \;  \begin{aligned} &amp;  {\exists \varphi \colon X \overset {C^\infty }{\to } \mathbb {R}\text{ s.t. }d\varphi (x_0)=\xi _0\text{,}} \\ &amp;  \mathrm{R}\Gamma _{\{  x \in X \mid \varphi (x) \ge \varphi (x_0) \} }(F)_{x_0} \not\simeq 0 \end{aligned} \right\} } \subset T^*X  \]
+</div>
+<p> である．</p>
+</div></section>
+<p>以下しばしば簡単のため\(\{  x \in X \mid \varphi (x) \ge \varphi (x_0) \} \)を単に\(\{ \varphi \ge \varphi (x_0) \} \)などとも書いてしまいます．完全三角を考えると\(j \colon \{ \varphi \lt \varphi (x_0)\}  \hookrightarrow X\)を開部分集合の埋め込みとして</p>
+<div class="display" id="a0000000531">
+  \[  \mathrm{R}\Gamma _{\{ \varphi \ge \varphi (x_0) \} }(F)_{x_0} \to F_{x_0} \to (\mathrm{R}j_*j^{-1}F)_{x_0} \to \mathrm{R}\Gamma _{\{ \varphi \ge \varphi (x_0) \} }(F)_{x_0}[1]  \]
+</div>
+<p> という\(\mathsf{D}^\mathrm {b}(\mathbf{k})\)における完全三角が得られます．よって，\(p \not\in \operatorname{SS}(F)\)の条件は射\(F_{x_0} \to (\mathrm{R}j_*j^{-1}F)_{x_0}\)が同型であることと同値です．コホモロジーをとって帰納極限で表示すれば，任意の\(n \in \mathbb {Z}\)に対して，射</p>
+<div class="display" id="a0000000532">
+  \[  \varinjlim _{x_0 \in B} H^n(B;F) \to \varinjlim _{x_0 \in B} H^n(\{ \varphi \lt \varphi (x_0)\}  \cap B;F)  \]
+</div>
+<p> が同型であることと同値です．切除を考えればこれは射\(\varinjlim _{x_0 \in B} H^n(\{ \varphi \lt \varphi (x_0)\}  \cup B;F) \to H^n(\{ \varphi \lt \varphi (x_0)\} ;F)\)が同型ということと同じなので，上の説明と整合性がとれました．この状況は図 <a href="subsec-ss_definition.html#fig:microsupport2">3.1.2</a>を参照してください． </p>
+<figure id="fig:microsupport2">
+<div class="centered"><div class="display diagram"><img alt="\begin{tikzpicture}[scale=0.98]
+    \draw [gray!40,fill=gray!40] (0,0) arc (0:90:2)--(-2,0);
+	\draw[thick, densely dotted, fill=gray!60]({2*cos(0.25 * pi r)-2},{2*sin(0.25 * pi r)})circle[x radius=0.4,y radius=0.4];
+	\draw [ultra thick, densely dashed] (0,0) arc (0:90:2);
+	\draw[very thick, red, -&gt;] ({2*cos(0.25 * pi r)-2},{2*sin(0.25 * pi r)}) -- (2-2,2);
+	\node at (1.5,2.) {\small $\textcolor{red}{d\varphi(x_0)} \not\in \MS(F)$};
+	\fill ({2*cos(0.25 * pi r)-2},{2*sin(0.25 * pi r)}) circle [radius=2pt];
+	\node at ({2*cos(0.25 * pi r)-2},{2*sin(0.25 * pi r)}) [below] {$\scriptstyle x_0$};
+	\node at ({2*cos(0.25 * pi r)-2},{2*sin(0.25 * pi r)+0.6}) {\footnotesize $B$};
+	
+	\draw [gray!40,fill=gray!40] (5+0,0) arc (0:90:2)--(5+-2,0);
+	\draw [ultra thick, densely dashed] (5+0,0) arc (0:90:2);
+	
+	\path (0,0) node[above left] {\footnotesize $\{ \varphi&lt;\varphi(x_0) \}$};
+	\path (5,0) node[above left] {\footnotesize $\{ \varphi&lt;\varphi(x_0) \}$};
+	\draw [very thick,-&gt;] (0.5,1)--(2.5,1);
+	\node at (1.5,1) [above] {$\sim$}; 
+	\node at (-1,-0.2) [below] {$\RG(\{ \varphi&lt;\varphi(x_0) \}\cup B;F)$};
+	\node at (4,-0.2) [below] {$\RG(\{ \varphi&lt;\varphi(x_0) \};F)$};
+	
+	\node (0) at (8, 1.2) {};
+	\node (1) at (8, 0.2) {};
+	
+	\node (2) at (8-1, 2) {};
+	\node (3) at (8, 1.4) {};
+	\node (4) at (8+1, 2.25) {};
+	\node (5) at (8+-1, -0.5) {};
+	\node (6) at (8+1, -0.3) {};
+	\node (7) at (8+0, 0) {};
+
+	\node (10) at (8-1.5, 0.7) {};
+	\node (11) at (8-0.5, 0.7) {};
+	\node (12) at (8+0.5, 0.7) {};
+	\node (13) at (8+1.5, 0.7) {};
+
+	\node (8) at (8+2.5, 2.25) {};
+	\node (9) at (8+2.5, -0.2) {};
+	
+    \draw [very thick, -&gt;] (9.center) to (8.center); 
+	\draw [thick, in=180, out=0] (2.center) to (3.center);
+	\draw [thick, in=0, out=180, looseness=0.75] (4.center) to (3.center);
+	
+	
+	\draw [thick, in=90, out=-180] (0.center) to (11.center);
+	\draw [thick, in=0, out=90] (12.center) to (0.center);
+	\draw [thick, in=90, out=180, looseness=0.75] (2.center) to (10.center);
+	\draw [thick, in=90, out=0, looseness=0.50] (4.center) to (13.center);
+	
+	\draw [densely dashed, fill=lightgray!30] (10.center) to [bend left=90, looseness=0.3] (11.center) to [bend left=75, looseness=0.30] (10.center);
+	
+	\draw [densely dashed, fill=lightgray!30] (13.center) to [bend right=90, looseness=0.3] (12.center) to [bend right=60, looseness=0.30] (13.center);
+	
+	
+	
+	\draw [gray!40, fill=gray!40] (10.center) to [in=165, out=-90, looseness=0.75] (5.center) to [in=-180, out=0, looseness=0.75] (7.center) to [in=-180, out=0, looseness=1.25]  (6.center) to [in=-90, out=0, looseness=0.75] (13.center) to [bend left=60, looseness=0.30] (12.center) to [in=0, out=-90, looseness=0.75] (1.center) to [in=-90, out=180, looseness=0.75] (11.center) to [bend left=75, looseness=0.30] (10.center) ;
+	
+	\draw [thick] (10.center) to [in=165, out=-90, looseness=0.75] (5.center) to [in=-180, out=0, looseness=0.75] (7.center) to [in=-180, out=0, looseness=1.25]  (6.center) to [in=-90, out=0, looseness=0.75] (13.center);
+	
+	\draw [thick, densely dashed] (13.center) to [bend left=60, looseness=0.30] (12.center);
+	\draw [thick] (12.center) to [in=0, out=-90, looseness=0.75] (1.center) to [in=-90, out=180, looseness=0.75] (11.center);
+	
+	\draw[thick, densely dotted, fill=gray!60](8-1,0.63)circle[x radius=0.3,y radius=0.3];
+	
+	\draw[thick, densely dashed] (11.center) to [bend left=75, looseness=0.30] (10.center);
+	
+	\draw [ultra thick, -&gt;] (8+1.7,0.7) to node [above] {$\scriptstyle \varphi$} (8+2.35,0.7);
+	\draw [thick] (8+2.4,0.7)--(8+2.6,0.7);
+	\node at (8+2.6,0.7) [right] {$\scriptstyle \varphi(x_0)$};
+    \draw[very thick, red, -&gt;] (8-1,0.65) -- (8-1,1.2);
+    \fill (8-1,0.63) circle [radius=2pt];
+    \node at (8-1,0.45) {$\scriptstyle x_0$};
+    \node[red] at (7.1,1.2) [above] {$\scriptstyle d\varphi(x_0)$};
+
+	\end{tikzpicture}" loading="lazy" src="img/dd004dd1c506e.svg" style="width:48.34em"/></div> <figcaption>
+<span class="caption_title">図</span>
+<span class="caption_ref">3.1.2</span>
+<span class="caption_text">マイクロ台の説明</span>
+</figcaption> </div>
+</figure>
+<p>上で見たようにマイクロ台の定義に出てくる相対コホモロジー層の茎</p>
+<div class="display" id="a0000000533">
+  \[  \mathrm{R}\Gamma _{\{  x \in X \mid \varphi (x) \ge \varphi (x_0) \} }(F)_{x_0} \in \mathsf{D}^\mathrm {b}(\mathbf{k})  \]
+</div>
+<p> は<b class="bfseries">コホモロジーが同型に拡張されるための障害</b>をあらわしています．\(p\)の方向に「壁」があってそれを\(p\)の方向にグッと押し出すことができるかというイメージを著者は持っています．ここで「壁」という表現はSchapiraのノート <span class="cite">[<a href="sect0013.html#schapira_note">Sch16</a>]</span>から拝借しました．この障害をあらわす対象は結構大事であとで<b class="bfseries">特性サイクル</b>を考えるときにも出てきます．あとで見るように，ある条件のもとでは函数\(\varphi \)から定まる適当な次数のシフトを施して\(\mathrm{R}\Gamma _{\{ \varphi \ge \varphi (x_0) \} }(F)_{x_0}[n_{\varphi ,p}]\)を考えると\(\varphi \)のとり方によらないことがわかるので，それを超局所的タイプとも呼びます（定義 <a href="subsec-pure_simple.html#definition:pure_simple">3.4.6</a>）．最近ではこれは\(\phi _p(F)\)とか\(\mu _{p}(F)\)などと書かれて\(F\)の\(p\)における<b class="bfseries">超局所的茎</b>（microlocal stalk/microstalk）などとも呼ばれています． </p>
+<section class="env env-remark" id="remark:notation_ss"><h4 class="env-head"><a class="env-label" href="#remark:notation_ss">注意 3.1.2</a><span class="env-title">記号と名称について</span></h4><div class="env-body">
+<p> マイクロ台はKashiwara–Schapiraのもともとの呼称ではmicrosupportと呼ばれていた．なぜ\(\operatorname{SS}\)と書くかというと，もともと佐藤超函数の理論では，多様体\(X\)上の佐藤超函数\(f\)の方向別の特異性を調べるために余接束（またはその球面束）の部分集合である<b class="bfseries">特異スペクトラム</b>（singular spectrum）\(\operatorname{SS}(f)\)を定めてそれを調べていた（余談だがこれは\(C^\infty \)級超局所解析のwave front setに対応する）．この概念を函数ではなく層に対して定義したのが柏原とSchapiraであった．おそらく佐藤超函数理論に敬意を表して\(\operatorname{SS}\)と書かれていると思われる（著者の想像）． </p>
+<p>しかしながら，近年は\(\operatorname{SS}\)という記号から逆にsingular support・特異台と呼ばれることも多い．数論幾何の分野でマイクロ台の類似物を研究している人々はほぼ特異台と呼んでいるように思われる．この呼び方は佐藤超函数論での呼称と互換性がないのが問題である．佐藤超函数論では\(f\)の制限\(f|_U\)が実解析的になる最大の開部分集合\(U\)の補集合を特異台と呼んだ．すなわち，特異スペクトラムから零切断を除いた\(T^*X\)の部分集合の\(X\)への射影の像\(\pi (\operatorname{SS}(f) \setminus 0_X)\)が特異台である．この名称と互換性を保つために「層\(F\)の特異台」で\(\pi (\operatorname{SS}(F) \setminus 0_X)\)を意味する人もいる（ほぼ特異台という語は使わないが，使う場合は著者もこの意味で使う）ため，呼称に混乱が生じている． </p>
+</div></section>
+<p>マイクロ台の例を見る前にすぐにわかる性質について見ておきましょう．\(0_X\)または\(T^*_XX\)で余接束\(T^*X\)の零切断をあらわします． </p>
+<section class="env env-lemma" id="lemma:ss_fundamental"><h4 class="env-head"><a class="env-label" href="#lemma:ss_fundamental">補題 3.1.3</a><span class="env-title">マイクロ台の基本性質</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>マイクロ台\(\operatorname{SS}(F)\)は\(T^*X\)内の閉錐状部分集合である．すなわち，閉部分集合であって\(\mathbb {R}_{\gt 0}\)の作用で不変である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(\operatorname{SS}(F) \cap 0_X = \operatorname {Supp}(F)\)が成り立つ．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>マイクロ台について<b class="bfseries">三角不等式</b>（triangle inequality）が成り立つ．すなわち，\(F \to G \to H \to F[1]\)を\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)の完全三角とするとき，\(\operatorname{SS}(G) \subset \operatorname{SS}(F) \cup \operatorname{SS}(H)\)が成り立つ．</p>
+</li>
+</ol>
+</div></section>
+<details class="proof" id="a0000000534"><summary>証明（概略）</summary><div class="proof-body">
+<p> (i)：\(p \not\in \operatorname{SS}(F)\)の定義が開条件なので\(\operatorname{SS}(F)\)が閉部分集合であることがわかる．また\(\operatorname{SS}(F)\)の定義は方向だけを見ており\(\mathbb {R}_{\gt 0}\)倍しても変わらないので，錐状であることもわかる． </p>
+<p>(ii)：\(\varphi \equiv 0\)と定数函数をとれば\(\{  \varphi \ge \varphi (x_0) \} =X\)であるから，相対コホモロジーの消滅条件は\(F_{x_0} \simeq 0\)となる．だいたいこのことからわかる． </p>
+<p>(iii)：\(\mathrm{R}\Gamma _{\{  \varphi \ge \varphi (x_0) \} }(\ast )_{x_0}\)を施すと完全三角</p>
+<div class="display" id="a0000000535">
+  \[  \mathrm{R}\Gamma _{\{  \varphi \ge \varphi (x_0) \} }(F)_{x_0} \to \mathrm{R}\Gamma _{\{  \varphi \ge \varphi (x_0) \} }(G)_{x_0} \to \mathrm{R}\Gamma _{\{  \varphi \ge \varphi (x_0) \} }(H)_{x_0} \to \mathrm{R}\Gamma _{\{  \varphi \ge \varphi (x_0) \} }(F)_{x_0}[1]  \]
+</div>
+<p> が得られる．\(F\)の項と\(H\)の項が消滅すれば\(G\)の項も消滅するので結論が得られる．</p>
+</div></details>
+<h4 id="a0000000536">層のマイクロ台の例</h4>
+<p>それではいくつか層のマイクロ台の例を見てみましょう． </p>
+<section class="env env-example" id="a0000000537"><h4 class="env-head"><span class="env-label">例 3.1.4</span><span class="env-title">局所定数層</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)として任意の\(n \in \mathbb {Z}\)に対して\(H^n(F) \in \operatorname {Mod}(\mathbf{k}_X)\)が局所定数層であるとする．以降はこの条件を満たす導来圏の対象を単に局所定数層と呼ぶことにする．\(F \neq 0\)ならば，\(F\)のマイクロ台は零切断，すなわち</p>
+<div class="display" id="a0000000538">
+  \[  \operatorname{SS}(F)=0_X  \]
+</div>
+<p> である． </p>
+<p>実際このとき，函数\(\varphi \)が\(d\varphi (x_0) \not\in 0_X\)を満たすならば\(\mathrm{R}\Gamma _{\{  \varphi \ge \varphi (x_0) \} }(F)_{x_0} \simeq 0\)である．局所的なので定数層について考えればよいが，そのときはどの小さい開部分集合上の切断も同型であるからである．言い換えると局所定数層はどの方向にも同型に拡張することができるので零切断の外にはマイクロ台は現れない．</p>
+</div></section>
+<p>マイクロ台に関する面白い点のひとつは<b class="bfseries">マイクロ台が層の形を決めてしまう場合がある</b>ことです．層の形がわかっていれば，その相対コホモロジーを計算すればよいのでマイクロ台の形がわかるのは自然です．大事なのはこの逆でマイクロ台がわかると層自体の形が制限されてしまう場合があります．これを使って，マイクロ台を知ることで層のことを知り層の様々な性質を引き出そうというのが超局所層理論の基本的なアプローチです．このタイプの主張の最初で最も簡単なものは次のもので，ある意味で上の例の逆が成り立つというものです．証明は以下で説明する超局所的モースの補題を使うので，あとで概略を説明します． </p>
+<section class="env env-proposition" id="proposition:ss_zero"><h4 class="env-head"><a class="env-label" href="#proposition:ss_zero">命題 3.1.5</a><span class="env-title">マイクロ台が零切断に含まれれば局所定数層</span></h4><div class="env-body">
+<p>  \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)とする．\(\operatorname{SS}(F) \subset 0_X\)ならば\(F\)は局所定数層である．</p>
+</div></section>
+<p>次に\(X\)の部分集合に台がある定数層（の零延長）のマイクロ台を考えましょう．\(X\)の閉部分多様体\(M\)に対して，\(T^*_MX\)で\(M\)に対する\(X\)内の余法束をあらわします． </p>
+<section class="env env-example" id="example:ss_submfd"><h4 class="env-head"><a class="env-label" href="#example:ss_submfd">例 3.1.6</a><span class="env-title">部分多様体に台を持つ定数層</span></h4><div class="env-body">
+<p> \(M\)を\(X\)の閉部分多様体として，\(M\)上の定数層の零延長\(\mathbf{k}_M \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)を考える．このとき，\(\mathbf{k}_M\)のマイクロ台は\(M\)に対する\(X\)内の余法束，すなわち</p>
+<div class="display" id="a0000000539">
+  \[  \operatorname{SS}(\mathbf{k}_M)=T^*_MX  \]
+</div>
+<p> である．図であらわすとこの状況は図 <a href="subsec-ss_definition.html#fig:ss_submfd">3.1.3</a>のようになる．これは\(M\)に沿って動いても層は変わらないが，\(M\)から法方向に動くと茎が\(\mathbf{k}\)だったものが急に\(0\)に変化することを反映している． </p>
+<figure id="fig:ss_submfd">
+<div class="centered"><img alt="閉部分多様体に台を持つ層のマイクロ台" class="photo" loading="lazy" src="img/ss_submfd.PNG" style="width:80%"/> <figcaption>
+<span class="caption_title">図</span>
+<span class="caption_ref">3.1.3</span>
+<span class="caption_text">閉部分多様体に台を持つ層のマイクロ台</span>
+</figcaption> </div>
+</figure>
+<p>これを見るには局所的に相対コホモロジーを計算すればよい．局所的なので\(X\)がベクトル空間で\(M\)が部分ベクトル空間となるときを考えればよい．本質的な<span class="nobr">\(X=\mathbb {R}^2\)，</span>\(M=\{ x_2=0\} \)の場合を考えよう．まず\(\{ x_2=0\} \)の外では\(0\)なので相対コホモロジーの茎も\(0\)でありマイクロ台はない．\(p=(x_1,0;\xi _1,\xi _2) \in T^*\mathbb {R}^2\)とする．\(\xi _1 \neq 0\)ならば\(\Omega =\{  (y_1,y_2) \mid \langle (y_1-x_1,y_2), (\xi _1,\xi _2) \rangle \lt 0 \} \)は図 <a href="subsec-ss_definition.html#fig:ss_submfd">3.1.3</a>左のように斜めになっているので，ここに\(M\)の一部が含まれている．よって，\(\mathrm{R}\Gamma (\Omega ;\mathbf{k}_M) \simeq \mathbf{k}\)であり\(p\)の方向に少しずらしても切断は変わらず同型である．しかし，\(\xi _1=0\)ならば\(\Omega \)は図 <a href="subsec-ss_definition.html#fig:ss_submfd">3.1.3</a>右のようになり\(M\)を含まないので\(\mathrm{R}\Gamma (\Omega ;\mathbf{k}_M) \simeq 0\)となり，\(p\)の方向に少しでもずらすと切断は\(\mathbf{k}\)になって同型ではなくなってしまう．この考察からマイクロ台は\(\{  (x_1,0;0,\xi _2) \} \)という部分であることがわかり，これは余法束なのであった．</p>
+</div></section>
+<p>ベクトル空間内の閉凸錐に台を持つ層のマイクロ台を考えてみましょう．\(E\)をベクトル空間としたとき，部分集合\(\gamma \)が錐であるとは\(\mathbb {R}_{\gt 0}\)の作用で閉じていることをいうのでした．\(E\)内の閉錐\(\gamma \)に対して，その<b class="bfseries">双対錐</b>（dual cone）\(\gamma ^\circ \)を</p>
+<div class="display" id="a0000000540">
+  \[  \gamma ^\circ \coloneqq \{  \xi \in E^* \mid \langle \xi , v \rangle \ge 0 \  (v \in \gamma ) \}   \]
+</div>
+<p> で定めます． </p>
+<section class="env env-example" id="example:ss_cone"><h4 class="env-head"><a class="env-label" href="#example:ss_cone">例 3.1.7</a><span class="env-title">閉凸錐に台がある定数層</span></h4><div class="env-body">
+<p> \(E\)を有限次元ベクトル空間，\(\gamma \)を\(E\)の閉凸錐として\(\mathbf{k}_\gamma \in \mathsf{D}^\mathrm {b}(\mathbf{k}_E)\)を考える．このとき，</p>
+<div class="display" id="a0000000541">
+  \[  \operatorname{SS}(\mathbf{k}_\gamma ) \cap \pi ^{-1}(0) = \gamma ^\circ  \]
+</div>
+<p> が成り立つ． </p>
+<figure id="fig:ss_cone">
+<div class="centered"><img alt="閉凸錐に台を持つ定数層のマイクロ台" class="photo" loading="lazy" src="img/ss_cone.PNG" style="width:30%"/> <figcaption>
+<span class="caption_title">図</span>
+<span class="caption_ref">3.1.4</span>
+<span class="caption_text">閉凸錐に台を持つ定数層のマイクロ台</span>
+</figcaption> </div>
+</figure>
+<p>これも上の例と同様に\(p \in T^*E\)に対して内積して\(0\)より小になる空間を考えてやれば議論は同様である（図 <a href="subsec-ss_definition.html#fig:ss_cone">3.1.4</a>を参照）．\(p\)の方向にその半空間をずらしたときに\(\gamma \)に侵入してしまう方向が\(\gamma ^\circ \)だからである．</p>
+</div></section>
+<p>次はもう少し面白味がある例です． </p>
+<section class="env env-example" id="example:ss_interval"><h4 class="env-head"><a class="env-label" href="#example:ss_interval">例 3.1.8</a><span class="env-title">区間上の定数層の実数上への零延長</span></h4><div class="env-body">
+<p> \(\mathsf{D}^\mathrm {b}(\mathbf{k}_\mathbb {R})\)の2つの対象\(\mathbf{k}_{[0,1]}\)と\(\mathbf{k}_{[0,1)}\)を考えよう．前者は閉区間\([0,1]\)上の定数層の零延長であり，後者は半開区間\([0,1)\)上の定数層の零延長である．これらのマイクロ台は図 <a href="subsec-ss_definition.html#fig:ss_real">3.1.5</a>のようになる． </p>
+<figure id="fig:ss_real">
+<div class="centered"><img alt="区間上の定数層の零延長のマイクロ台" class="photo" loading="lazy" src="img/ss_real.PNG" style="width:90%"/> <figcaption>
+<span class="caption_title">図</span>
+<span class="caption_ref">3.1.5</span>
+<span class="caption_text">区間上の定数層の零延長のマイクロ台</span>
+</figcaption> </div>
+</figure>
+<p>まず\(F=\mathbf{k}_{[0,1]}\)のマイクロ台を考えよう．零切断との共通部分に関しては補題 <a href="subsec-ss_definition.html#lemma:ss_fundamental">3.1.3</a>の(ii)から得られる．\(0\)のファイバーにおけるマイクロ台について考える．\((0;1)\)がマイクロ台\(\operatorname{SS}(F)\)に入っているかどうか確認するには十分小さい\(\varepsilon \gt 0\)に対して，切断の間の制限射</p>
+<div class="display" id="a0000000542">
+  \[  \mathrm{R}\Gamma ((-\infty ,\varepsilon );F) \to \mathrm{R}\Gamma ((-\infty ,0);F)  \]
+</div>
+<p> が同型であるかどうか調べればよい．\(\mathrm{R}\Gamma ((-\infty ,\varepsilon );F) \simeq \mathbf{k}\)<span class="nobr">（\(0\lt \varepsilon \lt 1\)）</span>であり\(\mathrm{R}\Gamma ((-\infty ,0);F) \simeq 0\)なので，上の制限射は同型ではなく\((0;1)\)の方向には障害があり\((0;1) \in \operatorname{SS}(F)\)である．一方で，\((0;-1)\)については，制限射</p>
+<div class="display" id="a0000000543">
+  \[  \mathrm{R}\Gamma ((-\varepsilon ,\infty );F) \to \mathrm{R}\Gamma ((0,\infty );F)  \]
+</div>
+<p> を考えればよい．これらはどちらも\(\mathbf{k}\)で射は恒等射と同一視できるので，\((0;-1)\)の方向には障害がなく\((0;-1) \not\in \operatorname{SS}(F)\)である．全く同様に考えると\(1\)のファイバーについても得られる． </p>
+<p>次に\(G=\mathbf{k}_{[0,1)}\)のマイクロ台を考える．マイクロ台は局所的な概念なので\(0\)におけるファイバーについては\(\mathbf{k}_{[0,1]}\)の場合と同様である．\(1\)のファイバーについて考えよう．\((1;-1)\)について見るために制限射</p>
+<div class="display" id="a0000000544">
+  \[  \mathrm{R}\Gamma ((1-\varepsilon ,\infty );G) \to \mathrm{R}\Gamma ((1,\infty );G)  \]
+</div>
+<p> を調べると，<span class="nobr">\(\mathrm{R}\Gamma ((1-\varepsilon ,\infty );G) \simeq 0\)，</span>\(\mathrm{R}\Gamma ((1,\infty );G) \simeq 0\)なのでこれは同型である．実際，完全三角\(\mathbf{k}_{[0,1)} \to \mathbf{k}_{[0,\infty )} \to \mathbf{k}_{[1,\infty )} \to \mathbf{k}_{[0,1)}[1]\)の切断を考えると</p>
+<div class="display" id="a0000000545">
+  \[  \mathrm{R}\Gamma ((1-\varepsilon ,\infty );G) \to \mathbf{k}\overset {\operatorname {id}}{\to } \mathbf{k}\to \mathrm{R}\Gamma ((1-\varepsilon ,\infty );G)[1]  \]
+</div>
+<p> なる完全三角が得られるので\(\mathrm{R}\Gamma ((1-\varepsilon ,\infty );G) \simeq 0\)である．一方で，\(\mathrm{R}\Gamma ((-\infty ,1);G) \simeq \mathbf{k}\)であり\(\mathrm{R}\Gamma ((-\infty ,1+\varepsilon );G) \simeq 0\)なので，制限射</p>
+<div class="display" id="a0000000546">
+  \[  \mathrm{R}\Gamma ((-\infty ,1+\varepsilon );G) \to \mathrm{R}\Gamma ((-\infty ,1);G)  \]
+</div>
+<p> は同型ではない．実際，上でも見た完全三角に\(\mathrm{R}\Gamma ((-\infty ,1+\varepsilon );\ast )\)を施すと</p>
+<div class="display" id="a0000000547">
+  \[  \mathrm{R}\Gamma ((-\infty ,1+\varepsilon );G) \to \mathbf{k}\overset {\operatorname {id}}{\to } \mathbf{k}\to \mathrm{R}\Gamma ((-\infty ,1+\varepsilon );G)[1]  \]
+</div>
+<p> が得られるので，\(\mathrm{R}\Gamma ((-\infty ,1+\varepsilon );G) \simeq 0\)となることがわかる．したがって，\((1;1)\)の方向には障害があり\((1;1) \in \operatorname{SS}(G)\)となる．</p>
+</div></section>
+<p>上の例を一般化すると次のようになります．証明は上の議論をもっと精密にやることでできますが，ここでは省略します． </p>
+<section class="env env-example" id="a0000000548"><h4 class="env-head"><span class="env-label">例 3.1.9</span><span class="env-title">定数層の零延長</span></h4><div class="env-body">
+<p> \(\psi \colon X \to \mathbb {R}\)を\(C^\infty \)級函数として，任意の\(x \in \psi ^{-1}(0)\)に対して\(d\psi (x) \neq 0\)であると仮定する．このとき，\(X\)の閉部分集合\(\{ \psi \ge 0\} \)と開部分集合\(\{  \psi \gt 0 \} \)上の定数層の零延長のマイクロ台について</p>
+<div class="display" id="a0000000549">
+  \begin{align*}  \operatorname{SS}(\mathbf{k}_{\{ \psi \ge 0\} }) &amp;  = \{  (x;\lambda d\psi (x)) \mid \lambda \psi (x)=0, \lambda \ge 0, \psi (x) \ge 0 \}  \\ \operatorname{SS}(\mathbf{k}_{\{ \psi \gt  0\} }) &amp;  = \{  (x;\lambda d\psi (x)) \mid \lambda \psi (x)=0, \lambda \le 0, \psi (x) \ge 0 \}  \end{align*}
+</div>
+<p> が成り立つ．式で書くとわかりづらいが，状況は図 <a href="subsec-ss_definition.html#fig:ss_cl_op">3.1.6</a>のようになる．ここで2次元空間の余接束はそのままでは図示できないので，各点でファイバーのどの方向にマイクロ台があるかを表示した． </p>
+<figure id="fig:ss_cl_op">
+<div class="centered"><img alt="閉部分集合と開部分集合上の定数層の零延長のマイクロ台" class="photo" loading="lazy" src="img/ss_cl_op.PNG" style="width:70%"/> <figcaption>
+<span class="caption_title">図</span>
+<span class="caption_ref">3.1.6</span>
+<span class="caption_text">閉部分集合と開部分集合上の定数層の零延長のマイクロ台</span>
+</figcaption> </div>
+</figure>
+<p>大事なことは，<b class="bfseries">閉部分集合は境界でマイクロ台が内向き</b>にあり，<b class="bfseries">開部分集合は境界でマイクロ台が外向き</b>にあるということである．上の\(\mathbf{k}_{[0,1]}\)と\(\mathbf{k}_{[0,1)}\)の例でもそのようになっている．</p>
+</div></section>
+<p>最後に\(\mathcal{D}\)加群との関わりを述べておきます．\(\mathcal{D}\)加群を知らない人は飛ばしてください． </p>
+<section class="env env-example" id="example:ss_dmod"><h4 class="env-head"><a class="env-label" href="#example:ss_dmod">例 3.1.10</a><span class="env-title">\(\mathcal{D}\)加群の解複体のマイクロ台は特性多様体</span></h4><div class="env-body">
+<p> \(X\)を複素多様体，\(\mathcal{M}\)を連接\(\mathcal{D}_X\)加群とする．このとき，\(\mathcal{M}\)の解複体\(\mathop{\mathrm{R}\mathcal{H}om}\nolimits _{\mathcal{D}_X}(\mathcal{M},\mathcal{O}_X) \in \mathsf{D}^\mathrm {b}(\mathbb {C}_X)\)のマイクロ台は\(\mathcal{M}\)の特性多様体と一致する．すなわち，</p>
+<div class="display" id="a0000000550">
+  \[  \operatorname{SS}(\mathop{\mathrm{R}\mathcal{H}om}\nolimits _{\mathcal{D}_X}(\mathcal{M},\mathcal{O}_X))=\operatorname{char}(\mathcal{M})  \]
+</div>
+<p> が成り立つ．これにより，\(\mathcal{M}\)の解は特性多様体に入っていない方向に解析接続できることがわかる．</p>
+</div></section>
+<p>著者は歴史のことはよく知らないのですが，おそらく上記のマイクロ台と特性多様体の一致がマイクロ台導入のきっかけになったものと思われます．もともと先に\(\mathcal{D}\)加群の理論があって特性多様体も定義されていて，ホロノミー加群の解複体の構成可能性定理や解の解析接続に関する定理などに使われていたはずです．これら定理の証明を通して，一般の実多様体上の層に対してその特異性をあらわす余接束内の部分集合を定義しようとしたのだと思われます． </p>
+<h4 id="a0000000551">超局所的モースの補題</h4>
+<p>さて，上のたくさんの例からマイクロ台は層のコホモロジーの同型拡張の方向をあらわしていることがよくわかったと思います．もともとマイクロ台を導入した動機は「層に対する臨界点」を記述したいということでした．これが実現されているということを説明しましょう．次の定理は超局所層理論の根幹をなす重要なもので，<b class="bfseries">超局所的モースの補題</b>（microlocal Morse lemma）とか（もっと一般の主張として）<b class="bfseries">非特性変形補題</b>（non-characteristic deformation lemma）と呼ばれています． </p>
+<section class="env env-theorem" id="theorem:microlocal_morse"><h4 class="env-head"><a class="env-label" href="#theorem:microlocal_morse">定理 3.1.11</a><span class="env-title">超局所的モースの補題</span></h4><div class="env-body">
+<p> <span class="nobr">\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)，</span>\(\varphi \colon X \to \mathbb {R}\)を\(C^\infty \)級写像とする．さらに<span class="nobr">\(a,b \in \mathbb {R}\)，</span>\(a\lt b\)とする．ここで次の2つを仮定する．</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p>\(\varphi \)は\(\operatorname {Supp}(F)\)上固有である．</p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>任意の\(x \in \varphi ^{-1}([a,b))\)に対して\(d\varphi (x) \not\in \operatorname{SS}(F)\)である．</p>
+</li>
+</ul>
+<p> このとき，劣位集合上の切断の間の制限射</p>
+<div class="display" id="a0000000552">
+  \[  \mathrm{R}\Gamma (\varphi ^{-1}((-\infty ,b));F) \to \mathrm{R}\Gamma (\varphi ^{-1}((-\infty ,a));F)  \]
+</div>
+<p> は同型である．</p>
+</div></section>
+<details class="proof" id="a0000000553"><summary>証明（お気持ち）</summary><div class="proof-body">
+<p> 証明をちゃんとやるにはいろいろと必要なので気持ちだけ説明する．(2)の条件からレベル集合\(\varphi ^{-1}(a)\)の各点\(x\)において\(d\varphi (x)\)はマイクロ台\(\operatorname{SS}(F)\)に属していないので，\(\varphi ^{-1}((-\infty ,a))\)上の切断はこの方向に同型に拡張できる．非常に雑には各点で拡張できるので，切断は\(\varphi ^{-1}((-\infty ,a+\varepsilon ))\)まで同型に拡張できる．今度はレベル集合\(\varphi ^{-1}(a+\varepsilon )\)で同じ議論をすればさらに同型に拡張していくことができる．これを繰り返して\(\varphi ^{-1}((-\infty ,b))\)上の切断まで到達する．気持ちは図 <a href="subsec-ss_definition.html#fig:microlocal_morse">3.1.7</a>を参照せよ．</p>
+<figure id="fig:microlocal_morse">
+<div class="centered"><div class="display diagram"><img alt="\begin{tikzpicture}
+        \draw [gray!30,fill=gray!30] (2,0) arc (0:180:2)--cycle;
+        \draw [very thick, densely dotted, fill=gray!60] ({1.4*cos(1/6 * pi r)},{1.4*sin(1/6 * pi r)}) circle [radius=10pt];
+        \draw [very thick, densely dotted, fill=gray!60] ({1.4*cos(0.5 * pi r)},{1.4*sin(0.5 * pi r)}) circle [radius=10pt];
+        \draw [very thick, densely dotted, fill=gray!60] ({1.4*cos(2/3 * pi r)},{1.4*sin(2/3 * pi r)}) circle [radius=10pt];
+        \draw [gray!60,fill=gray!60] (1.4,0) arc (0:180:1.4)--cycle;
+        \draw [ultra thick,densely dashed] (2,0) arc (0:180:2);
+        \draw [ultra thick,densely dashed] (1.4,0) arc (0:180:1.4);
+        \draw [thick,densely dashed] (1.73,0) arc (0:180:1.73);
+        \node at (0,0) [above] {\footnotesize $\varphi^{-1}((-\infty,a))$};
+        \node at (-2.7,1.8) {\footnotesize $\varphi^{-1}((-\infty,b))$};
+        \draw[very thick, -&gt;] ({1.4*cos(1/6 * pi r)},{1.4*sin(1/6 * pi r)}) -- ({1.7*cos(1/6 * pi r)},{1.7*sin(1/6 * pi r)});
+        \draw[very thick, -&gt;] ({1.4*cos(0.5 * pi r)},{1.4*sin(0.5 * pi r)}) -- ({1.7*cos(0.5 * pi r)},{1.7*sin(0.5 * pi r)});
+        \draw[very thick, -&gt;] ({1.4*cos(2/3 * pi r)},{1.4*sin(2/3 * pi r)}) -- ({1.7*cos(2/3 * pi r)},{1.7*sin(2/3 * pi r)});
+        
+        \node (0) at (5, 1.2) {};
+	    \node (1) at (5, 0.2) {};
+	
+    	\node (2) at (5-1, 2) {};
+    	\node (3) at (5, 1.4) {};
+    	\node (4) at (5+1, 2.25) {};
+    	\node (5) at (5+-1, -0.5) {};
+    	\node (6) at (5+1, -0.3) {};
+    	\node (7) at (5+0, 0) {};
+    
+    	\node (10) at (5-1.5, 0.7) {};
+    	\node (11) at (5-0.5, 0.7) {};
+    	\node (12) at (5+0.5, 0.7) {};
+    	\node (13) at (5+1.5, 0.7) {};
+    
+    	\node (8) at (5+2.5, 2.25) {};
+    	\node (9) at (5+2.5, -0.2) {};
+    	
+        \draw [very thick, -&gt;] (9.center) to (8.center); 
+    	
+    	
+    	\draw [thick, in=90, out=180, looseness=0.75, name path=C1] (2.center) to (10.center);
+    	\draw [thick, in=90, out=0, looseness=0.50, name path=C2] (4.center) to (13.center);
+    	
+    	\draw [name path=C3] (5-1.48,1.3)--(5+1.46,1.3) ;
+        \path[name intersections={of= C1 and C3, by={A}}];
+        \path[name intersections={of= C2 and C3, by={B}}];
+        
+        \draw [densely dashed, fill=gray!30] (A) to (10.center) to [bend right=90, looseness=0.3] (11.center) to [out=90, in=-180] (0.center) to [out=0, in=90] (12.center) to [bend right=90, looseness=0.3] (13.center)--(B) to [bend left=90, looseness=0.05] (A) ;
+        \draw [densely dashed, fill=gray!20] (B) to [bend left=90, looseness=0.05] (A) to [bend left=90, looseness=0.05](B);
+    	
+    	\draw [densely dashed] (10.center) to [bend left=90, looseness=0.3] (11.center);
+    	
+    	\draw [densely dashed] (12.center) to [bend left=90, looseness=0.3] (13.center);
+    	
+    	\draw [thick, in=180, out=0] (2.center) to (3.center);
+    	\draw [thick, in=0, out=180, looseness=0.75] (4.center) to (3.center);
+    	\draw [thick, in=90, out=-180] (0.center) to (11.center);
+    	\draw [thick, in=0, out=90] (12.center) to (0.center);
+    	
+    	\draw [gray!60, fill=gray!60] (10.center) to [in=165, out=-90, looseness=0.75] (5.center) to [in=-180, out=0, looseness=0.75] (7.center) to [in=-180, out=0, looseness=1.25]  (6.center) to [in=-90, out=0, looseness=0.75] (13.center) to [bend left=60, looseness=0.30] (12.center) to [in=0, out=-90, looseness=0.75] (1.center) to [in=-90, out=180, looseness=0.75] (11.center) to [bend left=75, looseness=0.30] (10.center) ;
+    	
+    	\draw [thick] (10.center) to [in=165, out=-90, looseness=0.75] (5.center) to [in=-180, out=0, looseness=0.75] (7.center) to [in=-180, out=0, looseness=1.25]  (6.center) to [in=-90, out=0, looseness=0.75] (13.center);
+	
+    	\draw [thick, densely dashed] (13.center) to [bend left=60, looseness=0.30] (12.center);
+    	\draw [thick] (12.center) to [in=0, out=-90, looseness=0.75] (1.center) to [in=-90, out=180, looseness=0.75] (11.center);
+    	
+    	\draw [thick, densely dashed] (B) to [bend left=90, looseness=0.05] (A);
+    	
+    	\draw[thick, densely dotted, fill=gray!60](5-1,0.63)circle[x radius=0.3,y radius=0.3];
+    	
+    	
+    	\draw[thick, densely dashed] (11.center) to [bend left=75, looseness=0.30] (10.center);
+        	
+    	\draw [ultra thick, -&gt;] (5+1.7,1.7) to node [above] {$\scriptstyle \varphi$} (5+2.35,1.7);
+    	\draw [thick] (5+2.4,0.7)--(5+2.6,0.7);
+    	\node at (5+2.6,0.7) [right] {$\scriptstyle a$};
+    	\draw [densely dashed] (5+1.6,0.7) to (5+2.35,0.7);
+    	\draw [thick] (5+2.4,1.3)--(5+2.6,1.3);
+    	\node at (5+2.6,1.3) [right] {$\scriptstyle b$};
+    	\draw [densely dashed] (5+1.5,1.3) to (5+2.35,1.3);
+        \fill (5-1,0.63) circle [radius=2pt];
+        \draw[very thick, -&gt;] (5-1,0.63)--(5-1,0.9);
+    \end{tikzpicture}" loading="lazy" src="img/d0f82fe576061.svg" style="width:39.64em"/></div> <figcaption>
+<span class="caption_title">図</span>
+<span class="caption_ref">3.1.7</span>
+<span class="caption_text">超局所的モースの補題の証明の気持ち</span>
+</figcaption> </div>
+</figure>
+<p>実際の証明では，上でごまかした\(\varepsilon \)だけのばせるという部分を正確にするためには，帰納極限と射影極限を用いた同型の判定法および非零の次数の下からの帰納法という柏原による巧妙な議論を用いる．この議論では帰納法を回すために下に有界であることが必要であったが，近年では帰納法に頼らない議論（Robalo–Schapira <span class="cite">[<a href="sect0013.html#robalo2018lemma">RS18</a>]</span>を参照）が確立されたので非有界導来圏の対象に対しても適用可能になった．</p>
+</div></details>
+<section class="env env-example" id="a0000000554"><h4 class="env-head"><span class="env-label">例 3.1.12</span><span class="env-title">定数層に対する適用</span></h4><div class="env-body">
+<p> \(X\)上の定数層\(\mathbf{k}_X\)に対して，超局所的モースの補題を適用するとどうなるか考えてみる．(1)の条件は\(X\)がコンパクトであることに対応する．上の例で見たように定数層のマイクロ台は零切断なので，(2)の条件は区間\([a,b)\)に\(\varphi \)の臨界値がないことに対応する．したがって，この場合は臨界値を越えない限り定数層のコホモロジーは同型のままであるという普通の古典的なモース理論（のコホモロジーに関する部分）を回復する．</p>
+</div></section>
+<p>こうしてマイクロ台が「層に対する臨界点」を記述するものだと確認できました．この定理は局所から大域へという層の基本方針をさらに推し進めて，<b class="bfseries">超局所的な情報から大域的な情報を引き出せる</b>点で非常に有用です．ここからも方向まで含めて解析するという超局所解析的な考え方が層と非常に相性が良いことがわかるでしょう． </p>
+<p>マイクロ台を越える際のコホモロジーの挙動も層に対するモース不等式という形で捉えることができますが，それについてはこのノートでは説明しません．境界付き多様体\(M\)を境界のない多様体\(X\)の部分集合とみなして\(\mathbf{k}_M \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に層に対するモース不等式を使うことで，境界付き多様体に対するモース不等式も直ちに得られることだけ述べておきます． </p>
+<p>さて，最後に命題 <a href="subsec-ss_definition.html#proposition:ss_zero">3.1.5</a>の証明の概略を述べておきましょう． </p>
+<details class="proof" id="a0000000555"><summary>命題3.1.5の証明の概略</summary><div class="proof-body">
+<p> 各点\(x_0 \in X\)に対してある近傍\(U\)が存在して\(x \in U\)に対して\(\mathrm{R}\Gamma (U;F) \to F_x\)が同型であることを示せばよい．十分小さい近傍上で局所的に考えればよいのでユークリッド空間としてよい．\(U\)を\(x_0\)を中心とする十分小さい開球とする．すると任意の\(x\)に対して\(C^\infty \)級函数\(\varphi \colon X \to \mathbb {R}\)であって</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p><span class="nobr">\(\varphi (x)=0\)，</span></p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>任意の\(y \neq x\)に対して<span class="nobr">\(\varphi (y) \gt  0\)，</span></p>
+</li>
+<li class="labeled"><span class="item-label">(3)</span><p><span class="nobr">\(\varphi ^{-1}((-\infty ,1))=U\)，</span></p>
+</li>
+<li class="labeled"><span class="item-label">(4)</span><p>任意の\(y \in \varphi ^{-1}((0,1))\)に対して\(d\varphi (y) \neq 0\) </p>
+</li>
+</ul>
+<p> となるものが存在する．\(x_0\)中心の十分大きな半径を持つ開球\(B(x_0;R)\)で台を切り落として\(F\)を取り替えることではじめから\(\varphi \)は\(\operatorname {Supp}(F)\)上固有であるとしてよい．\(\operatorname{SS}(F) \subset 0_X\)なので\(\varphi \)に対して超局所的モースの補題を適用できて</p>
+<div class="display" id="a0000000556">
+  \[  \mathrm{R}\Gamma (U;F) \xrightarrow {\sim }\mathrm{R}\Gamma (\varphi ^{-1}((-\infty ,\varepsilon ));F)  \]
+</div>
+<p> が十分小さい\(\varepsilon \gt 0\)に対して成立する．よって，同型\(\mathrm{R}\Gamma (U;F) \xrightarrow {\sim }F_x\)が成り立つ．</p>
+</div></details>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="section-ss.html"><small>前</small>3.1 層のマイクロ台と圏論的超局所化</a><a class="next" href="subsec-ss_operation.html"><small>次</small>3.1.2 層の演算に対するマイクロ台のふるまい</a></nav></main></div>
+</body>
+</html>

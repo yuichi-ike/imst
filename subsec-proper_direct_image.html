@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.3.3 固有順像 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details open><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html" aria-current="page"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-sheaf_cohomology.html">1 層と層係数コホモロジー</a> › <a href="section-operation.html">1.3 層に対する様々な演算</a></p><div class="title-row"><h1 id="subsec:proper_direct_image"><span class="num">1.3.3</span> 固有順像</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>この小節では6演算の5つ目である固有順像について説明します．これは順像とは少し異なるやり方で層を押し出す方法です．そこでは固有写像の概念を扱う必要がありますが，扱いを簡単にするために以下では断らない限り位相空間はすべて<b class="bfseries">局所コンパクトハウスドルフ空間</b>であると仮定します．このとき，連続写像\(f \colon X \to Y\)が<b class="bfseries">固有</b>（proper）であるとは，\(Y\)の任意のコンパクト部分集合\(K\)に対して逆像\(f^{-1}(K)\)が\(X\)のコンパクト部分集合となることでした．連続写像\(f \colon X \to Y\)に対して，ある\(Y\)の開被覆\((U_i)_{i \in I}\)が存在して，任意の\(i \in I\)に対して\(f|_{f^{-1}(U_i)} \colon f^{-1}(U_i) \to U_i\)が固有ならば\(f\)は固有になることがチェックできます． </p>
+<p>さて，\(f \colon X \to Y\)を（固有とは限らない）連続写像とします．このとき，\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して，その順像は\((f_*F)(V) \coloneqq F(f^{-1}(V))=\Gamma (f^{-1}(V);F)\)と定義されたのでした．これを少し細工して，\(Y\)の開部分集合\(V\)に対して</p>
+<div class="display" id="a0000000188">
+  \[  (f_!F)(V) \coloneqq \{  s \in \Gamma (f^{-1}(V);F) \mid {f|_{\operatorname{supp}(s)} \colon \operatorname{supp}(s) \to V\text{は固有}} \}   \]
+</div>
+<p> と定めると，\(f_!F\)は\(f_*F\)の部分前層として\(Y\)上の前層を定めます．上で説明したように固有写像であることは局所的な性質なので，\(f_!F\)は層になることがわかります． </p>
+<section class="env env-definition" id="a0000000189"><h4 class="env-head"><span class="env-label">定義 1.3.29</span><span class="env-title">固有順像</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)を連続写像，\(F \in \operatorname {\mathrm{Sh}}(X)\)とする．このとき，</p>
+<div class="display" id="a0000000190">
+  \[  (f_!F)(V) \coloneqq \{  s \in \Gamma (f^{-1}(V);F) \mid {f|_{\operatorname{supp}(s)} \colon \operatorname{supp}(s) \to V\text{は固有}} \}   \]
+</div>
+<p> により定まる\(Y\)上の層\(f_!F \in \operatorname {\mathrm{Sh}}(Y)\)を\(F\)の\(f\)による<b class="bfseries">固有順像</b>（proper direct image）と呼ぶ．また，函手\(f_! \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(Y)\)を<b class="bfseries">固有順像函手</b>と呼ぶ．特に，\(f=a_X \colon X \to \mathrm{pt}\)が一点への写像のとき，</p>
+<div class="display" id="a0000000191">
+  \[  \Gamma _c(X;F) \coloneqq {a_X}_!F=\{  s \in \Gamma (X;F) \mid {\operatorname{supp}(s)\text{はコンパクト}} \}   \]
+</div>
+<p> とあらわし，<b class="bfseries">コンパクト台大域切断</b>（global section with compact support）と呼ぶ．</p>
+</div></section>
+<p>この函手\(f_!\)がGrothendieckの6演算の5つ目です．もし\(f\)が\(\operatorname {Supp}(F)\)上固有ならば\(f_!F \simeq f_*F\)であることに注意しましょう．固有順像が順像の部分層であることを用いると，連続写像\(f \colon X \to Y\)に対して，固有順像函手\(f_! \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(Y)\)は左完全函手であることがわかります．また，2つの連続写像\(f \colon X \to Y\)と\(g \colon Y \to Z\)に対して，自然同値\(g_! \circ f_! \simeq (g \circ f)_! \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(Z)\)が成り立ちます．特に，\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して自然な同型</p>
+<div class="display" id="a0000000192">
+  \[  \Gamma _c(Y;f_!F) \simeq \Gamma _c(X;F)  \]
+</div>
+<p> が成り立ちます．\(f_!\)は左完全函手なのでその導来函手である高次固有順像\(\mathrm{R}^nf_!\)が考えられます．特に\(f=a_X \colon X \to \mathrm{pt}\)を考えれば，<b class="bfseries">コンパクト台コホモロジー</b>（cohomology with compact support）函手\(H^n_c(X;\ast ) \colon \operatorname {\mathrm{Sh}}(X) \to Ab\)が得られます．導来函手は\(\delta \)函手なので層の短完全列に対してコホモロジー長完全列があることにも注意しましょう．普通のコホモロジーの長完全列とコンパクト台コホモロジーの長完全列をうまく使い分けることによって様々なコホモロジーを計算することができます（下の例 <a href="subsec-relative_cohomology.html#example:cohomology_computation">1.3.43</a>も参照）． </p>
+<p>固有順像のうれしい性質のひとつは茎が計算できることです．順像では茎が計算できないのに固有順像では茎が計算できるのは，切断の台に写像に対する固有性を課して暴れ具合を統制しているからと考えられます． </p>
+<section class="env env-proposition" id="proposition:proper_direct_image_stalk"><h4 class="env-head"><a class="env-label" href="#proposition:proper_direct_image_stalk">命題 1.3.30</a><span class="env-title">固有順像の茎はファイバーのコンパクト台大域切断</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)を連続写像，\(F \in \operatorname {\mathrm{Sh}}(X)\)とする．このとき，任意の\(y \in Y\)に対して，自然な同型</p>
+<div class="display" id="a0000000193">
+  \[  \alpha \colon (f_!F)_y \xrightarrow {\sim }\Gamma _c \left( f^{-1}(y);F|_{f^{-1}(y)} \right)  \]
+</div>
+<p> が存在する．</p>
+</div></section>
+<details class="proof" id="a0000000194"><summary>証明（概略）</summary><div class="proof-body">
+<p> 写像\(\alpha \)は\(i \colon f^{-1}(y) \hookrightarrow X\)を包含写像としたときの自然な射\(F \to i_*i^{-1}F\)から定まるものである． </p>
+<p>\(\alpha \)が単射であることを示す．\(V\)を\(Y\)内の\(y\)の開近傍として\(t \in (f_!F)(V)\)とする．すると，\(t\)は\(s \in \Gamma (f^{-1}(V);F)\)で\(f|_{\operatorname{supp}(s)} \colon \operatorname{supp}(s) \to V\)が固有であるもので定まる．\(\alpha (t)=0\)とすると\(y \not\in f(\operatorname{supp}(s))\)であり，固有写像は閉写像だから，ある\(y\)の近傍\(V'\)が存在して\(V' \cap f(\operatorname{supp}(s))=\emptyset \)となる．ゆえに，\(V'\)上\(t=0\)である． </p>
+<p>\(\alpha \)が全射であることを示す．\(s \in \Gamma _c \left( f^{-1}(y);F|_{f^{-1}(y)} \right)\)として，\(K \coloneqq \operatorname{supp}(s) \subset f^{-1}(y)\)とする．実は，\(K\)がコンパクトであることから，ある\(K \subset U\)となる\(X\)の開部分集合\(U\)と\(t \in \Gamma (U;F)\)が存在して\(s|_{U \cap f^{-1}(y)}=t|_{U \cap f^{-1}(y)}\)となる．\(V\)を\(K\)の相対コンパクトな開近傍で\(\overline{V} \subset U\)を満たすものとすると，\(y \not\in f(\overline{V} \cap \operatorname{supp}(t) \setminus V)\)となる．よって，\(y\)の開近傍\(W\)であって\(W \cap f(\overline{V} \cap \operatorname{supp}(t) \setminus V) = \emptyset \)となるものが存在する．ゆえに，\(s' \in \Gamma (f^{-1}(W);F)\)を</p>
+<div class="display" id="a0000000195">
+  \[  \begin{cases}  s'|_{f^{-1}(W) \cap V} = t|_{f^{-1}(W) \cap V} \\ s'|_{f^{-1}(W) \setminus (\operatorname{supp}(t) \cap \overline{V})} = 0 \end{cases}  \]
+</div>
+<p> と定めることができる．\(\operatorname{supp}(s') \subset f^{-1}(W) \cap \operatorname{supp}(t) \cap \overline{V}\)より，\(f|_{\operatorname{supp}(s')} \colon \operatorname{supp}(s') \to W\)は固有であり，作り方から\(s'|_{f^{-1}(y)}=s\)を満たす．</p>
+</div></details>
+<p>次のように固有順像を包含写像に用いることで茎が\(0\)でない部分を増やさないように全体にのばすことができます． </p>
+<section class="env env-example" id="a0000000196"><h4 class="env-head"><span class="env-label">例 1.3.31</span><span class="env-title">零延長</span></h4><div class="env-body">
+<p> \(i \colon Z \hookrightarrow X\)を局所閉部分集合の包含写像とする．このとき，上の命題より\(F \in \operatorname {\mathrm{Sh}}(Z)\)に対して，同型</p>
+<div class="display" id="a0000000197">
+  \[  (i_!F)_x \simeq \begin{cases}  F_x &amp;  (x \in Z) \\ 0 &amp;  (x \in X \setminus Z) \end{cases}  \]
+</div>
+<p> が成り立つ．これは\(Z\)が開部分集合であっても成立することに注意せよ（一般には\(\{ x \in X \mid (i_!F)_x \neq 0 \}  \subsetneq \operatorname {Supp}(i_!F)\)である）．開部分集合の包含写像\(j \colon U \hookrightarrow X\)と普通の順像\(j_*F\)に対して一般にはこのような茎の同型は成り立たなかったことを思い出そう．\(i_!F\)を\(F\)の<b class="bfseries">零延長</b>（zero extension）とも呼ぶ．\(Z\)が閉部分集合の場合は自然に\(i_!F \simeq i_*F\)である．</p>
+</div></section>
+<p>上の茎の計算より次が得られます． </p>
+<section class="env env-lemma" id="a0000000198"><h4 class="env-head"><span class="env-label">補題 1.3.32</span><span class="env-title">局所閉部分集合からの零延長は完全函手</span></h4><div class="env-body">
+<p> \(i \colon Z \hookrightarrow X\)を局所閉部分集合の包含写像とする．このとき，零延長の函手\(i_! \colon \operatorname {\mathrm{Sh}}(Z) \to \operatorname {\mathrm{Sh}}(X)\)は完全函手である．</p>
+</div></section>
+<section class="env env-remark" id="a0000000199"><h4 class="env-head"><span class="env-label">注意 1.3.33</span></h4><div class="env-body">
+<p>\(i \colon Z \hookrightarrow X\)を局所閉部分集合の包含写像とする．このとき，(1) \(i_!\)が完全函手であること，(2) \(i_!\)が入射的層をc柔軟層に送ること（命題 <a href="subsec-operation_derived_cat.html#proposition:c-soft">2.2.14</a>を参照），(3) コンパクト台コホモロジーはc柔軟分解で計算できることの3つから，\(F \in \operatorname {\mathrm{Sh}}(Z)\)に対して</p>
+<div class="display" id="a0000000200">
+  \[  H^n_c(X;i_!F) \simeq H^n_c(Z;F)  \]
+</div>
+<p> となることがわかる．一般には\(f_!\)が完全でないので上で\(i\)を一般の連続写像\(f\)に取り替えると成立しないが，前に少し述べたように導来圏とその間の導来函手を考えると正しくなる．</p>
+</div></section>
+<p>開部分集合からの零延長については次の制限との随伴の関係が成り立ちます． </p>
+<section class="env env-lemma" id="a0000000201"><h4 class="env-head"><span class="env-label">補題 1.3.34</span><span class="env-title">開部分集合からの零延長と制限は随伴</span></h4><div class="env-body">
+<p> \(j \colon U \hookrightarrow X\)を開部分集合の包含写像とする．このとき，\(F \in \operatorname {\mathrm{Sh}}(U)\)と\(G \in \operatorname {\mathrm{Sh}}(X)\)に対して自然な同型</p>
+<div class="display" id="a0000000202">
+  \[  \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(X)}(j_!F,G) \simeq \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(U)}(F,G|_U)  \]
+</div>
+<p> が成り立つ．また，これらに対して自然な同型</p>
+<div class="display" id="a0000000203">
+  \[  \mathop{{\mathcal{H}}om}\nolimits _X(j_!F,G) \simeq j_* \mathop{{\mathcal{H}}om}\nolimits _U(F,j^{-1}G)  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000204"><summary>証明</summary><div class="proof-body">
+<p>後半は各開部分集合で考えればよいので，前半だけ示す． </p>
+<p>\(V \subset U\)なる開部分集合\(V\)に対して\((j_!F)(V)=F(V)\)なので，層の射\(\varphi \colon j_!F \to G\)に対して\((\varphi _V)_{V \subset U}\)は層の射\(F \to G|_U\)を定める． </p>
+<p>逆に，層の射\(\psi \colon F \to G|_U\)が与えられたとする．このとき，\(X\)の開部分集合\(V\)に対して</p>
+<div class="display" id="a0000000205">
+  \[  (j_!F)(V)=\{  s \in F(U \cap V) \mid {\operatorname{supp}(s)\text{は}V\text{の閉部分集合}} \}   \]
+</div>
+<p> である（雑にいうと\(s\)の台は\(U\)の境界からちゃんと離れている）．このように見たとき，\(s \in (j_!F)(V)\)に対して\(\psi _{U \cap V}(s) \in G(U \cap V)\)の台は\(\operatorname{supp}(s)\)に含まれるので，\(V\)の開部分集合\(V \setminus \operatorname{supp}(s)\)上で\(0\)として貼り合わせて\(G(V)\)の切断が作れる．この対応で定まる写像を\(\varphi _V \colon (j_!F)(V) \to G(V)\)とすると，\(\varphi =(\varphi _V)_V\)は層の射\(j_!F \to G\)を定める． </p>
+<p>上記の対応は互いに逆なので同型が示せた．</p>
+</div></details>
+<p>上の随伴を使うと入射的層の開部分集合への制限が入射的であることが次のようにわかります．これも随伴がえらい証明です． </p>
+<section class="env env-lemma" id="lemma:injective_restriction"><h4 class="env-head"><a class="env-label" href="#lemma:injective_restriction">補題 1.3.35</a><span class="env-title">入射的層の開部分集合への制限は入射的</span></h4><div class="env-body">
+<p> \(I \in \operatorname {\mathrm{Sh}}(X)\)を\(X\)上の入射的層，\(U\)を\(X\)の開部分集合とする．このとき，\(I|_U \in \operatorname {\mathrm{Sh}}(U)\)は\(U\)上の入射的層である．特に，\(\mathop{{\mathcal{H}}om}\nolimits (\ast ,I) \colon \operatorname {\mathrm{Sh}}(X)^\mathrm{op}\to \operatorname {\mathrm{Sh}}(X)\)は完全函手である．</p>
+</div></section>
+<details class="proof" id="a0000000206"><summary>証明</summary><div class="proof-body">
+<p>\(j \colon U \hookrightarrow X\)を包含写像とする．任意の\(U\)上の層\(F \in \operatorname {\mathrm{Sh}}(U)\)に対して，上の随伴から</p>
+<div class="display" id="a0000000207">
+  \[  \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(U)}(F,I|_U) \simeq \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(X)}(j_!F,I)  \]
+</div>
+<p> である．右辺は\(F\)に対する函手としてみれば，完全函手\(j_!\)と完全函手\(\operatorname {Hom}_{\operatorname {\mathrm{Sh}}(X)}(\ast ,I)\)の合成として完全函手である．したがって，左辺もそうであり，\(I|_U\)は入射的である．後半は各開部分集合について考えればよい．</p>
+</div></details>
+<p>上の補題を使って次も得られます．補題 <a href="subsec-derived_functor.html#lemma:injective_implies_flabby">1.2.38</a>の別証明にもなっています． </p>
+<section class="env env-lemma" id="lemma:sheaf_hom_flabby"><h4 class="env-head"><a class="env-label" href="#lemma:sheaf_hom_flabby">補題 1.3.36</a><span class="env-title">後ろの変数に入射的層を入れたsheaf Homは脆弱</span></h4><div class="env-body">
+<p> \(I \in \operatorname {\mathrm{Sh}}(X)\)を\(X\)上の入射的層，\(F \in \operatorname {\mathrm{Sh}}(X)\)を\(X\)上の層とする．このとき，\(\mathop{{\mathcal{H}}om}\nolimits (F,I)\)は脆弱層である．特に，\(I\)は脆弱層である．</p>
+</div></section>
+<details class="proof" id="a0000000208"><summary>証明</summary><div class="proof-body">
+<p>\(j \colon U \hookrightarrow X\)を開部分集合の包含写像とすると，随伴から自然な層の射\(j_!F|_U \to F\)が得られる．茎を考えるとこの射は単射なので，完全函手\(\operatorname {Hom}(\ast ,I)\)を施すと\(\operatorname {Hom}(F,I) \to \operatorname {Hom}(j_!F|_U, I) \simeq \operatorname {Hom}(F|_U,I|_U)\)は全射である．これが\(\mathop{{\mathcal{H}}om}\nolimits (F,I)\)の制限写像と一致するので，\(\mathop{{\mathcal{H}}om}\nolimits (F,I)\)は脆弱である．後半は\(F=\mathbb {Z}_X\)とすれば\(\mathop{{\mathcal{H}}om}\nolimits (\mathbb {Z}_X,I) \simeq I\)であることから従う．</p>
+</div></details>
+<p>次は命題 <a href="subsec-proper_direct_image.html#proposition:proper_direct_image_stalk">1.3.30</a>の相対版で<b class="bfseries">固有基底変換</b>（proper base change）と呼ばれます．証明は逆像と順像の随伴を使って射を作って，命題 <a href="subsec-proper_direct_image.html#proposition:proper_direct_image_stalk">1.3.30</a>で茎の同型をチェックすることでできます． </p>
+<section class="env env-proposition" id="a0000000209"><h4 class="env-head"><span class="env-label">命題 1.3.37</span><span class="env-title">固有基底変換（proper base change）</span></h4><div class="env-body">
+<p> 位相空間のファイバー積の図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+        X' \ar[r]^-{f'} \ar[d]_-{g'} &amp; Y' \ar[d]^-{g} \\
+        X \ar[r]_-{f} &amp; Y
+    }" loading="lazy" src="img/d8f32a85d249b.svg" style="width:8.04em"/></div>
+<p> すなわち，\(X'=X \times _Y Y'=\{  (x,y') \in X \times Y' \mid f(x)=g(y') \} \)となるものに対して，自然同値</p>
+<div class="display" id="a0000000210">
+  \[  g^{-1} \circ f_! \xrightarrow {\sim }f'_! \circ g'^{-1} \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(Y')  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<p>固有順像・逆像・テンソル積に関する同型\(f_!(F \otimes f^{-1}G) \simeq f_!F \otimes G\)もある条件のもとで成立するのですが，これは導来圏で述べた方がすっきりするので後回しにします． </p>
+<h4 id="a0000000211">固有順像の右随伴函手？</h4>
+<p> さて，少し天下り的ですが次の問いを立ててみましょう． </p>
+<section class="env env-problem" id="a0000000212"><h4 class="env-head"><span class="env-label">問 1.3.38</span></h4><div class="env-body">
+<p>一般の連続写像\(f \colon X \to Y\)に対して，固有順像函手\(f_! \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(Y)\)の右随伴函手は存在するか？すなわち，函手\(f^! \colon \operatorname {\mathrm{Sh}}(Y) \to \operatorname {\mathrm{Sh}}(X)\)（随伴にしたいので\(f^!\)と書いた）であって，\(F \in \operatorname {\mathrm{Sh}}(X)\)と\(G \in \operatorname {\mathrm{Sh}}(Y)\)に対して自然な同型</p>
+<div class="display" id="a0000000213">
+  \[  \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(Y)}(f_!F,G) \simeq \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(X)}(F,f^!G)  \]
+</div>
+<p> が成り立つものは存在するか？</p>
+</div></section>
+<p>これを期待する理由は少なくとも2つあります．1つ目は開部分集合の包含写像\(j \colon U \hookrightarrow X\)に対しては右随伴が制限として存在するので，一般にも随伴の存在を期待したいという安直なものです．もしこれができるとひとつずつ随伴で解きほぐしてやることでテンソル積・逆像・固有順像の組合せで定義された層に対する演算の右随伴を作ることができます．2つ目は積分のようなことをしたいというものです．コンパクトな台を持つ函数があったら積分をしたくなるのが人情というものではないでしょうか？より一般にはファイバー方向にコンパクトな切断をファイバーに沿って積分したくなります．もし上のような右随伴函手が存在すれば，自然な射\(f_!f^!G \to G\)が\(f\)のファイバーに沿った積分と思えそうです．特に一点への写像\(f=a_X \colon X \to \mathrm{pt}\)と\(G=\mathbb {R}\)を考えれば，\(\Gamma _c(X;a_X^!\mathbb {R}) \to \mathbb {R}\)となって積分のような写像ができます． </p>
+<p>さて，この問いに対する答えは残念ながら一般にはNoです．Noである理由はやってみるとわかるのですが，\(f_! \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(Y)\)が完全ではないことに起因します．実際，局所閉部分集合の包含写像\(i \colon Z \hookrightarrow X\)に対しては\(i_!\)は完全で\(i^! \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(Z)\)を作ることができます（開部分集合の包含写像は特殊な場合）．これは非常に残念ですが，枠組みを広げることで問題を回避できるというのが<b class="bfseries">上付きびっくり</b>と呼ばれている\(f^!\)の構成のアイデアです．ある意味で\(f_!\)が完全にふるまうような層のクラスに「同型」で取り替えるという操作ができれば議論がうまく進むのですが，これは層のアーベル圏のレベルでは不可能です．しかし，<b class="bfseries">導来圏</b>ではそこでの「同型」で良い層に取り替えることができて\(f^!\)が作れるのです．こうしてできたものがGrothendieckの6演算の最後の上付きびっくりと呼ばれるものです．これが導来圏の2つ目の良さで詳細は次章で説明します． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-direct_inverse_image.html"><small>前</small>1.3.2 順像と逆像</a><a class="next" href="subsec-relative_cohomology.html"><small>次</small>1.3.4 台の切り落としと相対コホモロジー</a></nav></main></div>
+</body>
+</html>

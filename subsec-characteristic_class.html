@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.4.2 層の導来圏と特性類 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html" aria-current="page"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-derived_category.html">2 導来圏と層理論</a> › <a href="section-homology.html">2.4 層の導来圏とホモロジー・特性類</a></p><div class="title-row"><h1 id="subsec:characteristic_class"><span class="num">2.4.2</span> 層の導来圏と特性類</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<h4 id="a0000000458">Thom類とEuler類</h4>
+<p>\(\pi \colon E \to X\)を階数\(r\)の実ベクトル束として，\(i \colon X \to E\)を零切断とします．このとき，\(\omega _{X/E}=i^!\mathbf{k}_E\)は\(r\)次に集中していて，向き付け層\(\mathrm{or}_{X/E}=H^r(\omega _{X/E})\)は階数\(1\)の局所定数層となるのでした．このとき，Verdier双対性から</p>
+<div class="display" id="a0000000459">
+  \[  \Gamma (X;\mathrm{or}_{X/E}) \simeq \operatorname {Hom}_{\mathsf{D}^+(\mathbf{k}_X)}(\mathbf{k}_X,\omega _{X/E}[r]) \simeq \operatorname {Hom}_{\mathsf{D}^+(\mathbf{k}_E)}(i_! \mathbf{k}_X,\mathbf{k}_E[r]) \simeq H^r_X(E;\mathbf{k})  \]
+</div>
+<p> となります．実ベクトル束\(E\)の\(\mathbf{k}\)向き付け，すなわち同型\(\mathbf{k}_X \xrightarrow {\sim }\mathrm{or}_{X/E}\)は\(\Gamma (X;\mathrm{or}_{X/E})\)の元とみなせます． </p>
+<section class="env env-definition" id="a0000000460"><h4 class="env-head"><span class="env-label">定義 2.4.8</span><span class="env-title">Thom類</span></h4><div class="env-body">
+<p> \(\pi \colon E \to X\)を\(\mathbf{k}\)向き付け可能な階数\(r\)の実ベクトル束として，\(\mu _{X/E} \colon \mathbf{k}_X \xrightarrow {\sim }\mathrm{or}_{X/E}\)を\(X\)上の\(\mathbf{k}\)向き付けとする．同型</p>
+<div class="display" id="a0000000461">
+  \[  \operatorname {Hom}(\mathbf{k}_X,\mathrm{or}_{X/E}) \simeq \Gamma (X;\mathrm{or}_{X/E}) \xrightarrow {\sim }H^r_X(E;\mathbf{k})  \]
+</div>
+<p> による\(\mu _{X/E}\)の像を\(\tau _{E} \in H^r_X(E;\mathbf{k})\)と書き，向き付け\(\mu _{X/E}\)に付随する\(E\)の<b class="bfseries">Thom類</b>（Thom class）と呼ぶ．</p>
+</div></section>
+<p>Thom類の定義とVerdier双対性から，向き付けられた実ベクトル束に関するThom同型は次の形で与えられることがわかります． </p>
+<section class="env env-proposition" id="a0000000462"><h4 class="env-head"><span class="env-label">命題 2.4.9</span></h4><div class="env-body">
+<p>\(\pi \colon E \to X\)を\(\mathbf{k}\)向き付けが与えられた階数\(r\)のベクトル束として，向き付けに対応するThom類を\(\tau _E\)とする．このとき，任意の\(n \in \mathbb {Z}\)に対して，射</p>
+<div class="display" id="a0000000463">
+  \[  H^n(X;\mathbf{k}) \to H^{n+r}_X(E;\mathbf{k}), \  \alpha \mapsto \pi ^* \alpha \cup \tau _E  \]
+</div>
+<p> は同型である．</p>
+</div></section>
+<p>さて，Thom類を零切断で底空間に引き戻すことでEuler類が定義されます． </p>
+<section class="env env-definition" id="a0000000464"><h4 class="env-head"><span class="env-label">定義 2.4.10</span><span class="env-title">Euler類</span></h4><div class="env-body">
+<p> \(E\)を\(X\)上の\(\mathbf{k}\)向き付けが与えられたベクトル束として\(i \colon X \to E\)を零切断とする．合成射</p>
+<div class="display" id="a0000000465">
+  \[  H^r_X(E;\mathbf{k}) \to H^r(E;\mathbf{k}) \xrightarrow {i^*} H^r(X;\mathbf{k})  \]
+</div>
+<p> によるThom類\(\tau _E\)の像を\(e_E\)と書き，\(E\)の<b class="bfseries">Euler類</b>（Euler class）と呼ぶ．</p>
+</div></section>
+<p>Euler類を使って底空間とベクトル束から零切断を除いた空間のコホモロジーをつなぐ次の<b class="bfseries">Gysin完全列</b>（Gysin exact sequence）が得られます．ベクトル束\(\pi \colon E \to X\)に対して，\(\mathring {E} \coloneqq E \setminus X\)で零切断を除いた空間をあらわし，\(\mathring {\pi } \coloneqq \pi |_{\mathring {E}}\)と定めます． </p>
+<section class="env env-proposition" id="a0000000466"><h4 class="env-head"><span class="env-label">命題 2.4.11</span><span class="env-title">Gysin完全列</span></h4><div class="env-body">
+<p> \(E\)を\(X\)上の\(\mathbf{k}\)向き付けが与えられたベクトル束とする．このとき，次の完全列が存在する：</p>
+<div class="display diagram"><img alt="\xymatrix@C=35pt{
+            \cdots \ar[r] &amp; H^{n-r}(X;\bfk) \ar[r]^-{\cup e_E}  &amp;  H^n(X;\bfk) \ar[r]^-{\mathring{\pi}^*}  &amp; H^n(\mathring{E};\bfk) \ar `[rd] `[l] `[dlll] `^r[dlll] [dll] &amp; \\
+            &amp; H^{n+1-r}(X;\bfk) \ar[r]^-{\cup e_E} &amp; H^{n+1}(X;\bfk) \ar[r]^-{\mathring{\pi}^*} &amp; H^{n+1}(\mathring{E};\bfk) \ar[r] &amp; \cdots.
+        }" loading="lazy" src="img/dee02a6309a87.svg" style="width:43.34em"/></div>
+</div></section>
+<details class="proof" id="a0000000467"><summary>証明（概略）</summary><div class="proof-body">
+<p> 完全三角</p>
+<div class="display" id="a0000000468">
+  \[  \mathrm{R}\Gamma _X(E;\mathbf{k}) \to \mathrm{R}\Gamma (E;\mathbf{k}) \to \mathrm{R}\Gamma (\mathring {E};\mathbf{k}) \to \mathrm{R}\Gamma _X(E;\mathbf{k})[1]  \]
+</div>
+<p> のコホモロジーをとると長完全列</p>
+<div class="display diagram"><img alt="\xymatrix@C=35pt{
+            \cdots \ar[r] &amp; H^{n}_X(E;\bfk) \ar[r]  &amp;  H^n(E;\bfk) \ar[r] &amp; H^n(\mathring{E};\bfk) \ar `[rd] `[l] `[dlll] `^r[dlll] [dll] &amp; \\
+            &amp; H^{n+1}_X(E;\bfk) \ar[r] &amp; H^{n+1}(E;\bfk) \ar[r] &amp; H^{n+1}(\mathring{E};\bfk) \ar[r] &amp; \cdots
+        }" loading="lazy" src="img/d15c832badfc6.svg" style="width:41.16em"/></div>
+<p> が得られる．ここで1列目と2列目を次の同型で取り替えることを考える：</p>
+<div class="display" id="a0000000469">
+  \begin{align*}  \pi ^*(\ast ) \cup \tau _E &amp;  \colon H^{n-r}(X;\mathbf{k}) \xrightarrow {\sim }H_X^n(E;\mathbf{k}), \\ i^* &amp;  \colon H^n(E;\mathbf{k}) \xrightarrow {\sim }H^n(X;\mathbf{k}). \end{align*}
+</div>
+<p> ここで，1つ目の同型はThom同型であり，2つ目の同型は定数層のホモトピー不変性から得られる同型である．これらの同型を通してみると，合成射</p>
+<div class="display" id="a0000000470">
+  \[  H^{n-r}(X;\mathbf{k}) \xrightarrow {\pi ^*(\ast ) \cup \tau _E} H^n_X(E;\mathbf{k}) \to H^n(E;\mathbf{k}) \xrightarrow {i^*} H^n(X;\mathbf{k})  \]
+</div>
+<p> は\(\cup e_E\)と等しい．また，合成\(H^n(X;\mathbf{k}) \xrightarrow {\sim }H^n(E;\mathbf{k}) \to H^n(\mathring {E};\mathbf{k})\)は\(\mathring {\pi }^*\)と等しいこともわかる．</p>
+</div></details>
+<p>Gysin完全列の応用として複素射影空間のコホモロジーを計算してみましょう．複素ベクトル束は実ベクトル束として見て標準的な\(\mathbb {Z}\)向き付けを持つので，\(\mathbb {Z}\)係数のEuler類が定まることに注意します．簡単のため，以下ではカップ積\(\alpha \cup \beta \)をしばしば省略して\(\alpha \beta \)とも書いてしまいます． </p>
+<section class="env env-proposition" id="proposition:complex_proj_sp"><h4 class="env-head"><a class="env-label" href="#proposition:complex_proj_sp">命題 2.4.12</a><span class="env-title">複素射影空間のコホモロジー環</span></h4><div class="env-body">
+<p> \(\mathbb {CP}^d\)を\(d\)次元複素射影空間，\(\mathbb {U}_d\)を\(\mathbb {CP}^d\)上のトートロジー的複素直線束として，\(e \coloneqq e_{\mathbb {U}_d} \in H^2(\mathbb {CP}^d;\mathbb {Z})\)をそのEuler類とする．このとき，次数付き環としての同型</p>
+<div class="display" id="a0000000471">
+  \[  H^\bullet (\mathbb {CP}^d;\mathbb {Z}) \simeq \mathbb {Z}\oplus \mathbb {Z}e \oplus \dots \oplus \mathbb {Z}e^d  \]
+</div>
+<p> が存在する．</p>
+</div></section>
+<details class="proof" id="a0000000472"><summary>証明</summary><div class="proof-body">
+<p>\(\mathbb {CP}^d\)は\(2d\)次元の実多様体だから\(n\gt 2d\)に対して\(H^n(\mathbb {CP}^d;\mathbb {Z})=0\)である．Gysin完全列を考えると，任意の\(n \in \mathbb {Z}\)に対して完全列</p>
+<div class="display" id="a0000000473">
+  \[  H^{n-1}(\mathring {\mathbb {U}}_d;\mathbb {Z}) \to H^{n-2}(\mathbb {CP}^d;\mathbb {Z}) \xrightarrow {\cup e} H^n(\mathbb {CP}^d;\mathbb {Z}) \xrightarrow {\mathring {\pi }^*} H^{n}(\mathring {\mathbb {U}}_d;\mathbb {Z})  \]
+</div>
+<p> が得られる．\(\mathring {\mathbb {U}}_d\)は\(S^{2d+1}\)とホモトピー同値なので</p>
+<div class="display" id="a0000000474">
+  \[  H^n(\mathring {\mathbb {U}}_d;\mathbb {Z}) \simeq \begin{cases}  \mathbb {Z}&amp;  (n=0, 2d+1) \\ 0 &amp;  (\text{otherwise}) \end{cases}  \]
+</div>
+<p> となる．完全列と合わせると，射\(H^{n-2}(\mathbb {CP}^d;\mathbb {Z}) \xrightarrow {\cup e} H^n(\mathbb {CP}^d;\mathbb {Z})\)は\(2 \le n \le 2d\)に対して同型である．さらに完全列</p>
+<div class="display" id="a0000000475">
+  \[  0=H^{-1}(\mathbb {CP}^d;\mathbb {Z}) \to H^1(\mathbb {CP}^d;\mathbb {Z}) \to H^1(\mathring {\mathbb {U}}_d;\mathbb {Z})=0  \]
+</div>
+<p> から\(H^1(\mathbb {CP}^d;\mathbb {Z})=0\)であり，連結性から\(H^0(\mathbb {CP}^d;\mathbb {Z}) \simeq \mathbb {Z}\)となる．ゆえに，上で見た\(e\)とのカップ積が誘導する同型を考えれば結論が得られる．</p>
+</div></details>
+<section class="env env-remark" id="a0000000476"><h4 class="env-head"><span class="env-label">注意 2.4.13</span><span class="env-title">実射影空間のコホモロジー環</span></h4><div class="env-body">
+<p> 上と同様の議論で次が示せる． </p>
+<p>\(\mathbb {RP}^d\)を\(d\)次元実射影空間，\(\mathbb {U}_d\)を\(\mathbb {RP}^d\)上のトートロジー的実直線束として，\(e\coloneqq e_{\mathbb {U}_d} \in H^1(\mathbb {RP}^d;\mathbb {Z}/2\mathbb {Z})\)をそのEuler類とする．このとき，次数付き環としての同型</p>
+<div class="display" id="a0000000477">
+  \[  H^\bullet (\mathbb {RP}^d;\mathbb {Z}/2\mathbb {Z}) \simeq \mathbb {Z}/2\mathbb {Z}\oplus \mathbb {Z}/2\mathbb {Z}e \oplus \dots \oplus \mathbb {Z}/2\mathbb {Z}e^d  \]
+</div>
+<p> が存在する．</p>
+</div></section>
+<p>さて，ベクトル束の向き付けおよびEuler類に関する性質を証明なしに述べておきます． </p>
+<section class="env env-proposition" id="a0000000478"><h4 class="env-head"><span class="env-label">命題 2.4.14</span><span class="env-title">ベクトル束とEuler類の引き戻し・直和</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(E\)を\(X\)上のベクトル束，\(f \colon Y \to X\)を連続写像とする．このとき，同型\(f^{-1} \mathrm{or}_{X/E} \xrightarrow {\sim }\mathrm{or}_{Y/f^*E}\)が存在し，\(X\)上の\(E\)の\(\mathbf{k}\)向き付けは\(Y\)上の\(f^*E\)の\(\mathbf{k}\)向き付けを誘導する．この向き付けのもとで，等式</p>
+<div class="display" id="a0000000479">
+  \[  e_{f^*E}=f^*e_E  \]
+</div>
+<p> が成り立つ．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(E\)と\(E'\)を\(X\)上のベクトル束とする．このとき，同型\(\mathrm{or}_{X/E} \otimes \mathrm{or}_{X/E'} \xrightarrow {\sim }\mathrm{or}_{X/E \oplus E'}\)が存在し，\(X\)上の\(E\)と\(E'\)の\(\mathbf{k}\)向き付けは\(E \oplus E'\)の\(\mathbf{k}\)向き付けを誘導する．この向き付けのもとで，等式</p>
+<div class="display" id="a0000000480">
+  \[  e_{E \oplus E'}=e_E \cup e_{E'}  \]
+</div>
+<p> が成り立つ．</p>
+</li>
+</ol>
+</div></section>
+<h4 id="a0000000481">Leray–Hirschの定理</h4>
+<p>位相空間\(X\)に対して</p>
+<div class="display" id="a0000000482">
+  \[  H^\bullet (X;\mathbf{k})\coloneqq \bigoplus _{n \in \mathbb {Z}} H^n(X;\mathbf{k})  \]
+</div>
+<p> と定めて，次数付き環とみなします．次の<b class="bfseries">Leray–Hirschの定理</b>（Leray–Hirsch theorem）は，コホモロジー類たちが各ファイバー\(f^{-1}(x)\)においてコホモロジーの\(\mathbf{k}\)加群としての基底をなしているならば大域的にも\(H^\bullet (X;\mathbf{k})\)加群としての基底をなすという主張です．これは局所から大域という主張なのでいかにも層理論と相性が良さそうですが，実際に層の導来圏における議論で簡単に証明が得られます． </p>
+<section class="env env-theorem" id="theorem:leray-hirsch"><h4 class="env-head"><a class="env-label" href="#theorem:leray-hirsch">定理 2.4.15</a><span class="env-title">Leray–Hirschの定理</span></h4><div class="env-body">
+<p> \(f \colon Y \to X\)を固有写像とし，\(\beta _1 \in H^{n_1}(Y;\mathbf{k}), \dots , \beta _k \in H^{n_k}(Y;\mathbf{k})\)をコホモロジー類とする．任意の\(x \in X\)に対して\(\beta _1|_{f^{-1}(x)}, \dots , \beta _k|_{f^{-1}(x)}\)が\(\mathbf{k}\)加群\(H^\bullet (f^{-1}(x);\mathbf{k})\)の基底をなすと仮定する．このとき，\(\beta _1,\dots ,\beta _k\)は左\(H^\bullet (X;\mathbf{k})\)加群\(H^\bullet (Y;\mathbf{k})\)の基底をなす．ここで左\(H^\bullet (X;\mathbf{k})\)加群の構造は</p>
+<div class="display" id="a0000000483">
+  \[  H^\bullet (X;\mathbf{k}) \times H^\bullet (Y;\mathbf{k}) \to H^\bullet (Y;\mathbf{k}), \  (\alpha , \beta ) \mapsto f^*\alpha \cup \beta  \]
+</div>
+<p> で定まる．</p>
+</div></section>
+<details class="proof" id="a0000000484"><summary>証明</summary><div class="proof-body">
+<p>\(H^n(Y;\mathbf{k}) \simeq \operatorname {Hom}_{\mathsf{D}^+(\mathbf{k}_X)}(\mathbf{k}_X[-n],\mathrm{R}f_*\mathbf{k}_Y)\)であるから，\(\beta _i\)は射</p>
+<div class="display" id="a0000000485">
+  \[  \varphi _i \colon \mathbf{k}_X[-n_i] \to \mathrm{R}f_* \mathbf{k}_Y  \]
+</div>
+<p> と同一視される．これらの直和として射</p>
+<div class="display" id="a0000000486">
+  \[  \varphi \colon \bigoplus _{i=1}^k \mathbf{k}_X[-n_i] \to \mathrm{R}f_* \mathbf{k}_Y  \]
+</div>
+<p> が定まる．\(f \colon Y \to X\)が固有写像であることから命題 <a href="subsec-proper_direct_image.html#proposition:proper_direct_image_stalk">1.3.30</a>より，任意の\(x \in X\)に対して同型\((\mathrm{R}f_*\mathbf{k}_Y)_x \simeq \mathrm{R}\Gamma (f^{-1}(x);\mathbf{k}_{f^{-1}(x)})\)が成り立ち，茎に誘導される射</p>
+<div class="display" id="a0000000487">
+  \[  \varphi _x \colon \bigoplus _{i=1}^k \mathbf{k}[-n_i] \to \mathrm{R}\Gamma (f^{-1}(x);\mathbf{k}_{f^{-1}(x)})  \]
+</div>
+<p> はコホモロジーをとると成分ごとに\(\beta _1|_{f^{-1}(x)}, \dots , \beta _k|_{f^{-1}(x)}\)に対応する射である．\(\beta _i\)は斉次なので，仮定から任意の\(x \in X\)と\(n \in \mathbb {Z}\)に対して，\(n_i=n\)である\(\beta _i|_{f^{-1}(x)}\)たちが\(H^n(f^{-1}(x);\mathbf{k})\)の基底をなす．よって，\(\varphi _x\)は導来圏\(\mathsf{D}^+(\operatorname {Mod}(\mathbf{k}))\)における同型なので，\(\varphi \)は\(\mathsf{D}^+(\mathbf{k}_X)\)における同型である．大域切断をとれば，同型</p>
+<div class="display" id="a0000000488">
+  \[  \mathrm{R}\Gamma (X;\varphi ) \colon \bigoplus _{i=1}^k \mathrm{R}\Gamma (X;\mathbf{k}_X)[-n_i] \xrightarrow {\sim }\mathrm{R}\Gamma (X;\mathrm{R}f_* \mathbf{k}_Y) \simeq \mathrm{R}\Gamma (Y;\mathbf{k}_Y)  \]
+</div>
+<p> が得られる．コホモロジーをとると，この射は符号を除いて</p>
+<div class="display" id="a0000000489">
+  \[  \bigoplus _{i=1}^k H^{\bullet -n_i}(X;\mathbf{k}) \xrightarrow {\sim }H^\bullet (Y;\mathbf{k}), (\alpha _1,\dots ,\alpha _k) \mapsto f^*\alpha _1 \cup \beta _1 + \dots + f^*\alpha _k \cup \beta _k  \]
+</div>
+<p> なる次数付きの射と一致することがチェックできるので結論が得られる．</p>
+</div></details>
+<p>証明では層の話にすることで茎での同型から大域的な同型を簡単に得ることができました．この定理がどのように使われるかは以下で見てみましょう． </p>
+<h4 id="a0000000490">Chern類</h4>
+<p>\(E\)を\(X\)上の階数\(r\)の複素ベクトル束とします．このとき，\(E\)の射影化\(P(E)\)を</p>
+<div class="display" id="a0000000491">
+  \[  P(E) \coloneqq \{ (x,l) \mid x \in X, {l\text{は}E_x\text{内の複素直線}} \}   \]
+</div>
+<p> により定めます．\(p \colon P(E) \to X\)を標準的な射影とすると，\(p\)は固有写像でファイバーが\(\mathbb {CP}^{r-1}\)の射影束になります．さらに，\(p^*E=P(E) \times _X E\)の部分ベクトル束\(U(E)\)を</p>
+<div class="display" id="a0000000492">
+  \[  U(E) \coloneqq \{  (x,l,e) \mid \pi (e)=x, e \in l \}   \]
+</div>
+<p> により定めて\(q \colon U(E) \to P(E)\)を標準的な射影とすると，これは\(P(E)\)上の複素直線束（トートロジー的複素直線束）となります．複素ベクトル束は\(\mathbb {Z}\)向き付けを持つので，\(U(E)\)のEuler類\(e_{U(E)} \in H^2(P(E);\mathbb {Z})\)が定まっています．特に，\(X\)上の複素直線束\(L\)に対しては\(U(L) \simeq p^*L\)であり，\(q \colon U(L) \to P(L)\)は\(\pi \colon L \to X\)と同型になることがチェックできるので，このときは\(e_{U(L)}=p^*e_L\)となることに注意しましょう． </p>
+<section class="env env-proposition" id="proposition:complex_projective_bundle"><h4 class="env-head"><a class="env-label" href="#proposition:complex_projective_bundle">命題 2.4.16</a><span class="env-title">複素射影束のコホモロジー</span></h4><div class="env-body">
+<p> \(E\)を\(X\)上の階数\(r\)の複素ベクトル束として，\(\xi \coloneqq e_{U(E)} \in H^2(P(E);\mathbb {Z})\)を\(U(E)\)のEuler類とする．このとき，\(H^\bullet (P(E);\mathbb {Z})\)は\(H^\bullet (X;\mathbb {Z})\)上の階数\(r\)の自由加群であり，\(1,\xi ,\dots ,\xi ^{r-1}\)がその基底をなす．</p>
+</div></section>
+<details class="proof" id="a0000000493"><summary>証明</summary><div class="proof-body">
+<p>複素射影空間のコホモロジー環の計算（命題 <a href="subsec-characteristic_class.html#proposition:complex_proj_sp">2.4.12</a>）から，\(e=e_{\mathbb {U}_{r-1}}\)を\(\mathbb {CP}^{r-1}\)上のトートロジー的複素直線束\(\mathbb {U}_{r-1}\)のEuler類として次数付き環の同型</p>
+<div class="display" id="a0000000494">
+  \[  H^\bullet (\mathbb {CP}^{r-1};\mathbb {Z}) \simeq \mathbb {Z}\oplus \mathbb {Z}e \oplus \dots \oplus \mathbb {Z}e^{r-1}  \]
+</div>
+<p> が得られる．\(x \in X\)に対して標準的な同型\(U(E)|_{p^{-1}(x)} \simeq \mathbb {U}_{r-1}\)を通して，\(\xi |_{p^{-1}(x)}=e_{\mathbb {U}_{r-1}}\)が成り立つ．ゆえに，任意の\(x \in X\)に対して\(1,\xi |_{p^{-1}(x)}, \dots , \xi ^{r-1}|_{p^{-1}(x)}\)は\(\mathbb {Z}\)加群\(H^\bullet (p^{-1}(x);\mathbb {Z})\)の基底をなす．ゆえに，Leray–Hirschの定理（定理 <a href="subsec-characteristic_class.html#theorem:leray-hirsch">2.4.15</a>）により結論が得られる．</p>
+</div></details>
+<p>上の命題により\(\xi ^r \in H^{2r}(P(E);\mathbb {Z})\)は\(1,\xi ,\dots ,\xi ^{r-1}\)の\(H^\bullet (X;\mathbb {Z})\)上の線形結合として一意的にあらわせるので次のように定義することができます． </p>
+<section class="env env-definition" id="a0000000495"><h4 class="env-head"><span class="env-label">定義 2.4.17</span><span class="env-title">Chern類</span></h4><div class="env-body">
+<p> \(E\)を\(X\)上の階数\(r\)の複素ベクトル束として，\(\xi \coloneqq e_{U(E)} \in H^2(P(E);\mathbb {Z})\)を\(U(E)\)のEuler類とする．このとき，コホモロジー類\(c_n(E) \in H^{2n}(X;\mathbb {Z})\)<span class="nobr">（\(n=1,\dots , r\)）</span>を</p>
+<div class="display" id="a0000000496">
+  \[  \xi ^r-p^* c_1(E) \xi ^{r-1} + p^*c_2(E) \xi ^{r-2} - \dots +(-1)^r p^* c_r(E) =0  \]
+</div>
+<p> により定めて，<span class="nobr">\(c_0(E)=1\)，</span>\(c_n(E)=0\)<span class="nobr">（\(n \not\in [0,r]\)）</span>と約束する．このコホモロジー類\(c_n(E)\)を\(E\)の\(n\)次<b class="bfseries">Chern類</b>（Chern class）と呼ぶ．また，</p>
+<div class="display" id="a0000000497">
+  \[  c(E)\coloneqq \sum _{n \in \mathbb {Z}} c_n(E) \in H^\bullet (X;\mathbb {Z})  \]
+</div>
+<p> と定めて，これを\(E\)の<b class="bfseries">全Chern類</b>（total Chern class）と呼ぶ．</p>
+</div></section>
+<p>\(c(E)\)は\(H^\bullet (X;\mathbb {Z})\)の可換部分代数\(H^\mathrm {ev}(X;\mathbb {Z})\coloneqq \bigoplus _{n \in \mathbb {Z}} H^{2n}(X;\mathbb {Z})\)の元となっています． </p>
+<section class="env env-remark" id="a0000000498"><h4 class="env-head"><span class="env-label">注意 2.4.18</span><span class="env-title">Stiefel–Whitney類</span></h4><div class="env-body">
+<p> 実ベクトル束に対しても同様にしてStiefel–Whitney類が定義される．実際，以下のように向き付けを得るために係数を\(\mathbb {Z}/2\mathbb {Z}\)にして構成すればよい． </p>
+<p>任意の\(\mathbb {Z}/2\mathbb {Z}\)係数の階数\(1\)の局所定数層は定数層であることから，任意の階数\(r\)の実ベクトル束\(E\)は\(\mathbb {Z}/2\mathbb {Z}\)向き付け可能であり，\(\mathbb {Z}/2\mathbb {Z}\)係数の\(E\)のトートロジー的実直線束\(U(E)\)のEuler類\(\xi \coloneqq e^{\mathbb {Z}/2\mathbb {Z}}_{U(E)} \in H^1(P(E);\mathbb {Z}/2\mathbb {Z})\)が定まる．上の議論と全く同様にして\(H^\bullet (P(E);\mathbb {Z}/2\mathbb {Z})\)は\(H^\bullet (X;\mathbb {Z}/2\mathbb {Z})\)上の階数\(r\)の自由加群であり，\(1,\xi , \dots , \xi ^{r-1}\)がその基底をなすので</p>
+<div class="display" id="a0000000499">
+  \[  \xi ^r+p^* w_1(E) \xi ^{r-1} + p^*w_2(E) \xi ^{r-2} + \dots + p^* w_r(E) =0  \]
+</div>
+<p> によってコホモロジー類\(w_n(E) \in H^n(X;\mathbb {Z}/2\mathbb {Z})\)が定まる．</p>
+</div></section>
+<p>さて，Chern類の性質について調べていきましょう．最初の2つはベクトル束の引き戻しと直和に関してChern類がうまくふるまうという主張です． </p>
+<section class="env env-proposition" id="a0000000500"><h4 class="env-head"><span class="env-label">命題 2.4.19</span><span class="env-title">Chern類の自然性とWhitney和公式</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p><b class="bfseries">自然性</b>：\(E\)を\(X\)上のベクトル束，\(f \colon Y \to X\)を連続写像とする．このとき，等式</p>
+<div class="display" id="a0000000501">
+  \[  c(f^*E)=f^*c(E)  \]
+</div>
+<p> が成り立つ．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p><b class="bfseries">Whitney和公式</b>：\(E\)と\(E'\)を\(X\)上のベクトル束とする．このとき，等式</p>
+<div class="display" id="a0000000502">
+  \[  c(E \oplus E') = c(E) \cup c(E')  \]
+</div>
+<p> が成り立つ．すなわち，任意の\(n \in \mathbb {Z}\)に対して</p>
+<div class="display" id="a0000000503">
+  \[  c_n(E \oplus E') = \sum _{k=0}^n c_k(E) \cup c_{n-k}(E')  \]
+</div>
+<p> が成立する．</p>
+</li>
+</ol>
+</div></section>
+<details class="proof" id="a0000000504"><summary>証明（概略）</summary><div class="proof-body">
+<p> (i)：ファイバー積</p>
+<div class="display diagram"><img alt="\xymatrix{
+f^*E \ar[r]^-{\tilde{f}} \ar[d] &amp; E \ar[d] \\
+Y \ar[r]_-{f} &amp; X
+}" loading="lazy" src="img/d20a41cc36c18.svg" style="width:7.95em"/></div>
+<p> から，射影化の間の射\(P(\tilde{f}) \colon P(f^*E) \to P(E)\)が誘導される．このとき，同型\(U(f^*E) \simeq P(\tilde{f})^*U(E)\)が成立することがチェックできる．したがって，等式</p>
+<div class="display" id="a0000000505">
+  \[  \xi _{f^*E}=e_{U(f^*E)}=e_{P(\tilde{f})^*U(E)}=P(\tilde{f})^*e_{U(E)} = P(\tilde{f})^*\xi _E  \]
+</div>
+<p> が成り立つ．Chern類の定義より</p>
+<div class="display" id="a0000000506">
+  \[  \xi _E^r-p_X^*c_1(E) \xi _E^{r-1}+p_X^*c_2(E)\xi _E^{r-2}-\dots +(-1)^r p_X^* c_r(E)=0  \]
+</div>
+<p> であるが，この両辺に\(P(\tilde{f})^*\)を作用させて\(p_X \circ P(\tilde{f})=f \circ p_Y\)を用いると</p>
+<div class="display" id="a0000000507">
+  \[  \xi _{f^*E}^r-p_Y^* f^* c_1(E) \xi _{f^*E}^{r-1}+p_Y^* f^* c_2(E)\xi _{f^*E}^{r-2}-\dots +(-1)^r p_Y^* f^* c_r(E)=0  \]
+</div>
+<p> が成り立つ．よって，Chern類の定義より\(c_n(f^*E)=f^*c_n(E)\)が成り立つ． </p>
+<p>(ii)：\(E\)の階数を<span class="nobr">\(r\)，</span>\(E'\)の階数を\(s\)として\(H^\bullet (P(E \oplus E');\mathbb {Z})\)の元\(\alpha \)と\(\beta \)を</p>
+<div class="display" id="a0000000508">
+  \begin{align*}  \alpha &amp;  \coloneqq \sum _{j=0}^r (-1)^j p^* c_j(E) \xi _{E \oplus E'}^{r-j} \\ \beta &amp;  \coloneqq \sum _{k=0}^s (-1)^k p^* c_k(E') \xi _{E \oplus E'}^{s-k} \end{align*}
+</div>
+<p> と定める．すると，Chern類の定義により\(\alpha \)を\(P(E)\)に引き戻すと\(0\)であり，\(\beta \)を\(P(E \oplus E') \setminus P(E)\)に引き戻すと\(0\)であることがチェックできる．よって，</p>
+<div class="display" id="a0000000509">
+  \begin{align*}  0 &amp;  = \alpha \cup \beta \\ &amp;  = \sum _{j=0}^r \sum _{k=0}^s (-1)^{j+k} p^*(c_j(E) \cup c_k(E')) \xi _{E \oplus E'}^{r+s-j-k} \\ &amp;  = \sum _{n=0}^{r+s}(-1)^{n} p^* \left( \sum _{k=0}^n c_k(E) \cup c_{n-k}(E') \right) \xi _{E \oplus E'}^{r+s-n} \end{align*}
+</div>
+<p> となるから，Chern類の定義より結論が得られる．</p>
+</div></details>
+<p>次のようにChern類は自明な部分ベクトル束を持つかに関係します． </p>
+<section class="env env-lemma" id="a0000000510"><h4 class="env-head"><span class="env-label">補題 2.4.20</span><span class="env-title">自明な部分ベクトル束を持つと高次のChern類が消滅</span></h4><div class="env-body">
+<p> \(E\)を\(X\)上の階数\(r\)の複素ベクトル束とする．\(E\)が階数\(s\)の自明な部分ベクトル束\(E'\)を持つならば，\(c_n(E)=0\)<span class="nobr">（\(n\gt r-s\)）</span>である．特に，\(E\)が自明なベクトル束ならば\(c(E)=1\)である．</p>
+</div></section>
+<details class="proof" id="a0000000511"><summary>証明</summary><div class="proof-body">
+<p>まず，\(E\)が自明なベクトル束の場合を考える．このとき，\(a_X \colon X \to \mathrm{pt}\)を一点への射として\(E \simeq a_X^* \mathbb {C}^r\)なので，自然性より\(c(E)=a_X^*c(\mathbb {C}^r)\)となる．\(H^\bullet (\mathbb {CP}^{r-1};\mathbb {Z})\)において\((e_{\mathbb {U}_{r-1}})^r=0\)であるから，Chern類の定義より\(c(\mathbb {C}^r)=1\)が得られる． </p>
+<p>次に命題の条件を仮定する．このとき，直和分解\(E \simeq E' \oplus E/E'\)が成立するので，Whitney和公式から</p>
+<div class="display" id="a0000000512">
+  \[  c(E)=c(E') \cup c(E/E')  \]
+</div>
+<p> が得られる．よって，\(c(E')=1\)であることと\(E/E'\)が階数\(r-s\)のベクトル束であることから結論が得られる．</p>
+</div></details>
+<p>次に最高次のChern類がEuler類に等しいことを示したいのですが，これは次の分裂原理によって複素直線束の場合に帰着して示すことができます． </p>
+<section class="env env-proposition" id="a0000000513"><h4 class="env-head"><span class="env-label">命題 2.4.21</span><span class="env-title">分裂原理</span></h4><div class="env-body">
+<p> \(E\)を\(X\)上の階数\(r\)の複素ベクトル束とする．このとき，固有写像\(f \colon Y \to X\)であって次の2つの条件を満たすものが存在する：</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p>\(f^* \colon H^\bullet (X;\mathbb {Z}) \to H^\bullet (Y;\mathbb {Z})\)は単射である．</p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>\(Y\)上の複素直線束\(L_1,\dots ,L_r\)が存在して，\(f^*E \simeq L_1 \oplus \dots \oplus L_r\)を満たす．</p>
+</li>
+</ul>
+</div></section>
+<details class="proof" id="a0000000514"><summary>証明（概略）</summary><div class="proof-body">
+<p> \(r\)に関する帰納法で示す．\(r=1\)の場合は示すことはない．階数が\(r-1\)の場合に正しいと仮定する．\(p \colon P(E) \to X\)は固有写像であり，命題 <a href="subsec-characteristic_class.html#proposition:complex_projective_bundle">2.4.16</a>から\(p^* \colon H^\bullet (X;\mathbb {Z}) \to H^\bullet (P(E);\mathbb {Z})\)は単射である．構成からトートロジー的複素直線束\(U(E)\)は\(p^*E=E \times _X P(E)\)の部分直線束であり，\(E' \coloneqq p^*E/U(E)\)とすると\(P(E)\)上のベクトル束としての直和分解</p>
+<div class="display" id="a0000000515">
+  \[  p^*E \simeq E' \oplus U(E)  \]
+</div>
+<p> が得られる．\(E'\)は\(P(E)\)上の階数\(r-1\)の複素ベクトル束であるから帰納法の仮定により，固有写像\(g \colon Y \to P(E)\)であって命題の2条件を満たすものが存在する．よって，\(f \coloneqq p \circ g\)とすればよい．</p>
+</div></details>
+<p>この分裂原理の何がうれしいかは次の命題の証明を見ると理解できます．一言で言うとはじめから複素ベクトル束が複素直線束の直和になっているとしてよいということです． </p>
+<section class="env env-proposition" id="a0000000516"><h4 class="env-head"><span class="env-label">命題 2.4.22</span><span class="env-title">最高次Chern類はEuler類</span></h4><div class="env-body">
+<p> \(E\)を\(X\)上の階数\(r\)の複素ベクトル束とする．このとき，\(E\)の\(r\)次のChern類は\(E\)を実ベクトル束として見たときのEuler類に一致する：</p>
+<div class="display" id="a0000000517">
+  \[  c_r(E)=e_E \  \in H^{2r}(X;\mathbb {Z}).  \]
+</div>
+</div></section>
+<details class="proof" id="a0000000518"><summary>証明</summary><div class="proof-body">
+<p>分裂原理により固有写像\(f \colon Y \to X\)であって次の2つの条件を満たすものが存在する：</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p>\(f^* \colon H^\bullet (X;\mathbb {Z}) \to H^\bullet (Y;\mathbb {Z})\)は単射である．</p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>\(Y\)上の複素直線束\(L_1,\dots ,L_r\)が存在して，\(f^*E \simeq L_1 \oplus \dots \oplus L_r\)を満たす．</p>
+</li>
+</ul>
+<p> すると，Chern類の自然性とWhitney和公式より</p>
+<div class="display" id="a0000000519">
+  \[  f^*c(E) = c(f^*E) = c(L_1 \oplus \dots \oplus L_r) = c(L_1) \cdots c(L_r)  \]
+</div>
+<p> となる．一方で，Euler類の引き戻しに関する自然性と和の公式により</p>
+<div class="display" id="a0000000520">
+  \[  f^*e_E = e_{f^*E} = e_{L_1} \cdots e_{L_r}  \]
+</div>
+<p> である．\(f^* \colon H^\bullet (X;\mathbb {Z}) \to H^\bullet (Y;\mathbb {Z})\)は単射なので，複素直線束に対して命題の主張を確かめればよい．\(L\)を\(X\)上の複素直線束とすると，\(e_{U(L)}=p^*e_L\)だったので，Chern類の定義から\(c_1(L)=e_L\)である．</p>
+</div></details>
+<p>最後にChern類の公理についても述べておきます． </p>
+<section class="env env-remark" id="a0000000521"><h4 class="env-head"><span class="env-label">注意 2.4.23</span><span class="env-title">Chern類の公理</span></h4><div class="env-body">
+<p> 上で見たようにChern類は次の公理を満たす．</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p><b class="bfseries">自然性</b>：\(X\)上の複素ベクトル束\(E\)と連続写像\(f \colon Y \to X\)に対して，</p>
+<div class="display" id="a0000000522">
+  \[  c(f^*E)=f^*c(E).  \]
+</div>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p><b class="bfseries">加法性</b>：\(X\)上の複素ベクトル束\(E\)と\(E'\)に対して，</p>
+<div class="display" id="a0000000523">
+  \[  c(E \oplus E') = c(E) \cup c(E').  \]
+</div>
+</li>
+<li class="labeled"><span class="item-label">(3)</span><p><b class="bfseries">正規化</b>：\(X\)上の複素直線束\(L\)に対して，</p>
+<div class="display" id="a0000000524">
+  \[  c(L)=1+e_L.  \]
+</div>
+</li>
+</ul>
+<p> 逆にベクトル束に対してコホモロジーを対応させる写像\(c\)が上の3つの公理を満たすならば\(c(E)\)は\(E\)の全Chern類である． </p>
+<details class="proof" id="a0000000525"><summary>一意性の証明</summary><div class="proof-body">
+<p> \(c\)と\(c'\)を上の公理を満たす写像とする．\(E\)を\(X\)上の階数\(r\)の複素ベクトル束とすると，分裂原理により固有写像\(f \colon Y \to X\)であって次の2つの条件を満たすものが存在する：</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p>\(f^* \colon H^\bullet (X;\mathbb {Z}) \to H^\bullet (Y;\mathbb {Z})\)は単射である．</p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>\(Y\)上の複素直線束\(L_1,\dots ,L_r\)が存在して，\(f^*E \simeq L_1 \oplus \dots \oplus L_r\)を満たす．</p>
+</li>
+</ul>
+<p> これより，</p>
+<div class="display" id="a0000000526">
+  \begin{align*}  f^*c(E) &amp;  = c(f^*E) \\ &amp;  = c(L_1 \oplus \dots \oplus L_r) \\ &amp;  = c(L_1) \cdots c(L_r) \\ &amp;  = (1+e_{L_1}) \cdots (1+e_{L_r}) \\ &amp;  = c'(L_1) \cdots c'(L_r) \\ &amp;  = \dots = f^*c'(E) \end{align*}
+</div>
+<p> が得られる．ここで，1つ目の等式に自然性，3つ目の等式に加法性，4つ目の等式に正規化の条件を用いた．\(f^*\)の単射性により\(c(E)=c'(E)\)を得る．</p>
+</div></details>
+</div></section>
+<p>上で何回か使った議論のように，\(f^*\)の単射性を用いてはじめから\(E\)は複素直線束の直和\(L_1 \oplus \dots \oplus L_r\)となっているとしてよいわけです．このとき，全Chern類は</p>
+<div class="display" id="a0000000527">
+  \[  (1+c_1(L_1)) \cdots (1+c_1(L_r))  \]
+</div>
+<p> となっていますが，\(c_1(L_i)\)<span class="nobr">（\(i =1,\dots , r\)）</span>たちは\(E\)の<b class="bfseries">Chern根</b>（Chern root）と呼ばれます．つまり，\(c_n(E)\)は\(\prod _{i=1}^r(1+x_i)\)の\(n\)次斉次部分\(S_{r,n}(x_1,\dots ,x_r)\)において\(x_i\)にChern根\(c_1(L_i)\)を代入したものです．べき級数\(P(x_1,\dots ,x_r) \in \mathbb {Q}[[x_1,\dots ,x_r]]\)は\(x_1,\dots ,x_r\)について対称のとき\(S_{r,n}(x_1,\dots ,x_r)\)の多項式で一意的にあらわせるので，\(P\)において\(x_i\)にChern根\(c_1(L_i)\)を代入してコホモロジー類\(c_P(E)\)を定めることができます．このようにして，\(e^{x_1}+\dots +e^{x_r}\)や\(\frac{x_1}{1-e^{-x_1}} \cdots \frac{x_r}{1-e^{-x_r}}\)にChern根を代入してChern指標やTodd類が得られます．これらがHirzebruch–Riemann–Rochの定理やGrothendieck–Riemann–Rochの定理につながっていきますが，これ以上はここでは説明しません．興味のある方はSchneiders <span class="cite">[<a href="sect0013.html#schneiders2000introduction">Sch00</a>]</span>などを参照してください． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-sheaf_homology.html"><small>前</small>2.4.1 層理論的ホモロジー</a><a class="next" href="sect0008.html"><small>次</small> まとめ</a></nav></main></div>
+</body>
+</html>

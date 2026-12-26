@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.2.2 導来函手と層係数コホモロジー – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details open><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html" aria-current="page"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-sheaf_cohomology.html">1 層と層係数コホモロジー</a> › <a href="section-sheaf_cohomology.html">1.2 層係数コホモロジー</a></p><div class="title-row"><h1 id="subsec:derived_functor"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>この小節では，まず層の話からはいったん離れ脇道にそれて導来函手の一般論について説明したあとに層係数コホモロジーの導来函手としての捉え方を述べます．ここでの一般論は次の第<a href="chapter-derived_category.html">2</a>章で定義する導来圏を理解する際にも役立ちます．この小節はNorthcott <span class="cite">[<a href="sect0013.html#northcott">Nor10</a>]</span>，Weibel <span class="cite">[<a href="sect0013.html#weibel1995introduction">Wei95</a>]</span>，上野 <span class="cite">[<a href="sect0013.html#ueno">上05</a>]</span>，河田 <span class="cite">[<a href="sect0013.html#kawada">河90</a>]</span>などを参考にしました． </p>
+<p>この節では\(\mathcal{A}\)と\(\mathcal{B}\)をアーベル圏とします．以下で一般の左完全函手に対して層係数コホモロジーのように短完全列の「完全でない具合」をはかるため完全になるように右にどんどん引き伸ばせる右導来函手について説明します．導来函手の構成は前小節でも考えた「対象を『良い性質』を持つ対象によって分解してそれに函手を施したときのずれをはかる」というものですが，構成はそれなりに複雑で何がやりたいかの気持ちを汲み取ることは難しい印象があります．そこで「左完全函手を右にどんどん完全にのばす」という性質だけを抽象化した\(\delta \)函手とその性質についてまず説明します．\(\delta \)函手であって\(0\)次部分が元の左完全函手に一致するものを構成する方法が導来函手だと考える方が（少なくとも著者は）スッキリと理解できます． </p>
+<h4 id="a0000000102">\(\delta \)函手</h4>
+<p> まず，層係数コホモロジーの函手やあとで定義する右導来函手の持つ性質を抽象化した\(\delta \)函手の定義から始めましょう． </p>
+<section class="env env-definition" id="definition:delta-functor"><h4 class="env-head"><a class="env-label" href="#definition:delta-functor">定義 1.2.21</a><span class="env-title">\(\delta \)函手</span></h4><div class="env-body">
+<p> \((T^n)_{n \in \mathbb {Z}_{\ge 0}}\)を加法函手\(T^n \colon \mathcal{A}\to \mathcal{B}\)の列として，\(\mathcal{A}\)における任意の短完全列\(0 \to A' \to A \to A'' \to 0\)と任意の\(n \in \mathbb {Z}_{\ge 0}\)に対して連結射\(\delta ^n=\delta ^n(A' \to A \to A'') \colon T^n(A'') \to T^{n+1}(A')\)が定まっているとする．このとき\(T^\bullet =(T^n,\delta ^n)_{n \in \mathbb {Z}_{\ge 0}}\)が\(\mathcal{A}\)から\(\mathcal{B}\)への（コホモロジー的）<b class="bfseries">\(\delta \)函手</b>（\(\delta \)-functor）であるとは，次の2つの公理を満たすことをいう：</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(1)</span><p>\(\mathcal{A}\)における任意の短完全列\(0 \to A' \xrightarrow {f} A \xrightarrow {g} A'' \to 0\)に対して</p>
+<div class="display diagram"><img alt="\xymatrix@C=30pt{
+            0 \ar[r] &amp; T^0(A') \ar[r]^-{T^0(f)} &amp; T^0(A) \ar[r]^-{T^0(g)} &amp; T^0(A'') \ar `[rd] `[l] `[dlll] `^r[dll]^{\delta^0} [dll] &amp; \\
+            &amp; T^1(A') \ar[r]^-{T^1(f)}  &amp; T^1(A) \ar[r] &amp; \cdots &amp; \\
+            &amp; &amp; \cdots \ar[r] &amp; T^{n-1}(A'') \ar `[rd] `[l] `[dlll] `^r[dll]^{\delta^{n-1}} [dll] &amp; \\
+            &amp; T^n(A') \ar[r]^-{T^n(f)}  &amp;  T^n(A) \ar[r]^-{T^n(g)}  &amp; T^n(A'') \ar `[rd] `[l] `[dlll] `^r[dlll]^{\delta^n} [dll] &amp; \\
+            &amp; T^{n+1}(A') \ar[r] &amp; \cdots &amp; &amp;
+        }" loading="lazy" src="img/d1253ab114a8e.svg" style="width:31.87em"/></div>
+<p> は\(\mathcal{B}\)における完全列である．</p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>\(\mathcal{A}\)における行が完全である任意の可換な図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+            0 \ar[r] &amp; A' \ar[r] \ar[d] &amp; A \ar[r] \ar[d] &amp; A'' \ar[r] \ar[d] &amp; 0 \\
+            0 \ar[r] &amp; B' \ar[r] &amp; B \ar[r] &amp; B'' \ar[r] &amp; 0
+        }" loading="lazy" src="img/d34842f1962e9.svg" style="width:20.24em"/></div>
+<p> と任意の\(n \in \mathbb {Z}_{\ge 0}\)に対して，次の\(\mathcal{B}\)における図式は可換である：</p>
+<div class="display diagram"><img alt="\xymatrix@C=60pt{
+            T^n(A'') \ar[r]^-{\delta^n(A' \to A \to A'')} \ar[d] &amp; T^{n+1}(A') \, \ar[d] \\
+            T^n(B'') \ar[r]_-{\delta^n(B' \to B \to B'')} &amp; T^{n+1}(B').
+        }" loading="lazy" src="img/defd40855ae0d.svg" style="width:18.09em"/></div>
+</li>
+</ol>
+</div></section>
+<p>(1)から特に\(T^0\)は左完全函手で(1)は\(T^1,T^2,\dots \)を付け足して短完全列から長完全列が得られることを言っています．(2)はある意味で連結射も「函手性」を満たしているということを述べています． </p>
+<section class="env env-remark" id="a0000000103"><h4 class="env-head"><span class="env-label">注意 1.2.22</span><span class="env-title">ホモロジー的\(\delta \)函手</span></h4><div class="env-body">
+<p> 加法函手の列\((T_n)_{n \in \mathbb {Z}_{\ge 0}}\)で\(\mathcal{A}\)における任意の短完全列\(0 \to A' \to A \to A'' \to 0\)と任意の\(n \in \mathbb {Z}_{\gt  0}\)に対して連結射\(\delta _n=\delta _n(A' \to A \to A'') \colon T_n(A'') \to T_{n-1}(A')\)が定まっていて定義 <a href="subsec-derived_functor.html#definition:delta-functor">1.2.21</a>と同様の2つの公理を満たすものはホモロジー的\(\delta \)函手と呼ばれる．話は双対なので以下ではコホモロジー的なものだけについて述べる．</p>
+</div></section>
+<p>以降は記号を簡単にするために添え字\(n\)は\(\mathbb {Z}_{\ge 0}\)をわたるとして単に\((T^n)_n\)などと書きます．また，連結射\(\delta \)は省略して単に\(T^\bullet =(T^n)_{n}\)と書きます． </p>
+<section class="env env-example" id="a0000000104"><h4 class="env-head"><span class="env-label">例 1.2.23</span><span class="env-title">層係数コホモロジー函手は\(\delta \)函手</span></h4><div class="env-body">
+<p> \(X\)を位相空間とする．このとき，定理 <a href="subsec-flabby_cohomology.html#theorem:shaef_cohomology">1.2.14</a>より，層係数コホモロジー函手\(H^n(X;\ast ) \colon \operatorname {\mathrm{Sh}}(X) \to Ab\)の列\(H^\bullet (X;\ast )=(H^n(X;\ast ))_n\)は\(\operatorname {\mathrm{Sh}}(X)\)から\(Ab\)への\(\delta \)函手である．</p>
+</div></section>
+<p>\(\delta \)函手の射は函手の射の列で連結射とも可換になるもののことです． </p>
+<section class="env env-definition" id="a0000000105"><h4 class="env-head"><span class="env-label">定義 1.2.24</span><span class="env-title">\(\delta \)函手の射</span></h4><div class="env-body">
+<p> \(T^\bullet =(T^n)_n\)と\(U^\bullet =(U^n)_n\)を\(\mathcal{A}\)から\(\mathcal{B}\)への\(\delta \)函手とする．\(T^\bullet \)から\(U^\bullet \)への<b class="bfseries">\(\delta \)函手の自然変換</b>または\(\delta \)函手の射とは\(\varphi ^n \colon T^n \to U^n\)なる自然変換の列\(\varphi ^\bullet =(\varphi ^n)_n\)であって，\(\mathcal{A}\)における任意の短完全列\(0 \to A' \to A \to A'' \to 0\)と任意の\(n \in \mathbb {Z}_{\ge 0}\)に対して，次の\(\mathcal{B}\)における図式を可換にするものである：</p>
+<div class="display diagram"><img alt="\xymatrix{
+        T^n(A'') \ar[r]^-{\delta^n_T} \ar[d]_-{\varphi^n_{A''}} &amp; T^{n+1}(A')\, \ar[d]^-{\varphi^{n+1}_{A'}} \\
+        U^n(A'') \ar[r]_-{\delta^n_U} &amp; U^{n+1}(A').
+    }" loading="lazy" src="img/d463dde7badab.svg" style="width:14.12em"/></div>
+<p> \(\delta \)函手の同型とは\(\delta \)函手の自然変換\(\varphi ^\bullet =(\varphi ^n)_n\)で各\(\varphi ^n\)が自然同値であるもののことである．</p>
+</div></section>
+<p>さて，次に\(\delta \)函手の中でも「性質が良い」ものを考えます．これは\(0\)次の部分の射が全部の次数に持ち上がるという普遍性で定義されます． </p>
+<section class="env env-definition" id="a0000000106"><h4 class="env-head"><span class="env-label">定義 1.2.25</span><span class="env-title">普遍\(\delta \)函手</span></h4><div class="env-body">
+<p> \(T^\bullet =(T^n)_n\)を\(\mathcal{A}\)から\(\mathcal{B}\)への\(\delta \)函手とする．\(T^\bullet \)が<b class="bfseries">普遍\(\delta \)函手</b>（universal \(\delta \)-functor）であるとは，任意の\(\mathcal{A}\)から\(\mathcal{B}\)への\(\delta \)函手\(U^\bullet =(U^n)_n\)と任意の自然変換\(\varphi \colon T^0 \to U^0\)に対して，\(T^\bullet \)から\(U^\bullet \)への\(\delta \)函手の自然変換\(\varphi ^\bullet =(\varphi ^n)_n\)が一意的に存在して\(\varphi ^0=\varphi \)となることをいう．</p>
+</div></section>
+<p>上の定義中の\(\varphi ^\bullet \)の条件を「\(\varphi \)が\(\delta \)函手の自然変換\(\varphi ^\bullet \)に一意的に拡張される」と雑に言ってしまうことにします．普遍\(\delta \)函手は次のように\(0\)次の部分だけで決まってしまいます． </p>
+<section class="env env-lemma" id="a0000000107"><h4 class="env-head"><span class="env-label">補題 1.2.26</span></h4><div class="env-body">
+<p>\(T^\bullet =(T^n)_n\)と\(U^\bullet =(U^n)_n\)を\(\mathcal{A}\)から\(\mathcal{B}\)への普遍\(\delta \)函手とする．このとき，\(T^0 \simeq U^0\)ならば\(T^\bullet \)と\(U^\bullet \)は\(\delta \)函手として同型である．</p>
+</div></section>
+<details class="proof" id="a0000000108"><summary>証明</summary><div class="proof-body">
+<p>自然同値\(\varphi \colon T^0 \to U^0\)とその逆\(\psi \colon U^0 \to T^0\)をとる．普遍\(\delta \)函手であることから，これらはそれぞれ\(\varphi ^\bullet \colon T^\bullet \to U^\bullet \)と\(\psi ^\bullet \colon U^\bullet \to T^\bullet \)に一意的に拡張される．\(\psi ^\bullet \circ \varphi ^\bullet \colon T^\bullet \to T^\bullet \)は\(\psi \circ \varphi =\operatorname {id}_{T^0} \colon T^0 \to T^0\)の拡張なので，一意性により\(\psi ^\bullet \circ \varphi ^\bullet =\operatorname {id}_{T^\bullet }\)である．同様にして\(\varphi ^\bullet \circ \psi ^\bullet =\operatorname {id}_{U^\bullet }\)である．</p>
+</div></details>
+<p>さて，\(\delta \)函手が普遍\(\delta \)函手になる条件は次のように与えられます．証明はGrothendieckのTohoku論文 <span class="cite">[<a href="sect0013.html#grothendieck1957quelques">Gro57</a>]</span>などを参照してください． </p>
+<section class="env env-definition" id="a0000000109"><h4 class="env-head"><span class="env-label">定義 1.2.27</span><span class="env-title">削除可能性</span></h4><div class="env-body">
+<p> 加法函手\(T \colon \mathcal{A}\to \mathcal{B}\)が<b class="bfseries">削除可能</b>（effaceable）であるとは，任意の対象\(A \in \mathcal{A}\)に対して単射\(u \colon A \to M\)であって\(T(u)=0\)なるものが存在することをいう．</p>
+</div></section>
+<section class="env env-remark" id="a0000000110"><h4 class="env-head"><span class="env-label">注意 1.2.28</span><span class="env-title">effaceableの訳語</span></h4><div class="env-body">
+<p> effaceableの訳として「削除可能」を使うのが一般的かは不明である．</p>
+</div></section>
+<section class="env env-theorem" id="theorem:effaceable_universal"><h4 class="env-head"><a class="env-label" href="#theorem:effaceable_universal">定理 1.2.29</a><span class="env-title">\(1\)次以上が削除可能なら普遍\(\delta \)函手</span></h4><div class="env-body">
+<p> \(T^\bullet =(T^n)_n\)を\(\mathcal{A}\)から\(\mathcal{B}\)への\(\delta \)函手とする．任意の\(n \in \mathbb {Z}_{\gt 0}\)に対して\(T^n\)が削除可能ならば，\(T^\bullet \)は普遍\(\delta \)函手である．</p>
+</div></section>
+<p>ここまで抽象論・一般論を展開しましたが，実際にやりたいことは「左完全函手\(T \colon \mathcal{A}\to \mathcal{B}\)が与えられたときに\(T^0 \simeq T\)となる普遍\(\delta \)函手\(T^\bullet =(T^n)_n\)を構成する」ということです．\(\mathcal{A}\)が適当な条件を満たすとき，これが可能であることを次に見ましょう． </p>
+<h4 id="a0000000111">左完全函手の右導来函手</h4>
+<p> ここでは左完全函手\(T \colon \mathcal{A}\to \mathcal{B}\)に対して，\(\mathcal{A}\)から\(\mathcal{B}\)への\(\delta \)函手\(\mathrm{R}^\bullet T=(\mathrm{R}^n T)_n\)であって\(\mathrm{R}^0T \simeq T\)となる右導来函手というものを構成する方法について説明します．構成は\(\mathcal{A}\)の対象を「良い対象」たちに分解して\(T\)を施した複体の完全からのずれをはかることで行います．まず良い対象として入射的対象を定義します． </p>
+<section class="env env-definition" id="a0000000112"><h4 class="env-head"><span class="env-label">定義 1.2.30</span><span class="env-title">入射的対象</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(\mathcal{A}\)の対象\(I \in \mathcal{A}\)が<b class="bfseries">入射的</b>（injective）であるとは函手\(\operatorname {Hom}(\ast ,I) \colon \mathcal{A}^{\mathrm{op}} \to Ab\)が単射を全射に送る（いま\(\mathcal{A}\)はアーベル圏なのでこの函手が完全である）ことをいう．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(\mathcal{A}\)が<b class="bfseries">十分多くの入射的対象を持つ</b>（has enough injectives）とは，任意の対象\(A \in \mathcal{A}\)に対して，ある入射的対象\(I \in \mathcal{A}\)と単射\(A \to I\)が存在することをいう．</p>
+</li>
+</ol>
+</div></section>
+<p>あとで層の圏\(\operatorname {\mathrm{Sh}}(X)\)は十分多くの入射的対象を持つことを見ます．以下では\(\mathcal{A}\)は十分多くの入射的対象を持つと仮定します．このとき，第<a href="subsec-flabby_cohomology.html">1.2.1</a>小節で標準脆弱分解を構成したように余核をとって単射で埋め込むという構成を繰り返すことで，任意の対象\(A \in \mathcal{A}\)に対して分解</p>
+<div class="display" id="a0000000113">
+  \[  0 \to A \to I^0 \xrightarrow {d^0} I^1 \xrightarrow {d^1} I^2 \xrightarrow {d^2} \cdots  \]
+</div>
+<p> であって，各\(I^n\)が入射的であるものが存在することがわかります．このような分解を\(A\)の<b class="bfseries">入射分解</b>（injective resolution）と呼びます．対象\(A \in \mathcal{A}\)の入射分解は一意的とは限りません．複体\(I^0 \to I^1 \to I^2 \to \cdots \)を\(I^\bullet \)とあらわして入射分解を\(0 \to A \to I^\bullet \)ともあらわすことにしましょう．\(f \colon A \to B\)を\(\mathcal{A}\)における射として\(0 \to A \to I^\bullet \)と\(0 \to B \to J^\bullet \)をそれぞれ\(A\)と\(B\)の入射分解としたとき，図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+        0 \ar[r] &amp; A \ar[r] \ar[d]^-{f} &amp; I^0 \ar[r] \ar[d]^-{f^0} &amp; I^1 \ar[r] \ar[d]^-{f^1} &amp; \cdots \ar[r] &amp; I^{n-1} \ar[r] \ar[d]^-{f^{n-1}} &amp; I^n \ar[r] \ar[d]^-{f^n} &amp; I^{n+1} \ar[r] \ar[d]^-{f^{n+1}} &amp; \cdots \\
+        0 \ar[r] &amp; B \ar[r] &amp; J^0 \ar[r] &amp; J^1 \ar[r] &amp; \cdots \ar[r] &amp; J^{n-1} \ar[r] &amp; J^n \ar[r] &amp; J^{n+1} \ar[r] &amp; \cdots
+    }" loading="lazy" src="img/ddd6868d4bb43.svg" style="width:42.86em"/></div>
+<p> を可換にする複体の射\(f^\bullet =(f^n)_n \colon I^\bullet \to J^\bullet \)のことを\(f\)の上の複体の射と呼ぶことにしましょう（ここだけの用語）．これを単に</p>
+<div class="display diagram"><img alt="\xymatrix{
+        0 \ar[r] &amp; A \ar[r] \ar[d]_-{f} &amp; I^\bullet \ar[d]_-{f^\bullet} \\
+        0 \ar[r] &amp; B \ar[r] &amp; J^\bullet
+    }" loading="lazy" src="img/d2be0afb0601a.svg" style="width:11.07em"/></div>
+<p> とも書いてしまいます．入射分解に関する基本的な性質を列挙しておきましょう．書いてみると複雑ですが，次の命題は</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>対象の間の射は入射分解の間の射にチェインホモトピーを除いて一意的に持ち上がること，</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>短完全列は入射分解に次数ごとに分裂する複体の短完全列に持ち上がること，</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>短完全列の間の可換な射たちは入射分解たちの間の可換な射たちに持ち上がること</p>
+</li>
+</ol>
+<p> を言っています． </p>
+<section class="env env-proposition" id="proposition:injective_resolution"><h4 class="env-head"><a class="env-label" href="#proposition:injective_resolution">命題 1.2.31</a><span class="env-title">入射分解の性質</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(f \colon A \to B\)を\(\mathcal{A}\)における射として\(0 \to A \to I^\bullet \)と\(0 \to B \to J^\bullet \)をそれぞれ\(A\)と\(B\)の入射分解とする．このとき，\(f\)の上の複体の射\(f^\bullet \colon I^\bullet \to J^\bullet \)が存在して，それはチェインホモトピーを除いて一意である．すなわち，他の\(\tilde{f}^\bullet \)で図式を可換にするものが存在すれば\(f^\bullet \)と\(\tilde{f}^\bullet \)はチェインホモトピックである．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(0 \to A_1 \xrightarrow {f_1} A_2 \xrightarrow {f_2} A_3 \to 0\)を\(\mathcal{A}\)における短完全列，\(0 \to A_1 \to I_1^\bullet \)と\(0 \to A_3 \to I^\bullet _3\)をそれぞれ\(A_1\)と\(A_3\)の入射分解とする．このとき，\(A_2\)の入射分解<span class="nobr">\(0 \to A_2 \to I^\bullet _2\)，</span>\(f_1\)の上の複体の射<span class="nobr">\(f^\bullet _1 \colon I^\bullet _1 \to I^\bullet _2\)，</span>\(f_2\)の上の複体の射\(f^\bullet _2 \colon I^\bullet _2 \to I^\bullet _3\)であって，各\(n\)に対して\(0 \to I^n_1 \xrightarrow {f^n_1} I^n_2 \xrightarrow {f^n_2} I^n_3 \to 0\)が分裂完全列になるものが存在する．すなわち，図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+            &amp; 0 \ar[d] &amp; 0 \ar[d] &amp; 0 \ar[d] &amp; \\
+            0 \ar[r] &amp; A_1 \ar[r]^-{f_1} \ar[d] &amp; A_2 \ar[r]^-{f_2} \ar[d] &amp; A_3 \ar[r] \ar[d] &amp; 0 \\
+            0 \ar[r] &amp; I^\bullet_1 \ar[r]^-{f^\bullet_1} &amp; I^\bullet_2 \ar[r]^-{f^\bullet_2} &amp; I^\bullet_3 \ar[r] &amp; 0
+        }" loading="lazy" src="img/dd0e6be6c39af.svg" style="width:20.69em"/></div>
+<p> において各列は入射分解で最後の行は次数ごとに分裂する複体の短完全列で図式が可換となるようにできる．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>\(\mathcal{A}\)における行が完全である可換な図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+            0 \ar[r] &amp; A_1 \ar[r]^-{f_1} \ar[d]^-{h_1} &amp; A_2 \ar[r]^-{f_2} \ar[d]^-{h_2} &amp; A_3 \ar[r] \ar[d]^-{h_3} &amp; 0 \\
+            0 \ar[r] &amp; B_1 \ar[r]_-{g_1} &amp; B_2 \ar[r]_-{g_2} &amp; B_3 \ar[r] &amp; 0
+        }" loading="lazy" src="img/d7af0b0d75efe.svg" style="width:20.72em"/></div>
+<p> のそれぞれの行に対して(ii)の条件を満たす入射分解と複体の射の可換図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+            &amp; 0 \ar[d] &amp; 0 \ar[d] &amp; 0 \ar[d] &amp; \\
+            0 \ar[r] &amp; A_1 \ar[r]^-{f_1} \ar[d] &amp; A_2 \ar[r]^-{f_2} \ar[d] &amp; A_3 \ar[r] \ar[d] &amp; 0 \\
+            0 \ar[r] &amp; I^\bullet_1 \ar[r]^-{f^\bullet_1} &amp; I^\bullet_2 \ar[r]^-{f^\bullet_2} &amp; I^\bullet_3 \ar[r] &amp; 0
+        }" loading="lazy" src="img/dd0e6be6c39af.svg" style="width:20.69em"/></div>
+<div class="display diagram"><img alt="\xymatrix{
+            &amp; 0 \ar[d] &amp; 0 \ar[d] &amp; 0 \ar[d] &amp; \\
+            0 \ar[r] &amp; B_1 \ar[r]^-{g_1} \ar[d] &amp; B_2 \ar[r]^-{g_2} \ar[d] &amp; B_3 \ar[r] \ar[d] &amp; 0 \\
+            0 \ar[r] &amp; J^\bullet_1 \ar[r]^-{g^\bullet_1} &amp; J^\bullet_2 \ar[r]^-{g^\bullet_2} &amp; J^\bullet_3 \ar[r] &amp; 0
+        }" loading="lazy" src="img/dfadc2dfeb89f.svg" style="width:20.72em"/></div>
+<p> が与えられているとする．さらに，\(h_1\)の上の複体の射\(h^\bullet _1 \colon I^\bullet _1 \to J^\bullet _1\)と\(h_3\)の上の複体の射\(h^\bullet _3 \colon I^\bullet _3 \to J^\bullet _3\)も与えられているとする．このとき，\(h_2\)の上の複体の射\(h^\bullet _2 \colon I^\bullet _2 \to J^\bullet _2\)が存在して，次は複体の射の可換図式となる：</p>
+<div class="display diagram"><img alt="\xymatrix{
+            0 \ar[r] &amp; I^\bullet_1 \ar[r]^-{f^\bullet_1} \ar[d]^-{h^\bullet_1} &amp; I^\bullet_2 \ar[r]^-{f^\bullet_2} \ar[d]^-{h^\bullet_2} &amp; I^\bullet_3 \ar[r] \ar[d]^-{h^\bullet_3} &amp; 0\, \\
+            0 \ar[r] &amp; J^\bullet_1 \ar[r]_-{g^\bullet_1} &amp; J^\bullet_2 \ar[r]_-{g^\bullet_2} &amp; J^\bullet_3 \ar[r] &amp; 0.
+        }" loading="lazy" src="img/d3958eeb85980.svg" style="width:20.70em"/></div>
+</li>
+</ol>
+</div></section>
+<p>さて，上の命題を使うことでほしかった\(\delta \)函手の定義を目指しましょう．以下，\(T \colon \mathcal{A}\to \mathcal{B}\)を左完全函手とします．\(\mathcal{A}\)は十分多くの入射的対象を持つので，任意の対象\(A \in \mathcal{A}\)に対して入射分解\(0 \to A \to I^\bullet \)をとります．複体\(I^\bullet \)に函手\(T\)を施すことで\(\mathcal{B}\)における複体</p>
+<div class="display" id="a0000000114">
+  \[  T(I^\bullet ): T(I^0) \xrightarrow {T(d^0)} T(I^1) \xrightarrow {T(d^1)} T(I^2) \xrightarrow {T(d^2)} \cdots  \]
+</div>
+<p> が得られます．この複体がどれくらい完全からずれているかをはかるために，\(n \in \mathbb {Z}_{\ge 0}\)に対して</p>
+<div class="display" id="a0000000115">
+  \[  H^n(T(I^\bullet )) \coloneqq \operatorname {Ker}T(d^n)/\operatorname {Im}T(d^{n-1}) \quad (d^{-1}=0)  \]
+</div>
+<p> を考えましょう．さらに\(\mathcal{A}\)における射\(f \colon A \to B\)が与えられたとします．\(B\)の入射分解\(0 \to B \to J^\bullet \)をとると，命題 <a href="subsec-derived_functor.html#proposition:injective_resolution">1.2.31</a>の(i)より\(f\)の上の複体の射\(f^\bullet \colon I^\bullet \to J^\bullet \)がホモトピーを除いて一意的に定まります．\(T(f^\bullet ) \colon T(I^\bullet ) \to T(J^\bullet )\)は複体の射なので，\(H^n(T(f^\bullet )) \colon H^n(T(I^\bullet )) \to H^n(T(J^\bullet ))\)を誘導します．しかも，ホモトピックな射は同じ射を定めるので，この射は\(f\)の上の複体の射\(f^\bullet \)のとり方によらず，\(f\)だけから決まることがわかります．これをしばらく\(H^nT(f)\)と書きましょう．\(f, \tilde{f} \colon A \to B\)を2つの射とすると，それぞれの上の複体の射をとって\(T\)が加法的であることを使えば\(H^nT(f+\tilde{f})=H^nT(f)+H^nT(\tilde{f})\)がわかります．この対応は次のように「函手性」を持っています．まず，\(\operatorname {id}_{I^\bullet }\)は\(\operatorname {id}_A\)の上の複体の射なので\(H^nT(\operatorname {id}_A)=\operatorname {id}_{H^n(T(I^\bullet ))}\)です．また，\(f \colon A \to B\)と\(g \colon B \to C\)を\(\mathcal{A}\)における射として，<span class="nobr">\(0 \to A \to I^\bullet \)，</span><span class="nobr">\(0 \to B \to J^\bullet \)，</span>\(0 \to C \to K^\bullet \)をそれぞれ<span class="nobr">\(A\)，</span><span class="nobr">\(B\)，</span>\(C\)の入射分解とします．すると，\(f\)の上の複体の射\(f^\bullet \colon I^\bullet \to J^\bullet \)と\(g\)の上の複体の射\(g^\bullet \colon J^\bullet \to K^\bullet \)がとれます．このとき，\(g^\bullet \circ f^\bullet \colon I^\bullet \to K^\bullet \)は\(g \circ f \colon A \to C\)の上の複体の射なので，\(H^nT(g \circ f)=H^nT(g) \circ H^nT(f)\)もわかります．\(A \in \mathcal{A}\)の2つの入射分解\(0 \to A \to I^\bullet _1\)と\(0 \to A \to I^\bullet _2\)をとり，\(\operatorname {id}_A\)の上の複体の射\(I^\bullet _1 \to I^\bullet _2\)と\(I^\bullet _2 \to I^\bullet _1\)を考えると，この「函手性」から\(H^n(T(I^\bullet _1)) \simeq H^n(T(I^\bullet _2))\)であることがわかります．よって，次のように定めることができます． </p>
+<section class="env env-definition" id="a0000000116"><h4 class="env-head"><span class="env-label">定義 1.2.32</span><span class="env-title">右導来函手</span></h4><div class="env-body">
+<p> \(\mathcal{A}\)を十分多くの入射的対象を持つアーベル圏として\(T \colon \mathcal{A}\to \mathcal{B}\)をアーベル圏の間の左完全函手とする．このとき，\(A \in \mathcal{A}\)に対して入射分解\(0 \to A \to I^\bullet _A\)をとっておき，\(n \in \mathbb {Z}_{\ge 0}\)に対して</p>
+<div class="display" id="a0000000117">
+  \[  \mathrm{R}^nT(A) \coloneqq H^n(T(I^\bullet _A))  \]
+</div>
+<p> と定めて，\(\mathcal{A}\)の射\(f \colon A \to B\)に対しては\(f\)の上の複体の射\(f^\bullet \colon I^\bullet _A \to I^\bullet _B\)の誘導する射を\(\mathrm{R}^nT(f) \colon \mathrm{R}^nT(A) \to \mathrm{R}^nT(B)\)と定める．加法函手\(\mathrm{R}^nT \colon \mathcal{A}\to \mathcal{B}\)を\(T\)の\(n\)次<b class="bfseries">右導来函手</b>（right derived functor）と呼ぶ．</p>
+</div></section>
+<p>構成から次がすぐわかります． </p>
+<section class="env env-lemma" id="lemma:injective_vanishing"><h4 class="env-head"><a class="env-label" href="#lemma:injective_vanishing">補題 1.2.33</a></h4><div class="env-body">
+<p> 任意の\(\mathcal{A}\)の入射的対象\(I \in \mathcal{A}\)と任意の\(n=1,2,\dots \)に対して\(\mathrm{R}^nT(I)=0\)である．</p>
+</div></section>
+<details class="proof" id="a0000000118"><summary>証明</summary><div class="proof-body">
+<p>\(0 \to I \to I \to 0 \to 0 \to \cdots \)が\(I\)の入射分解の1つであることによる．</p>
+</div></details>
+<p>最終的にほしかった主張は次の定理にまとめられます． </p>
+<section class="env env-theorem" id="theorem:derived_functor_universal"><h4 class="env-head"><a class="env-label" href="#theorem:derived_functor_universal">定理 1.2.34</a><span class="env-title">右導来函手は普遍\(\delta \)函手</span></h4><div class="env-body">
+<p> \(\mathcal{A}\)を十分多くの入射的対象を持つアーベル圏として\(T \colon \mathcal{A}\to \mathcal{B}\)をアーベル圏の間の左完全函手とする．このとき，右導来函手の列\(\mathrm{R}^\bullet T=(\mathrm{R}^nT)_n\)は自然同値\(\mathrm{R}^0T \simeq T\)を満たす普遍\(\delta \)函手である．</p>
+</div></section>
+<details class="proof" id="a0000000119"><summary>証明</summary><div class="proof-body">
+<p>\(\mathcal{A}\)における短完全列\(0 \to A_1 \xrightarrow {f_1} A_2 \xrightarrow {f_2} A_3 \to 0\)に対して，命題 <a href="subsec-derived_functor.html#proposition:injective_resolution">1.2.31</a>の(ii)の入射分解と複体の射で図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+        &amp; 0 \ar[d] &amp; 0 \ar[d] &amp; 0 \ar[d] &amp; \\
+        0 \ar[r] &amp; A_1 \ar[r]^-{f_1} \ar[d] &amp; A_2 \ar[r]^-{f_2} \ar[d] &amp; A_3 \ar[r] \ar[d] &amp; 0 \\
+        0 \ar[r] &amp; I^\bullet_1 \ar[r]^-{f^\bullet_1} &amp; I^\bullet_2 \ar[r]^-{f^\bullet_2} &amp; I^\bullet_3 \ar[r] &amp; 0
+    }" loading="lazy" src="img/d20f292a4a20a.svg" style="width:20.69em"/></div>
+<p> を可換にするものがとれる．最後の行は次数ごとに分裂する複体の短完全列だから，\(T\)を施してもそうである．すなわち，\(0 \to T(I^\bullet _1) \xrightarrow {T(f^\bullet _1)} T(I^\bullet _2) \xrightarrow {T(f^\bullet _2)} T(I^\bullet _3) \to 0\)は複体の短完全列である．よって，連結射\(\delta ^n \colon \mathrm{R}^nT(A_3) \to \mathrm{R}^{n+1}T(A_1)\)が作れる．この射が短完全列に対して自然にふるまうことは命題 <a href="subsec-derived_functor.html#proposition:injective_resolution">1.2.31</a>の(iii)から従う（定義した連結射が入射分解の取り替えによる同型と両立することもこの議論で示せるが省略する）．ゆえに\(\mathrm{R}^\bullet T=(\mathrm{R}^nT)_n\)は\(\delta \)函手である． </p>
+<p>\(\mathrm{R}^0T \simeq T\)は補題 <a href="subsec-flabby_cohomology.html#lemma:zero_cohomology">1.2.13</a>の議論と全く同様である．\(A \in \mathcal{A}\)の入射分解\(0 \to A \to I^\bullet \)をとって\(T\)の左完全性を用いると\(0 \to T(A) \to T(I^0) \xrightarrow {T(d^0)} T(I^1)\)は完全なので\(\mathrm{R}^0T(A) \simeq \operatorname {Ker}T(d^0) \simeq T(A)\)である．自然性は核の自然性から従う． </p>
+<p>\(\mathcal{A}\)は十分多くの入射的対象を持つので，任意の対象\(A \in \mathcal{A}\)は入射的対象\(I\)への単射\(u \colon A \to I\)を持つ．すると，補題 <a href="subsec-derived_functor.html#lemma:injective_vanishing">1.2.33</a>より任意の\(n=1,2,\dots \)に対して\(\mathrm{R}^nT(I)=0\)であるから\(\mathrm{R}^nT(u)=0\)となる．よって，任意の\(n=1,2,\dots \)に対して\(\mathrm{R}^nT\)は削除可能であるから，定理 <a href="subsec-derived_functor.html#theorem:effaceable_universal">1.2.29</a>により\(\mathrm{R}^\bullet T\)は普遍\(\delta \)函手である．</p>
+</div></details>
+<section class="env env-corollary" id="corollary:derived_functor"><h4 class="env-head"><a class="env-label" href="#corollary:derived_functor">系 1.2.35</a></h4><div class="env-body">
+<p> \(\mathcal{A}\)を十分多くの入射的対象を持つアーベル圏として\(T \colon \mathcal{A}\to \mathcal{B}\)をアーベル圏の間の左完全函手，\(T^\bullet =(T^n)_n\)を\(\mathcal{A}\)から\(\mathcal{B}\)への\(\delta \)函手とする．\(T^\bullet \)が</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p>任意の\(\mathcal{A}\)の入射的対象\(I \in \mathcal{A}\)と任意の\(n=1,2,\dots \)に対して<span class="nobr">\(T^n(I)=0\)，</span></p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>\(T^0 \simeq T\) </p>
+</li>
+</ul>
+<p> を満たすならば，\(\mathrm{R}^\bullet T\)と\(T^\bullet \)は\(\delta \)函手として同型である．</p>
+</div></section>
+<section class="env env-remark" id="a0000000120"><h4 class="env-head"><span class="env-label">注意 1.2.36</span><span class="env-title">右完全函手の左導来函手</span></h4><div class="env-body">
+<p> 圏\(\mathcal{A}\)が十分多くの射影的対象を持つときは右完全函手\(T \colon \mathcal{A}\to \mathcal{B}\)に対して左導来函手\(\mathrm{L}_n T\)が構成できる．射影分解をとり\(T\)を施した複体の各次数での核を像で割ったものを考えればよい．これらは普遍（ホモロジー的）\(\delta \)函手\(\mathrm{L}_\bullet T\)を定める．</p>
+</div></section>
+<h4 id="a0000000121">導来函手としての層係数コホモロジー</h4>
+<p> 以下では\(X\)を位相空間とします．上の結果を大域切断函手\(\Gamma (X;\ast ) \colon \operatorname {\mathrm{Sh}}(X) \to Ab\)に適用したいと思います．そのためにアーベル圏\(\operatorname {\mathrm{Sh}}(X)\)が十分多くの入射的対象を持つことを見ます． </p>
+<section class="env env-lemma" id="lemma:sheaf_enough_injective"><h4 class="env-head"><a class="env-label" href="#lemma:sheaf_enough_injective">補題 1.2.37</a><span class="env-title">任意の層は入射的層に埋め込める</span></h4><div class="env-body">
+<p> 任意の\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して，入射的層\(I \in \operatorname {\mathrm{Sh}}(X)\)への単射\(\varphi \colon F \to I\)が存在する．すなわち，圏\(\operatorname {\mathrm{Sh}}(X)\)は十分多くの入射的対象を持つ．</p>
+</div></section>
+<details class="proof" id="a0000000122"><summary>証明</summary><div class="proof-body">
+<p>補題 <a href="subsec-flabby_cohomology.html#lemma:enough_flabby">1.2.4</a>より\(F\)は不連続切断の層\([F]\)に単射\(\varepsilon \colon F \to [F]\)で埋め込める．アーベル群の圏\(Ab\)は十分多くの入射的対象を持つので，各\(x \in X\)に対して入射加群\(I_x \in Ab\)と単射\(\psi _x \colon F_x \to I_x\)が存在する．層\(I\)を\(I(U) \coloneqq \prod _{x \in U}I_x\)と定め，\(\psi _U \coloneqq \prod _{x \in U} \psi _x \colon [F](U) \to I(U)\)と定めると\(\psi \colon [F] \to I\)は層の射で単射である．ゆえに，合成\(\varphi \coloneqq \psi \circ \varepsilon \colon F \to I\)は単射である．任意の\(G \in \operatorname {\mathrm{Sh}}(X)\)に対して</p>
+<div class="display" id="a0000000123">
+  \[  \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(X)}(G,I) \simeq \prod _{x \in X} \operatorname {Hom}_{Ab}(G_x,I_x)  \]
+</div>
+<p> であることが確かめられるので，\(I\)は入射的層である．</p>
+</div></details>
+<p>入射的層に対する性質を1つ準備しておきます． </p>
+<section class="env env-lemma" id="lemma:injective_implies_flabby"><h4 class="env-head"><a class="env-label" href="#lemma:injective_implies_flabby">補題 1.2.38</a><span class="env-title">入射的層は脆弱層</span></h4><div class="env-body">
+<p> \(F \in \operatorname {\mathrm{Sh}}(X)\)が入射的ならば\(F\)は脆弱層である．</p>
+</div></section>
+<details class="proof" id="a0000000124"><summary>証明</summary><div class="proof-body">
+<p>\(F\)は脆弱層\([F]\)に単射\(\varepsilon \)で埋め込める．\(F\)は入射的だから，層の射\(\eta \colon [F] \to F\)が存在して\(\operatorname {id}_F=\eta \circ \varepsilon \)を満たす．任意の開部分集合\(U\)をとる．すると，\(\operatorname {id}_{F(U)}=\eta _U \circ \varepsilon _U\)より\(\eta _U\)は全射で\([F]\)は脆弱だから合成\(\eta _U \circ \rho ^{[F]}_{U,X}\)も全射である．\(\eta _U \circ \rho ^{[F]}_{U,X}=\rho ^F_{U,X} \circ \eta _X\)であるから，\(\rho ^F_{U,X}\)も全射である．</p>
+</div></details>
+<p>さて，圏\(\operatorname {\mathrm{Sh}}(X)\)は十分多くの入射的対象を持ち，大域切断函手\(\Gamma (X;\ast ) \colon \operatorname {\mathrm{Sh}}(X) \to Ab\)は左完全なので上の結果からその右導来函手\(\mathrm{R}^n\Gamma (X;\ast )\)が定義できます．これは定義 <a href="subsec-flabby_cohomology.html#definition:cohomology_flabby">1.2.11</a>で定義した層係数コホモロジー函手と自然同値になります． </p>
+<section class="env env-theorem" id="a0000000125"><h4 class="env-head"><span class="env-label">定理 1.2.39</span><span class="env-title">層係数コホモロジーは大域切断函手の右導来函手</span></h4><div class="env-body">
+<p> 層係数コホモロジー函手のなす\(\delta \)函手\(H^\bullet (X;\ast )=(H^n(X;\ast ))_n\)と大域切断函手の右導来函手のなす\(\delta \)函手\(\mathrm{R}^\bullet \Gamma (X;\ast ) =(\mathrm{R}^n \Gamma (X;\ast ))_n\)は\(\delta \)函手として同型である．特に任意の\(n \in \mathbb {Z}_{\ge 0}\)に対して自然同値\(H^n(X;\ast ) \simeq \mathrm{R}^n \Gamma (X;\ast )\)が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000126"><summary>証明</summary><div class="proof-body">
+<p>入射的対象は脆弱で例 <a href="subsec-flabby_cohomology.html#example:acyclic">1.2.17</a>で見たように脆弱層は非輪状だから任意の入射的層\(I \in \operatorname {\mathrm{Sh}}(X)\)に対して\(H^n(X;I)=0\)<span class="nobr">（\(n \ge 1\)）</span>である．また，補題 <a href="subsec-flabby_cohomology.html#lemma:zero_cohomology">1.2.13</a>から，自然同値\(H^0(X;\ast ) \simeq \Gamma (X;\ast )\)が成り立つ．ゆえに系 <a href="subsec-derived_functor.html#corollary:derived_functor">1.2.35</a>から結果が従う．任意の脆弱層に埋め込めることと脆弱層が非輪状であることから普遍性を導いて定理 <a href="subsec-derived_functor.html#theorem:derived_functor_universal">1.2.34</a>を使う方が素直かもしれない．</p>
+</div></details>
+<p>こうしてめでたく層係数コホモロジー函手は大域切断の右導来函手と同じであることがわかりました．代数幾何の本などでは後者で定義されている方が多いかもしれませんね．標準脆弱分解を使う方が準備が少なくて函手性などが簡単に示せるので，この順番で説明しました． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-flabby_cohomology.html"><small>前</small>1.2.1 標準脆弱分解を用いた層係数コホモロジー</a><a class="next" href="sect0003.html"><small>次</small> まとめ</a></nav></main></div>
+</body>
+</html>

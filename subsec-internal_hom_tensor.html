@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.3.1 内部Homと内部テンソル積 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details open><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html" aria-current="page"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-sheaf_cohomology.html">1 層と層係数コホモロジー</a> › <a href="section-operation.html">1.3 層に対する様々な演算</a></p><div class="title-row"><h1 id="subsec:internal_hom_tensor"><span class="num">1.3.1</span> 内部Homと内部テンソル積</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>まず内部演算と呼ばれる位相空間\(X\)上の層たちから\(X\)上の層を作る操作を説明します． </p>
+<h4 id="a0000000127">内部Hom</h4>
+<p> まずは内部Homと呼ばれる\(\operatorname {Hom}\)に関する層を考えます． </p>
+<section class="env env-lemma" id="a0000000128"><h4 class="env-head"><span class="env-label">補題 1.3.1</span><span class="env-title">Homの対応は層</span></h4><div class="env-body">
+<p> \(F,G \in \operatorname {\mathrm{Sh}}(X)\)とする．開部分集合\(U\)に対して層の射の集合\(\operatorname {Hom}_{\operatorname {\mathrm{Sh}}(U)}(F|_U,G|_U)\)を与える対応は層である．</p>
+</div></section>
+<details class="proof" id="a0000000129"><summary>証明</summary><div class="proof-body">
+<p>開部分集合の組\(U \subset V\)と\(\varphi \in \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(V)}(F|_V,G|_V)\)に対して，\(U\)内の開部分集合だけに対して射を考えることにより\(\varphi |_U \in \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(U)}(F|_U,G|_U)\)が定まるので，これを制限写像とする．これらが前層の条件を満たすことはよい． </p>
+<p>貼り合わせ条件を確認する．開部分集合\(U\)とその開被覆\((U_i)_{i \in I}\)および族</p>
+<div class="display" id="a0000000130">
+  \[  (\varphi _i \in \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(U_i)}(F|_{U_i},G|_{U_i}))_{i \in I}  \]
+</div>
+<p> で\(\varphi _i|_{U_i \cap U_j}=\varphi _j|_{U_i \cap U_j}\)を満たすものを任意にとる．\(\varphi \in \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(U)}(F|_U,G|_U)\)であって\(\varphi |_{U_i}=\varphi _i\)となるものを定めたいが，これには\(U\)の任意の開部分集合\(V\)に対して\(\varphi _V \colon F(V) \to G(V)\)を定めなければならない．\(s \in F(V)\)に対して\((V \cap U_i)_{i \in I}\)は\(V\)の開被覆であり，\(t_i \coloneqq \varphi _{i, V \cap U_i}(s|_{V \cap U_i}) \in G(V \cap U_i)\)たちは\(t_i|_{V \cap U_i \cap U_j}=t_j|_{V \cap U_i \cap U_j}\)を満たす．\(G\)は層だから\(t \in G(V)\)が一意的に存在して\(t|_{V \cap U_i}=t_i\)を満たす．\(\varphi _V(s) \coloneqq t\)として\(\varphi _V \colon F(V) \to G(V)\)を定めると\(\varphi =(\varphi _V)_{V \subset U} \colon F|_U \to G|_U\)は制限写像たちと可換になるので層の射\(\varphi \in \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(U)}(F|_U,G|_U)\)である．作り方から任意の\(i \in I\)に対して\(\varphi |_{U_i}=\varphi _i\)を満たしている．作り方をたどればこのように作る必要があることもわかるが，一意性を直接見よう．\(\psi \in \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(U)}(F|_U,G|_U)\)もこの条件を満たすならば，任意の\(i\)に対して\(\varphi |_{U_i}=\psi |_{U_i}\)であるから，任意の\(U\)の開部分集合\(V\)と\(s \in F(V)\)に対して</p>
+<div class="display" id="a0000000131">
+  \[  \varphi _{V}(s)|_{V \cap U_i} = \varphi _{V \cap U_i}(s|_{V \cap U_i}) = \psi _{V \cap U_i}(s|_{V \cap U_i}) = \psi _{V}(s)|_{V \cap U_i}  \]
+</div>
+<p> である．\(G\)が層であることから\(\varphi _V(s)=\psi _V(s)\)であり，\(s\)と\(V\)は任意だったので結局\(\varphi =\psi \)である．</p>
+</div></details>
+<section class="env env-definition" id="a0000000132"><h4 class="env-head"><span class="env-label">定義 1.3.2</span><span class="env-title">層の内部Hom・sheaf Hom</span></h4><div class="env-body">
+<p> \(F,G \in \operatorname {\mathrm{Sh}}(X)\)に対して\(U \mapsto \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(U)}(F|_U,G|_U)\)の対応で定まる層を\(\mathop{{\mathcal{H}}om}\nolimits (F,G) \in \operatorname {\mathrm{Sh}}(X)\)と書く．\(F\)と\(G\)の\(\mathop{{\mathcal{H}}om}\nolimits (F,G)\)を<b class="bfseries">sheaf Hom</b>とも呼ぶ．\(\mathop{{\mathcal{H}}om}\nolimits \colon \operatorname {\mathrm{Sh}}(X)^\mathrm{op}\times \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(X)\)を<b class="bfseries">内部Hom函手</b>（inner Hom functor）と呼ぶ．</p>
+</div></section>
+<p>\(X\)上のsheaf Homであることを強調したいときには\(\mathop{{\mathcal{H}}om}\nolimits _X\)と書くことにします．証明をよく見ると\(G\)が層であることしか使っていないので\(F\)は前層でも層\(\mathop{{\mathcal{H}}om}\nolimits (F,G)\)が定まることがわかりますが，それは使いません．定義から</p>
+<div class="display" id="a0000000133">
+  \[  \Gamma (X;\mathop{{\mathcal{H}}om}\nolimits (F,G)) = \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(X)}(F,G)  \]
+</div>
+<p> となります．これはうれしいことで，層の射の集合を調べるにはまず\(\mathop{{\mathcal{H}}om}\nolimits \)という層を調べればよいからです．層にしてしまうと様々な強力な道具を使って調べることができます．定義から\(\operatorname {Supp}(\mathop{{\mathcal{H}}om}\nolimits (F,G)) \subset \operatorname {Supp}(F) \cap \operatorname {Supp}(G)\)となることにも注意しましょう．また，内部Hom函手\(\mathop{{\mathcal{H}}om}\nolimits \colon \operatorname {\mathrm{Sh}}(X)^\mathrm{op}\times \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(X)\)はそれぞれの成分に関して左完全であることもわかります． </p>
+<section class="env env-example" id="a0000000134"><h4 class="env-head"><span class="env-label">例 1.3.3</span></h4><div class="env-body">
+<p>\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して，\(\mathop{{\mathcal{H}}om}\nolimits (\mathbb {Z}_X,F) \simeq F\)である．連結な開部分集合\(U\)と\(\varphi _U \colon \mathbb {Z}_X(U) =\mathbb {Z}\to F(U)\)に対して\(\varphi _U(1) \in F(U)\)を対応させる射が同型を引き起こす．</p>
+</div></section>
+<h4 id="a0000000135">内部テンソル積</h4>
+<p> 次にテンソル積について考えます．\(F,G \in \operatorname {\mathrm{Sh}}(X)\)として，開部分集合\(U\)に対して\(F(U) \otimes _\mathbb {Z}G(U)\)を対応させることを考えてみましょう．すると，\(F\)と\(G\)の制限写像により開部分集合の組\(U \subset V\)に対して\(F(V) \otimes _\mathbb {Z}G(V) \to F(U) \otimes _\mathbb {Z}G(U)\)が定まり，これで前層になることがわかります．残念ながらこの対応は一般には層ではありません． </p>
+<section class="env env-example" id="a0000000136"><h4 class="env-head"><span class="env-label">例 1.3.4</span><span class="env-title">層の開部分集合ごとのテンソルの対応が層にならない例</span></h4><div class="env-body">
+<p> \(X=\{ 0,1\} \)に離散位相を入れて，\(F=G=\mathbb {Z}_X\)を定数層とする．<span class="nobr">\(U=X\)，</span><span class="nobr">\(U_0=\{ 0\} \)，</span>\(U_1=\{ 1\} \)とすると</p>
+<div class="display" id="a0000000137">
+  \[  F(U) \otimes _\mathbb {Z}G(U) = \mathbb {Z}^4, \quad F(U_0) \otimes _\mathbb {Z}G(U_0) = \mathbb {Z}= F(U_1) \otimes _\mathbb {Z}G(U_1)  \]
+</div>
+<p> となるので貼り合わせ条件が成り立たない．</p>
+</div></section>
+<p>そこでこの対応の層化としてテンソル積を定めます． </p>
+<section class="env env-definition" id="a0000000138"><h4 class="env-head"><span class="env-label">定義 1.3.5</span><span class="env-title">層のテンソル積</span></h4><div class="env-body">
+<p> \(F,G \in \operatorname {\mathrm{Sh}}(X)\)に対して\(U \mapsto F(U) \otimes _\mathbb {Z}G(U)\)の対応で定まる前層の層化を\(F \otimes _\mathbb {Z}G\)と書き，\(F\)と\(G\)の<b class="bfseries">テンソル積</b>（tensor product）と呼ぶ．テンソル積の対応は<b class="bfseries">内部テンソル積函手</b>（inner tensor product functor）\(\otimes _\mathbb {Z}\colon \operatorname {\mathrm{Sh}}(X) \times \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(X)\)を定める．</p>
+</div></section>
+<p>加群のテンソルと同様に層のテンソル積についても結合法則や（可換環上では）交換法則が成り立ちます．層化が茎を保つことと帰納極限がテンソル積と交換する（両方帰納極限をとっても交換する）ことから次がわかります． </p>
+<section class="env env-lemma" id="a0000000139"><h4 class="env-head"><span class="env-label">補題 1.3.6</span><span class="env-title">層のテンソル積の茎は茎のテンソル積</span></h4><div class="env-body">
+<p> \(F,G \in \operatorname {\mathrm{Sh}}(X)\)と\(x \in X\)に対して同型\((F \otimes _\mathbb {Z}G)_x \simeq F_x \otimes _\mathbb {Z}G_x\)が成り立つ．</p>
+</div></section>
+<p>上の補題より，内部テンソル積函手\(\otimes \colon \operatorname {\mathrm{Sh}}(X) \times \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(X)\)は右完全であり，\(\operatorname {Supp}(F \otimes G) \subset \operatorname {Supp}(F) \cap \operatorname {Supp}(G)\)であることもわかります． </p>
+<section class="env env-example" id="a0000000140"><h4 class="env-head"><span class="env-label">例 1.3.7</span></h4><div class="env-body">
+<p>\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して，\(\mathbb {Z}_X \otimes _\mathbb {Z}F \simeq F\)である．</p>
+</div></section>
+<h4 id="a0000000141">内部テンソル積と内部Homとの随伴</h4>
+<p> 上で定義した層のテンソル積とsheaf Homは随伴の関係になっています．今後は記号を簡単にするために，明らかな場合は\(\operatorname {Hom}_{\operatorname {\mathrm{Sh}}(X)}\)を単に\(\operatorname {Hom}\)と書いたり\(\otimes _\mathbb {Z}\)を単に\(\otimes \)と書いてしまいます． </p>
+<section class="env env-proposition" id="a0000000142"><h4 class="env-head"><span class="env-label">命題 1.3.8</span><span class="env-title">層のテンソル積とsheaf Homは随伴</span></h4><div class="env-body">
+<p> \(F,G,H \in \operatorname {\mathrm{Sh}}(X)\)に対して自然な同型</p>
+<div class="display" id="a0000000143">
+  \[  \operatorname {Hom}(F \otimes G, H) \simeq \operatorname {Hom}(F, \mathop{{\mathcal{H}}om}\nolimits (G,H))  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000144"><summary>証明</summary><div class="proof-body">
+<p>各開部分集合\(U\)に対して</p>
+<div class="display" id="a0000000145">
+  \[  \operatorname {Hom}_{Ab}(F(U) \otimes G(U), H(U)) \simeq \operatorname {Hom}_{Ab}(F(U), \operatorname {Hom}_{Ab}(G(U),H(U)))  \]
+</div>
+<p> が成り立つ．よって，\(U \mapsto F(U) \otimes G(U)\)の対応で定まる前層を\(F \operatorname{\check{\otimes }}G\)と書くと，同型</p>
+<div class="display" id="a0000000146">
+  \[  \operatorname {Hom}_{\operatorname {\mathrm{PSh}}(X)}(F \operatorname{\check{\otimes }}G, H) \simeq \operatorname {Hom}(F,\mathop{{\mathcal{H}}om}\nolimits (G,H))  \]
+</div>
+<p> が成り立つことがわかる．ゆえに結論は層化の普遍性から従う．</p>
+</div></details>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="section-operation.html"><small>前</small>1.3 層に対する様々な演算</a><a class="next" href="subsec-direct_inverse_image.html"><small>次</small>1.3.2 順像と逆像</a></nav></main></div>
+</body>
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.2.1 標準脆弱分解を用いた層係数コホモロジー – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details open><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html" aria-current="page"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-sheaf_cohomology.html">1 層と層係数コホモロジー</a> › <a href="section-sheaf_cohomology.html">1.2 層係数コホモロジー</a></p><div class="title-row"><h1 id="subsec:flabby_cohomology"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>この小節では標準脆弱分解を使って層係数コホモロジーを構成するということについて説明したいと思います．コホモロジーを構成する際に大事なことは「層を良い層たちで分解する」というアイデアで，この「良い層」としてとれるのが脆弱層というものです．ここでは特殊な脆弱分解を使って層係数コホモロジーを定義します．この小節は廣中 <span class="cite">[<a href="sect0013.html#hironaka">廣04</a>]</span>を参考にしました． </p>
+<h4 id="a0000000056">脆弱層と標準脆弱分解</h4>
+<p> 脆弱層は切断をとる函手に対して完全にふるまう「良い」層のことです．まずは定義をします． </p>
+<section class="env env-definition" id="a0000000057"><h4 class="env-head"><span class="env-label">定義 1.2.1</span><span class="env-title">脆弱層</span></h4><div class="env-body">
+<p> \(F \in \operatorname {\mathrm{Sh}}(X)\)が<b class="bfseries">脆弱</b>（flabby, flasque）であるとは任意の開部分集合\(U\)に対して\(\rho _{U,X} \colon F(X) \to F(U)\)が全射であることをいう．すなわち，任意の開部分集合\(U\)と任意の\(s \in F(U)\)に対してある\(s' \in F(X)\)が存在して\(s'|_U=s\)と書けることをいう．</p>
+</div></section>
+<p>\(F \in \operatorname {\mathrm{Sh}}(X)\)が脆弱層ならば，開部分集合\(U\)に対して制限\(F|_U \in \operatorname {\mathrm{Sh}}(U)\)も脆弱層となることに注意しましょう． </p>
+<section class="env env-remark" id="a0000000058"><h4 class="env-head"><span class="env-label">注意 1.2.2</span><span class="env-title">名称のブレについて</span></h4><div class="env-body">
+<p> flabby sheafを軟弱層と訳すこともある．また，あとで出てくるsoft sheafを柔軟層または軟層と訳したり，こっちを軟弱層と呼んだりすることもある．このノートでは「軟」という字が被らないように名称を選んだ．日本語の文献を参照するときは注意せよ．</p>
+</div></section>
+<p>脆弱層の例としてはまともな（自然に現れる）ものはそれほど多くありません．しかし次の例の(i)は非常に重要で以下でたくさん使います． </p>
+<section class="env env-example" id="a0000000059"><h4 class="env-head"><span class="env-label">例 1.2.3</span><span class="env-title">脆弱層の例</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>各\(x \in X\)に対してアーベル群\(M_x\)が定まっているとき，\(U \mapsto \prod _{x \in U}M_x\)の対応は層であった．これは脆弱層である．実際，\(x\)での値が\(M_x\)に入ってさえいればよいので，任意の\(U\)上の切断に対して外では\(0\)として\(X\)上の切断を定めれば，\(U\)への制限は元に戻るからである．特に\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して\([F](U)=\prod _{x \in U}F_x\)で定まる層\([F]\)は脆弱層である．これを\(F\)に付随する<b class="bfseries">不連続切断の層</b>（sheaf of discontinuous sections）とも呼ぶ．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(X\)を実解析的多様体とすると，佐藤超函数の層\(\mathcal B_X\)は脆弱層である．これについては詳しく説明しない．</p>
+</li>
+</ol>
+</div></section>
+<p>上の例の(i)から次がわかります． </p>
+<section class="env env-lemma" id="lemma:enough_flabby"><h4 class="env-head"><a class="env-label" href="#lemma:enough_flabby">補題 1.2.4</a><span class="env-title">任意の層は脆弱層に埋め込める</span></h4><div class="env-body">
+<p> 任意の\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して，脆弱である不連続切断の層\([F] \in \operatorname {\mathrm{Sh}}(X)\)への単射\(\varepsilon \colon F \to [F]\)が存在する．</p>
+</div></section>
+<details class="proof" id="a0000000060"><summary>証明</summary><div class="proof-body">
+<p>開部分集合\(U\)に対して\(\varepsilon _U(s)=(s_x)_{x \in U}\)と定めたのであった．よって，\(\varepsilon _U(s)=0\)は任意の\(x \in U\)に対して\(s_x=0\)を意味するから，補題 <a href="subsec-sheafification.html#lemma:sheaf_section_equal">1.1.9</a>より\(s=0\)である．</p>
+</div></details>
+<section class="env env-remark" id="remark:discontious_functor"><h4 class="env-head"><a class="env-label" href="#remark:discontious_functor">注意 1.2.5</a><span class="env-title">不連続切断の層の対応は函手</span></h4><div class="env-body">
+<p> \(F \mapsto [F]\)の対応は函手であり\(\varepsilon \)は函手間の射を定める．実際，\(\varphi \colon F \to G\)に対して\([\varphi ]_U(f)=(\varphi _x(f(x)))_{x \in U}\)で\([\varphi ] \colon [F] \to [G]\)が定まり，次の図式は可換になる：</p>
+<div class="display diagram"><img alt="\xymatrix{
+        F \ar[r]^{\varepsilon(F)} \ar[d]_{\varphi} &amp; [F] \ar[d]^{[\varphi]} \\
+        G \ar[r]_{\varepsilon(G)} &amp; [G]. 
+    }" loading="lazy" src="img/d3118bb83d727.svg" style="width:8.59em"/></div>
+<p> 茎をとる対応が函手的であることから，層の射\(\varphi \colon F \to G\)と\(\psi \colon G \to H\)に対して\([\psi \circ \varphi ]=[\psi ] \circ [\varphi ]\)であることがわかる．</p>
+</div></section>
+<p>脆弱層の大事な性質が次の2つです． </p>
+<section class="env env-proposition" id="proposition:flabby"><h4 class="env-head"><a class="env-label" href="#proposition:flabby">命題 1.2.6</a></h4><div class="env-body">
+<p> \(0 \to F \xrightarrow {\varphi } G \xrightarrow {\psi } H \to 0\)を層の完全列とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(F\)が脆弱層ならば\(0 \to F(X) \xrightarrow {\varphi _X} G(X) \xrightarrow {\psi _X} H(X) \to 0\)は完全である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(F\)と\(G\)が脆弱層ならば\(H\)も脆弱層である．</p>
+</li>
+</ol>
+</div></section>
+<details class="proof" id="a0000000061"><summary>証明</summary><div class="proof-body">
+<p>(i)：任意に\(u \in H(X)\)をとり，\(\mathcal{S}\coloneqq \{  (U,t) \mid {U\text{は開部分集合で}t \in G(U)\text{，}\psi _U(t)=u|_{U}} \} \)と定める．\(\psi \)は全射だから\(\mathcal{S}\neq \emptyset \)である．\(\mathcal{S}\)に</p>
+<div class="display" id="a0000000062">
+  \[  (U_1,t_1) \le (U_2,t_2) : \Longleftrightarrow U_1 \subset U_2, t_1=t_2|_{U_1}  \]
+</div>
+<p> として順序を入れる．すると\(G\)と\(H\)が層であることから\(\mathcal{S}\)はこの順序に関して帰納的順序集合になることがわかる．よって，Zornの補題により\(\mathcal{S}\)の極大元\((U_0,t_0)\)が存在する．\(U_0=X\)を示す．\(U_0 \subsetneq X\)であると仮定すると\(x \in X \setminus U_0\)が存在する．すると，\(x\)の開近傍\(U_x\)と\(t_{U_x} \in G(U_x)\)が存在して\(\psi _{U_x}(t_{U_x})=u|_{U_x}\)を満たす．よって，\(\psi _{U_0 \cap U_x}(t_0|_{U_0 \cap U_x} - t_{U_x}|_{U_0 \cap U_x})=0\)で</p>
+<div class="display" id="a0000000063">
+  \[  0 \to F(U_0 \cap U_x) \xrightarrow {\varphi _{U_0 \cap U_x}} G(U_0 \cap U_x) \xrightarrow {\psi _{U_0 \cap U_x}} H(U_0 \cap U_x)  \]
+</div>
+<p> は完全だから，ある\(s \in F(U_0 \cap U_x)\)が存在して\(\varphi _{U_0 \cap U_x}(s)=t_0|_{U_0 \cap U_x} - t_{U_x}|_{U_0 \cap U_x}\)を満たす．\(F\)は脆弱層なので\(s' \in F(X)\)を用いて\(s=s'|_{U_0 \cap U_x}\)と書ける．この\(s'\)を使って\(t_{U_x}\)を少し修正して\(t'_{U_x} \coloneqq t_{U_x}+\varphi _{U_x}(s'|_{U_x})\)と定めると\(t'_{U_x}|_{U_0 \cap U_x}=t_0|_{U_0 \cap U_x}\)となる．\(G\)は層だから，ある\(\hat t \in G(U_0 \cup U_x)\)が存在して\(\hat t|_{U_0}=t_0\)かつ\(\hat t|_{U_x}=t'_{U_x}\)となる．すると\(H\)が層であることから\(\psi _{U_0 \cup U_x}(\hat t)=u|_{U_0 \cup U_x}\)もわかる．これは極大性に反する． </p>
+<p>(ii)：\(F|_U\)は脆弱層だから(i)より\(\psi _U \colon G(U) \to H(U)\)は全射であり，\(G\)も脆弱層だから\(\rho ^G_{U,X} \colon G(X) \to G(U)\)も全射である．よって，\(\rho ^H_{U,X} \circ \psi _X = \psi _U \circ \rho ^G_{U,X}\)も全射であるから\(\rho ^H_{U,X} \colon H(X) \to H(U)\)は全射である．</p>
+</div></details>
+<p>さて，上で見た脆弱層を用いて標準脆弱分解を定義します．まず一般に分解という言葉を準備しておきましょう． </p>
+<section class="env env-definition" id="a0000000064"><h4 class="env-head"><span class="env-label">定義 1.2.7</span><span class="env-title">分解</span></h4><div class="env-body">
+<p> \(F \in \operatorname {\mathrm{Sh}}(X)\)の<b class="bfseries">分解</b>（resolution）とは</p>
+<div class="display" id="a0000000065">
+  \[  0 \to F \to L^0 \to L^1 \to L^2 \to \cdots  \]
+</div>
+<p> なる層の完全列のことである．さらに，すべての\(L^k\)<span class="nobr">（\(k \in \mathbb {Z}_{\ge 0}\)）</span>が脆弱層であるとき，この分解を<b class="bfseries">脆弱分解</b>（flabby resolution）という．</p>
+</div></section>
+<p>上では\(F\)も含めた完全列のことを分解と呼びましたが，場合によっては\(F\)を\(0\)に取り替えた（完全とは限らない）列\(0 \to L^0 \to L^1 \to L^2 \to \cdots \)のことを\(F\)の分解と呼ぶこともあります．分解とは\(F\)の情報を完全列の中にエンコードしたものと思えばよいです．\(L^k\)たちとして良い層，たとえば脆弱層としてとることにより，それらの層の列に元の\(F\)の情報を溶かし込むことができます． </p>
+<section class="env env-example" id="a0000000066"><h4 class="env-head"><span class="env-label">例 1.2.8</span><span class="env-title">定数層の分解の例：de Rham複体</span></h4><div class="env-body">
+<p> \(X\)を\(C^\infty \)級多様体として\(\mathcal{A}_X^k\)<span class="nobr">（\(k \in \mathbb {Z}_{\ge 0}\)）</span>を\(k\)次微分形式の層とする．このとき，例 <a href="subsec-abelian_category_sheaves.html#example:sheaf_exact_sequence">1.1.28</a>で見たように</p>
+<div class="display" id="a0000000067">
+  \[  0 \to \mathbb {R}_X \to \mathcal{A}_X^0 \to \mathcal{A}_X^1 \to \mathcal{A}_X^2 \to \cdots  \]
+</div>
+<p> は完全だから，これは定数層\(\mathbb {R}_X\)の分解である．層\(\mathcal{A}_X^k\)たちは脆弱ではないがあとで見るようにc柔軟と呼ばれる良い性質を持つので（注意 <a href="subsec-operation_derived_cat.html#remark:c-soft">2.2.16</a>を参照），この分解も役立つものである．</p>
+</div></section>
+<p>任意の\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して脆弱分解を作ってみましょう．まず\(C^0(F) \coloneqq [F]\)と定めて標準的な単射\(\varepsilon \colon F \to C^0(F)\)を考えます．上で見たことから\(C^0(F)\)は脆弱層です．\(\varepsilon \)の余核\(\operatorname{Coker}\varepsilon \simeq C^0(F)/F\)をとることで次の層の完全列が得られます：</p>
+<div class="display" id="a0000000068">
+  \[  0 \to F \xrightarrow {\varepsilon } C^0(F) \to \operatorname{Coker}\varepsilon \to 0.  \]
+</div>
+<p> 次に<span class="nobr">\(C^1(F) \coloneqq [\operatorname{Coker}\varepsilon ]\)，</span>\(d^0\)を合成\(C^0(F) \to \operatorname{Coker}\varepsilon \xrightarrow {\varepsilon (\operatorname{Coker}\varepsilon )} C^1(F)\)として定めます．すると，\(C^1(F)\)は脆弱層で，\(\varepsilon (\operatorname{Coker}\varepsilon )\)は単射なので\(\operatorname {Ker}d^0 = \operatorname {Ker}(C^0(F) \to \operatorname{Coker}\varepsilon ) = \operatorname {Im}\varepsilon \)です．したがって，次の層の完全列が得られます：</p>
+<div class="display" id="a0000000069">
+  \[  0 \to F \xrightarrow {\varepsilon } C^0(F) \xrightarrow {d^0} C^1(F).  \]
+</div>
+<p> \(k \ge 2\)に対しては<span class="nobr">\(C^k(F) \coloneqq [\operatorname{Coker}d^{k-2}]\)，</span>\(d^{k-1}\)を合成\(C^{k-1}(F) \to \operatorname{Coker}d^{k-2} \to C^k(F)\)として定めます．すると，\(C^k(F)\)は脆弱層で，\(C^1(F)\)のときと同じ議論で次の層の完全列が得られます：</p>
+<div class="display" id="a0000000070">
+  \[  C^{k-2}(F) \xrightarrow {d^{k-2}} C^{k-1}(F) \xrightarrow {d^{k-1}} C^k(F).  \]
+</div>
+<p> このようにして，脆弱分解</p>
+<div class="display" id="a0000000071">
+  \[  0 \to F \xrightarrow {\varepsilon } C^0(F) \xrightarrow {d^0} C^1(F) \xrightarrow {d^1} C^2(F) \xrightarrow {d^2} \cdots  \]
+</div>
+<p> が得られました． </p>
+<section class="env env-definition" id="a0000000072"><h4 class="env-head"><span class="env-label">定義 1.2.9</span><span class="env-title">標準脆弱分解</span></h4><div class="env-body">
+<p> 上の構成で得られた脆弱分解</p>
+<div class="display" id="a0000000073">
+  \[  0 \to F \xrightarrow {\varepsilon } C^0(F) \xrightarrow {d^0} C^1(F) \xrightarrow {d^1} C^2(F) \xrightarrow {d^2} \cdots  \]
+</div>
+<p> を<b class="bfseries">標準脆弱分解</b>（canonical flabby resolution）またはGodement分解と呼ぶ．</p>
+</div></section>
+<section class="env env-remark" id="remark:canonical_flabby_resolution_functor"><h4 class="env-head"><a class="env-label" href="#remark:canonical_flabby_resolution_functor">注意 1.2.10</a><span class="env-title">標準脆弱分解の対応は函手的</span></h4><div class="env-body">
+<p> \(\varphi \colon F \to G\)を層の射とすると，\([\varphi ] \colon [F] \to [G]\)が誘導されたのであった．これを\(C^0(\varphi ) \colon C^0(F) \to C^0(G)\)とする．すると，\(\varphi \)と\(C^0(\varphi )\)により層の射\(\operatorname{Coker}\varepsilon (F) \to \operatorname{Coker}\varepsilon (G)\)が定まり，ここから\(C^1(\varphi ) \colon C^1(F) \to C^1(G)\)が誘導される．こうして帰納的に\(C^k(\varphi ) \colon C^k(F) \to C^k(G)\)<span class="nobr">（\(k \in \mathbb {Z}_{\ge 0}\)）</span>が定まり，次の図式は可換になる：</p>
+<div class="display diagram"><img alt="\xymatrix{
+        0 \ar[r] &amp; F \ar[r]^{\varepsilon(F)} \ar[d]_{\varphi} &amp; C^0(F) \ar[r]^{d^0(F)} \ar[d]_{C^0(\varphi)} &amp; C^1(F) \ar[r]^{d^1(F)} \ar[d]_{C^1(\varphi)} &amp; C^2(F) \ar[r]^{d^2(F)} \ar[d]_{C^2(\varphi)} &amp; \cdots \\
+        0 \ar[r] &amp; G \ar[r]_{\varepsilon(G)} &amp; C^0(G) \ar[r]_{d^0(G)} &amp; C^1(G) \ar[r]_{d^1(G)} &amp; C^2(G) \ar[r]_{d^2(G)} &amp; \cdots.
+    }" loading="lazy" src="img/d526bf8e97256.svg" style="width:32.28em"/></div>
+<p> 注意 <a href="subsec-flabby_cohomology.html#remark:discontious_functor">1.2.5</a>で見たように不連続切断の層を対応させる対応が函手的であることから，層の射\(\varphi \colon F \to G\)と\(\psi \colon G \to H\)に対して\(C^k(\psi \circ \varphi )=C^k(\psi ) \circ C^k(\varphi )\)であることがわかる．</p>
+</div></section>
+<h4 id="a0000000074">標準脆弱分解による層係数コホモロジー</h4>
+<p> さて，上の準備に基づいて層係数コホモロジーを定義しましょう．\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して標準脆弱分解\(0 \to F \xrightarrow {\varepsilon } C^0(F) \xrightarrow {d^0} C^1(F) \xrightarrow {d^1} C^2(F) \xrightarrow {d^2} \cdots \)をとります．この層の完全列の切断をとることで次のアーベル群の写像の列が得られます：</p>
+<div class="display" id="a0000000075">
+  \[  0 \to F(X) \xrightarrow {\varepsilon _X} C^0(F)(X) \xrightarrow {d^0_X} C^1(F)(X) \xrightarrow {d^1_X} C^2(F)(X) \xrightarrow {d^2_X} \cdots .  \]
+</div>
+<p> この列はアーベル群の完全列とは限りませんが，任意の\(k\)に対して\(d^k_X \circ d^{k-1}_X=0\)が成り立つので複体となっています．この列から最初の\(F(X)\)は無視してあげて，どれくらい完全からずれているかをはかる商空間をとることでコホモロジーを定義します．気持ちとしては\(F\)を脆弱分解することによって層の複体\(C^0(F) \to C^1(F) \to C^2(F) \to \cdots \)に\(F\)の情報がうまく溶け込んでいるので，この複体の切断をとったアーベル群の複体の完全からのずれをはかるのです． </p>
+<section class="env env-definition" id="definition:cohomology_flabby"><h4 class="env-head"><a class="env-label" href="#definition:cohomology_flabby">定義 1.2.11</a><span class="env-title">標準脆弱分解による層係数コホモロジー</span></h4><div class="env-body">
+<p> \(F \in \operatorname {\mathrm{Sh}}(X)\)に対して，標準脆弱分解\(0 \to F \xrightarrow {\varepsilon } C^0(F) \xrightarrow {d^0} C^1(F) \xrightarrow {d^1} C^2(F) \xrightarrow {d^2} \cdots \)の大域切断を考える．このとき，\(n \in \mathbb {Z}_{\ge 0}\)に対して</p>
+<div class="display" id="a0000000076">
+  \begin{align*}  H^n(X;F) &amp;  \coloneqq \operatorname {Ker}d^n_X/\operatorname {Im}d^{n-1}_X \\ &amp;  = \operatorname {Ker}(d^n_X \colon C^n(F)(X) \to C^{n+1}(F)(X))/ \operatorname {Im}(d^{n-1}_X \colon C^{n-1}(F)(X) \to C^{n}(F)(X)) \end{align*}
+</div>
+<p> と定める．ただし\(d^{-1}_X=0\)とする．\(H^n(X;F)\)を\(F\)を係数とする\(n\)次<b class="bfseries">コホモロジー群</b>（cohomology group）または\(F\)の\(n\)次コホモロジー群と呼ぶ．</p>
+</div></section>
+<section class="env env-remark" id="a0000000077"><h4 class="env-head"><span class="env-label">注意 1.2.12</span><span class="env-title">コホモロジー群は函手</span></h4><div class="env-body">
+<p> 層の射\(\varphi \colon F \to G\)に対して標準脆弱分解の間の写像\(C^k(\varphi )\)たちが誘導され，これらは複体の射，すなわち\(d^k(F)\)および\(d^k(G)\)たちと可換となるのであった．したがって，\(n\)次コホモロジー群の間にも写像\(H^n(X;\varphi ) \colon H^n(X;F) \to H^n(X;G)\)が誘導される．注意 <a href="subsec-flabby_cohomology.html#remark:canonical_flabby_resolution_functor">1.2.10</a>で見た標準脆弱分解の函手性により，層の射\(\varphi \colon F \to G\)と\(\psi \colon G \to H\)に対して\(H^n(X;\psi \circ \varphi )=H^n(X;\psi ) \circ H^n(X;\varphi )\)である．</p>
+</div></section>
+<section class="env env-lemma" id="lemma:zero_cohomology"><h4 class="env-head"><a class="env-label" href="#lemma:zero_cohomology">補題 1.2.13</a><span class="env-title">\(0\)次コホモロジーは大域切断</span></h4><div class="env-body">
+<p> \(F \in \operatorname {\mathrm{Sh}}(X)\)とすると自然な同型\(F(X) \simeq H^0(X;F)\)が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000078"><summary>証明</summary><div class="proof-body">
+<p>\(F\)の標準脆弱分解\(0 \to F \xrightarrow {\varepsilon } C^0(F) \xrightarrow {d^0} C^1(F) \xrightarrow {d^1} C^2(F) \xrightarrow {d^2} \cdots \)をとる．すると，層の完全列\(0 \to F \xrightarrow {\varepsilon } C^0(F) \xrightarrow {d^0} C^1(F)\)に左完全函手\(\Gamma (X;\ast )\)を施して，アーベル群の完全列</p>
+<div class="display" id="a0000000079">
+  \[  0 \to F(X) \xrightarrow {\varepsilon _X} C^0(F)(X) \xrightarrow {d^0_X} C^1(F)(X)  \]
+</div>
+<p> が得られる．したがって，\(H^0(X;F)=\operatorname {Ker}d^0_X \simeq F(X)\)である．自然性は核の自然性からわかる．</p>
+</div></details>
+<p>コホモロジーが本当にほしかった理由は，大域切断の完全列を右にどんどんのばして完全にしたかったからでした．それは次の定理から保証されます． </p>
+<section class="env env-theorem" id="theorem:shaef_cohomology"><h4 class="env-head"><a class="env-label" href="#theorem:shaef_cohomology">定理 1.2.14</a></h4><div class="env-body">
+<p> 層の完全列\(0 \to F \xrightarrow {\varphi } G \xrightarrow {\psi } H \to 0\)に対して，任意の\(n \in \mathbb {Z}_{\ge 0}\)について写像\(\delta ^n=\delta ^n(F \to G \to H) \colon H^n(X;H) \to H^{n+1}(X;F)\)が定まり，次の列がアーベル群の完全列になる：</p>
+<div class="display diagram"><img alt="\xymatrix@C=35pt{
+        0 \ar[r] &amp; H^0(X;F) \ar[r]^{H^0(X;\varphi)} &amp; H^0(X;G) \ar[r]^{H^0(X;\psi)} &amp; H^0(X;H) \ar `[rd] `[l] `[dlll] `^r[dll]^{\delta^0} [dll] &amp; \\
+        &amp; H^1(X;F) \ar[r]^{H^1(X;\varphi)}  &amp; H^1(X;G) \ar[r] &amp; \cdots &amp; \\
+        &amp; &amp; \cdots \ar[r] &amp; H^{n-1}(X;H) \ar `[rd] `[l] `[dlll] `^r[dll]^{\delta^{n-1}} [dll] &amp; \\
+        &amp; H^n(X;F) \ar[r]^{H^n(X;\varphi)}  &amp;  H^n(X;G) \ar[r]^{H^n(X;\psi)}  &amp; H^n(X;H) \ar `[rd] `[l] `[dlll] `^r[dlll]^{\delta^n} [dll] &amp; \\
+        &amp; H^{n+1}(X;F) \ar[r] &amp; \cdots. &amp; &amp;
+    }" loading="lazy" src="img/d0e769680bbcb.svg" style="width:39.00em"/></div>
+<p> さらに，\(\operatorname {\mathrm{Sh}}(X)\)における行が完全な可換な図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+        0 \ar[r] &amp; F \ar[r] \ar[d] &amp; G \ar[r] \ar[d] &amp; H \ar[r] \ar[d] &amp; 0 \\
+        0 \ar[r] &amp; F' \ar[r] &amp; G' \ar[r] &amp; H' \ar[r] &amp; 0 
+    }" loading="lazy" src="img/d5faa02ad92fd.svg" style="width:20.36em"/></div>
+<p> と任意の\(n \in \mathbb {Z}_{\ge 0}\)に対して，次のアーベル群の図式は可換である：</p>
+<div class="display diagram"><img alt="\xymatrix@C=60pt{
+        H^n(X;H) \ar[r]^{\delta^n(F \to G \to H)} \ar[d] &amp; H^{n+1}(X;F) \ar[d] \\
+        H^n(X;H') \ar[r]_{\delta^n(F' \to G' \to H')}  &amp; H^{n+1}(X;F'). 
+    }" loading="lazy" src="img/dcfbbec6b8744.svg" style="width:21.53em"/></div>
+</div></section>
+<details class="proof" id="a0000000080"><summary>証明</summary><div class="proof-body">
+<p><span class="nobr">\(F\)，</span><span class="nobr">\(G\)，</span>\(H\)の標準脆弱分解をとると，次の図式は函手性により可換である：</p>
+<div class="display diagram"><img alt="\xymatrix{
+        F \ar[r]^{\varphi} \ar[d]^{\varepsilon(F)} &amp; G \ar[r]^{\psi} \ar[d]^{\varepsilon(G)} &amp; H \ar[d]^{\varepsilon(H)} \\
+        C^0(F) \ar[r]^{C^0(\varphi)} \ar[d] &amp; C^0(G) \ar[r]^{C^0(\psi)} \ar[d] &amp; C^0(H) \ar[d] \\
+        C^1(F) \ar[r]^{C^1(\varphi)} \ar[d]&amp; C^1(G) \ar[r]^{C^1(\psi)} \ar[d] &amp; C^1(H) \ar[d] \\
+        C^2(F) \ar[r]^{C^2(\varphi)} \ar[d] &amp; C^2(G) \ar[r]^{C^2(\psi)} \ar[d] &amp; C^2(H) \ar[d] \\
+        \vdots &amp; \vdots &amp; \vdots
+    }" loading="lazy" src="img/d4a5bf6bda6ea.svg" style="width:18.89em"/></div>
+<p> ここで各\(k \in \mathbb {Z}_{\ge 0}\)に対して\(0 \to C^k(F) \xrightarrow {C^k(\varphi )} C^k(G) \xrightarrow {C^k(\psi )} C^k(H) \to 0\)は層の完全列である．実際，茎をとる函手の完全性と不連続切断の層の定義により\(k=0\)のときは完全である．さらに可換図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+        &amp; 0 \ar[d] &amp; 0 \ar[d] &amp; 0 \ar[d] &amp; \\
+        0 \ar[r] &amp; F \ar[r]^{\varphi} \ar[d] &amp; G \ar[r]^{\psi} \ar[d] &amp; H \ar[d] \ar[r] &amp; 0 \\
+        0 \ar[r] &amp;C^0(F) \ar[r]^{C^0(\varphi)} \ar[d] &amp; C^0(G) \ar[r]^{C^0(\psi)} \ar[d] &amp; C^0(H) \ar[d] \ar[r] &amp; 0 \\
+        0 \ar[r] &amp; \Coker \varepsilon(F) \ar[r] \ar[d]&amp; \Coker \varepsilon(G) \ar[r] \ar[d] &amp; \Coker \varepsilon(H) \ar[d] \ar[r] &amp; 0 \\
+        &amp; 0 &amp; 0 &amp; 0 &amp; 
+    }" loading="lazy" src="img/dd2f8ebf09464.svg" style="width:33.37em"/></div>
+<p> において3つの列は完全で上2つの行も完全だから3行目の列も完全である．この列の不連続切断の層をとれば\(k=1\)でも完全である．以下，帰納的に一般の\(k\)で完全性がわかる．すると各\(k\)に対して\(C^k(F)\)は脆弱層だから命題 <a href="subsec-flabby_cohomology.html#proposition:flabby">1.2.6</a>の(i)より次の各行が完全な可換図式が得られる：</p>
+<div class="display diagram"><img alt="\xymatrix{
+        0 \ar[r] &amp; C^0(F)(X) \ar[r]^{C^0(\varphi)_X} \ar[d] &amp; C^0(G)(X) \ar[r]^{C^0(\psi)_X} \ar[d] &amp; C^0(H)(X) \ar[d] \ar[r] &amp; 0 \\
+        0 \ar[r] &amp; C^1(F)(X) \ar[r]^{C^1(\varphi)_X} \ar[d]&amp; C^1(G)(X) \ar[r]^{C^1(\psi)_X} \ar[d] &amp; C^1(H)(X) \ar[d] \ar[r] &amp; 0 \\
+        0 \ar[r] &amp; C^2(F)(X) \ar[r]^{C^2(\varphi)_X} \ar[d] &amp; C^2(G)(X) \ar[r]^{C^2(\psi)_X} \ar[d] &amp; C^2(H)(X) \ar[d] \ar[r] &amp; 0. \\
+        &amp; \vdots &amp; \vdots &amp; \vdots &amp;
+    }" loading="lazy" src="img/d16e2d4802f9a.svg" style="width:32.74em"/></div>
+<p> ゆえに連結準同型\(\delta ^n=\delta ^n(F \to G \to H) \colon H^n(X;H) \to H^{n+1}(X;F)\)が定まり，ほしい長い完全列が得られる．後半の主張は\(C^k(\ast )\)が函手的にふるまうことと連結準同型の自然性から従う．</p>
+</div></details>
+<p>これでめでたくコホモロジーを付け足していって大域切断の列を右にのばして完全にすることができました．定理中の層の短完全列に付随する長い完全列を<b class="bfseries">コホモロジー長完全列</b>（cohomology long exact sequence）と呼びます． </p>
+<section class="env env-example" id="example:log_exact"><h4 class="env-head"><a class="env-label" href="#example:log_exact">例 1.2.15</a><span class="env-title">指数完全列のコホモロジー</span></h4><div class="env-body">
+<p> \(X\)を\(\mathbb {C}\)の領域として，例 <a href="subsec-abelian_category_sheaves.html#example:sheaf_exact_sequence">1.1.28</a>の(iii)の完全列<span class="nobr">\(0 \to \mathbb {Z}_X \to \mathcal{O}_X \xrightarrow {\psi } \mathcal{O}^\times _X \to 0\)，</span>\(\psi = \exp (2\pi \sqrt{-1} \ast )\)を考える．この短完全列のコホモロジー長完全列をとれば</p>
+<div class="display" id="a0000000081">
+  \[  0 \to \mathbb {Z}\to \Gamma (X;\mathcal{O}_X) \xrightarrow {\psi _X} \Gamma (X;\mathcal{O}^\times _X) \to H^1(X;\mathbb {Z}_X) \to \cdots  \]
+</div>
+<p> という完全列が得られる．したがって，\(H^1(X;\mathbb {Z}_X)=0\)ならば\(\psi _X\)は全射である．実は\(H^n(X;\mathbb {Z}_X)\)は\(X\)の\(n\)次特異コホモロジー群と同型であることが知られているので，これは位相的性質である．</p>
+</div></section>
+<p>こうして層係数コホモロジーの定義はできましたが，標準脆弱分解はとても計算できるものではありません．そこで標準脆弱分解とは別の分解を用いてもコホモロジーが計算できることを見ましょう． </p>
+<section class="env env-definition" id="a0000000082"><h4 class="env-head"><span class="env-label">定義 1.2.16</span><span class="env-title">非輪状層</span></h4><div class="env-body">
+<p> \(F \in \operatorname {\mathrm{Sh}}(X)\)が<b class="bfseries">非輪状</b>（acyclic）であるとは，任意の\(n \in \mathbb {Z}_{\gt  0}\)に対して\(H^n(X;F)=0\)であることをいう．</p>
+</div></section>
+<p>非輪状とはコホモロジー的に自明な層であるということです．コホモロジーは「良い層」で層を分解して定義すればよいと言いましたが，次のように脆弱層は実際この条件を満たしています． </p>
+<section class="env env-example" id="example:acyclic"><h4 class="env-head"><a class="env-label" href="#example:acyclic">例 1.2.17</a></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>脆弱層は非輪状である．実際，\(F \in \operatorname {\mathrm{Sh}}(X)\)を脆弱層として\(0 \to F \xrightarrow {\varepsilon } C^0(F) \xrightarrow {d^0} C^1(F) \xrightarrow {d^1} C^2(F) \xrightarrow {d^2} \cdots \)をとる．これを短完全列に分解すると</p>
+<div class="display" id="a0000000083">
+  \begin{align*}  0 \to F \to &amp;  \  C^0(F) \to \operatorname{Coker}\varepsilon \to 0 \\ 0 \to \operatorname{Coker}\varepsilon \to &amp;  \  C^1(F) \to \operatorname{Coker}d^0 \to 0 \\ &amp;  \vdots \\ 0 \to \operatorname{Coker}d^{k-2} \to &amp;  \  C^k(F) \to \operatorname{Coker}d^{k-1} \to 0 \end{align*}
+</div>
+<p> なる層の完全列たちが得られる．\(F\)と\(C^0(F)\)は脆弱層だから，命題 <a href="subsec-flabby_cohomology.html#proposition:flabby">1.2.6</a>の(ii)より\(\operatorname{Coker}\varepsilon \)も脆弱層である．以下，帰納的に\(\operatorname{Coker}d^k\)はすべて脆弱層である．大域切断をとると命題 <a href="subsec-flabby_cohomology.html#proposition:flabby">1.2.6</a>の(i)より</p>
+<div class="display" id="a0000000084">
+  \begin{align*}  0 \to F(X) \to &amp;  \  C^0(F)(X) \to (\operatorname{Coker}\varepsilon )(X) \to 0 \\ 0 \to (\operatorname{Coker}\varepsilon )(X) \to &amp;  \  C^1(F)(X) \to (\operatorname{Coker}d^0)(X) \to 0 \\ &amp;  \vdots \\ 0 \to (\operatorname{Coker}d^{k-2})(X) \to &amp;  \  C^k(F)(X) \to (\operatorname{Coker}d^{k-1})(X) \to 0 \end{align*}
+</div>
+<p> なる完全列たちが得られる．戻すと\(0 \to F(X) \xrightarrow {\varepsilon _X} C^0(F)(X) \xrightarrow {d^0_X} C^1(F)(X) \xrightarrow {d^1_X} C^2(F)(X) \xrightarrow {d^2_X} \cdots \)は完全である．よって層係数コホモロジーの定義から\(H^n(X;F)=0\)<span class="nobr">（\(n \ge 1\)）</span>である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(X\)を\(C^\infty \)級多様体とする．このとき，\(C^\infty \)級函数の層\(C^\infty _X\)は非輪状である．例 <a href="subsec-operation_derived_cat.html#example:c-soft">2.2.13</a>と注意 <a href="subsec-operation_derived_cat.html#remark:c-soft">2.2.16</a>を参照せよ．同様にして\(k\)次微分形式の層\(\mathcal{A}^k_X\)も非輪状である．</p>
+</li>
+</ol>
+</div></section>
+<section class="env env-theorem" id="theorem:acyclic"><h4 class="env-head"><a class="env-label" href="#theorem:acyclic">定理 1.2.18</a><span class="env-title">コホモロジーは非輪状分解で計算可</span></h4><div class="env-body">
+<p> \(F \in \operatorname {\mathrm{Sh}}(X)\)として</p>
+<div class="display" id="a0000000085">
+  \[  0 \to F \to L^0 \xrightarrow {d^0} L^1 \xrightarrow {d^1} L^2 \xrightarrow {d^2} \cdots  \]
+</div>
+<p> を各\(L^k \in \operatorname {\mathrm{Sh}}(X)\)が非輪状である分解とする．このとき，任意の\(n \in \mathbb {Z}_{\ge 0}\)に対して，同型</p>
+<div class="display" id="a0000000086">
+  \[  H^n(X;F) \simeq \operatorname {Ker}(d^n_X \colon L^n(X) \to L^{n+1}(X))/ \operatorname {Im}(d^{n-1}_X \colon L^{n-1}(X) \to L^{n}(X))  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000087"><summary>証明</summary><div class="proof-body">
+<p>\(k \in \mathbb {Z}_{\ge 0}\)に対して\(Z^k \coloneqq \operatorname {Ker}d^k \in \operatorname {\mathrm{Sh}}(X)\)として定めると，層の完全列\(0 \to Z^k \to L^k \to Z^{k+1} \to 0\)が得られる．この短完全列のコホモロジー長完全列を考えれば，完全列</p>
+<div class="display" id="a0000000088">
+  \[  H^n(X;L^k) \to H^n(X;Z^{k+1}) \to H^{n+1}(X;Z^k) \to H^{n+1}(X;L^k)  \]
+</div>
+<p> が得られる．\(n \ge 1\)ならば完全列の両端は\(0\)だから\(H^n(X;Z^{k+1}) \simeq H^{n+1}(X;Z^k)\)である．\(n=0\)ならば補題 <a href="subsec-flabby_cohomology.html#lemma:zero_cohomology">1.2.13</a>から完全列</p>
+<div class="display" id="a0000000089">
+  \[  L^k(X) \xrightarrow {d^k_X} Z^{k+1}(X) \to H^1(X;Z^k) \to 0  \]
+</div>
+<p> が得られるので，ここから</p>
+<div class="display" id="a0000000090">
+  \begin{align*}  H^1(X;Z^k) &amp;  \simeq Z^{k+1}(X) / \operatorname {Im}d^k_X \\ &amp;  \simeq \operatorname {Ker}(d^{k+1}_X \colon L^{k+1}(X) \to L^{k+2}(X))/ \operatorname {Im}(d^{k}_X \colon L^{k}(X) \to L^{k+1}(X)) \end{align*}
+</div>
+<p> を得る．これらを合わせれば\(n \ge 1\)に対して，同型</p>
+<div class="display" id="a0000000091">
+  \begin{align*}  \operatorname {Ker}(d^n_X \colon L^n(X) \to L^{n+1}(X))/ \operatorname {Im}(d^{n-1}_X \colon L^{n-1}(X) \to L^{n}(X)) \simeq \  &amp;  H^{1}(X;Z^{n-1}) \\ \simeq \  &amp;  H^{2}(X;Z^{n-2}) \\ \simeq \  &amp;  \cdots \\ \simeq \  &amp;  H^{n}(X;Z^0) \simeq H^{n}(X;F) \end{align*}
+</div>
+<p> が得られる．\(\Gamma (X;F) \simeq \operatorname {Ker}(d^0_X \colon L^0(X) \to L^{1}(X))\)は補題 <a href="subsec-flabby_cohomology.html#lemma:zero_cohomology">1.2.13</a>と同様に大域切断函手の左完全性から従う（補題 <a href="subsec-flabby_cohomology.html#lemma:zero_cohomology">1.2.13</a>では脆弱性はどこにも使っていない）．</p>
+</div></details>
+<p>上の論法は<b class="bfseries">dimension shifting</b>と呼ばれることもあります． </p>
+<h4 id="a0000000092">層係数コホモロジーの応用</h4>
+<p> ここでは層係数コホモロジーの応用というかどのように役立つかということを説明します．最初の例は上の定理 <a href="subsec-flabby_cohomology.html#theorem:acyclic">1.2.18</a>の系です．これは<b class="bfseries">de Rhamの定理</b>（de Rham theorem）の半分です． </p>
+<section class="env env-proposition" id="proposotion:deRham"><h4 class="env-head"><a class="env-label" href="#proposotion:deRham">命題 1.2.19</a><span class="env-title">定数層コホモロジーとde Rhamコホモロジーは同型</span></h4><div class="env-body">
+<p> \(X\)を\(C^\infty \)級多様体として\(\mathcal{A}^k_X\)を\(k\)次微分形式の層，\(d^k \colon \mathcal{A}^k_X \to \mathcal{A}^{k+1}_X\)を外微分から定まる層の射とする．このとき，任意の\(n \in \mathbb {Z}_{\ge 0}\)に対して</p>
+<div class="display" id="a0000000093">
+  \[  H^n(X;\mathbb {R}_X) \simeq \operatorname {Ker}(d^n_X \colon \mathcal{A}^n_X(X) \to \mathcal{A}^{n+1}_X(X))/ \operatorname {Im}(d^{n-1}_X \colon \mathcal{A}^{n-1}_X(X) \to \mathcal{A}^{n}_X(X))  \]
+</div>
+<p> である．右辺は\(H^{n}_{\text{dR}}(X)\)とも書かれ，de Rhamコホモロジーと呼ばれる．</p>
+</div></section>
+<details class="proof" id="a0000000094"><summary>証明</summary><div class="proof-body">
+<p>\(0 \to \mathbb {R}_X \to \mathcal{A}_X^0 \xrightarrow {d^0} \mathcal{A}_X^1 \xrightarrow {d^1} \mathcal{A}_X^2 \xrightarrow {d^2} \cdots \)は\(\mathbb {R}_X\)の分解で，例 <a href="subsec-flabby_cohomology.html#example:acyclic">1.2.17</a>の(ii)で見たように各\(\mathcal{A}^k_X\)は非輪状だから，結果は定理 <a href="subsec-flabby_cohomology.html#theorem:acyclic">1.2.18</a>から従う．</p>
+</div></details>
+<p>\(X\)が局所可縮なとき\(H^n(X;\mathbb {Z}_X)\)が特異コホモロジーと同型であることも，特異コチェインがなす層が非輪状で\(\mathbb {Z}_X\)の分解を定めることから従いますが，ここでは詳しく述べません．これらを合わせるとde Rhamの定理が得られます． </p>
+<p>次の複素解析で有名な<b class="bfseries">Mittag-Lefflerの定理</b>（Mittag-Leffler theorem）も層係数コホモロジーの応用として得られることを見ましょう． </p>
+<section class="env env-theorem" id="theorem:mittag-leffler"><h4 class="env-head"><a class="env-label" href="#theorem:mittag-leffler">定理 1.2.20</a><span class="env-title">Mittag-Lefflerの定理</span></h4><div class="env-body">
+<p> \(X\)を\(\mathbb {C}\)の領域として\(\mathcal{O}_X\)を正則函数の層，\(\mathcal{M}_X\)を有理型函数の層とする．このとき，\(\mathcal{M}_X(X) \to (\mathcal{M}_X/\mathcal{O}_X)(X)\)は全射である．すなわち，任意の\(X\)の閉離散集合\((a_i)_{i=1}^{\infty }\)と定数項を持たない多項式\(p_i(z)\)<span class="nobr">（\(p_i(0)=0\)，</span><span class="nobr">\(i=1,2,\dots \)）</span>に対して，ある\(X\)上の有理型函数\(f \in \mathcal{M}_X(X)\)であって，極は\(\{ a_i\} _{i=1}^\infty \)のみであり，各\(a_i\)の近傍で\(f(z)-p_i(1/(z-a_i))\)が正則となるものが存在する．</p>
+</div></section>
+<details class="proof" id="a0000000095"><summary>証明</summary><div class="proof-body">
+<p>層の完全列\(0 \to \mathcal{O}_X \to \mathcal{M}_X \to \mathcal{M}_X/\mathcal{O}_X \to 0\)に対するコホモロジー長完全列を考えれば</p>
+<div class="display" id="a0000000096">
+  \[  0 \to \mathcal{O}_X(X) \to \mathcal{M}_X(X) \to (\mathcal{M}_X/\mathcal{O}_X)(X) \to H^1(X;\mathcal{O}_X) \to \cdots  \]
+</div>
+<p> が得られる．よって，定理を示すには\(H^1(X;\mathcal{O}_X)=0\)を示せば十分である．このパートでは長完全列を用いることで有理型函数の問題が正則函数の問題に帰着されたのである． </p>
+<p>さて，\(X\)の標準的な座標\(z\)を\(z=x + \sqrt{-1}y\)と書くと，正則函数は複素数値の\(C^\infty \)級函数であってディーバー方程式</p>
+<div class="display" id="a0000000097">
+  \[  \frac{\partial }{\partial \bar z} f =\frac{1}{2} \left( \frac{\partial }{\partial x}+ \sqrt{-1} \frac{\partial }{\partial y} \right) f=0  \]
+</div>
+<p> を満たすものとして特徴づけられる．微分は局所的なので層の射\(\partial /\partial \bar z \colon C^\infty _X \to C^\infty _X\)を誘導して，\(\mathcal{O}_X\)はこの射の核である．ここでは\(C^\infty _X\)は複素数値の\(C^\infty \)級函数のなす層をあらわす．このとき，次が言える（証明はたとえばRungeの近似定理を用いる）． </p>
+<section class="env env-fact" id="a0000000098"><h4 class="env-head"><span class="env-label">事実</span></h4><div class="env-body">
+<p>\(X\)を\(\mathbb {C}\)の任意の領域として，\(g \in C^\infty _X(X)\)を\(X\)上の任意の\(C^\infty \)級函数とする．このとき，ある\(f \in C^\infty _X(X)\)が存在して\(\partial f/\partial \bar z =g\)を満たす．</p>
+</div></section>
+<p>これを認めると次の2つがわかる．1つ目は層の完全列</p>
+<div class="display" id="a0000000099">
+  \[  0 \to \mathcal{O}_X \to C^\infty _X \xrightarrow {\partial /\partial \bar z} C^\infty _X \to 0 \to 0 \to \cdots  \]
+</div>
+<p> は\(\mathcal{O}_X\)の非輪状分解であるということである．実際，上を各点の近傍で考えることにより列が完全であることがわかり，\(C^\infty _X\)は非輪状であったからよい．2つ目はこの列の大域切断をとった列</p>
+<div class="display" id="a0000000100">
+  \[  0 \to \mathcal{O}_X(X) \to C^\infty _X(X) \xrightarrow {\partial /\partial \bar z} C^\infty _X(X) \to 0 \to 0 \to \cdots  \]
+</div>
+<p> も完全であるということである．非輪状分解でコホモロジーが計算できるという定理 <a href="subsec-flabby_cohomology.html#theorem:acyclic">1.2.18</a>と1つ目より</p>
+<div class="display" id="a0000000101">
+  \[  H^1(X;\mathcal{O}_X) = C^\infty _X(X)/\operatorname {Im}\partial /\partial \bar z  \]
+</div>
+<p> であることがわかるが，2つ目は右辺が\(0\)であることを意味する．こうして正則函数に関する問題が\(C^\infty \)級函数の微分方程式の可解性の問題に帰着されて証明ができた．</p>
+</div></details>
+<p>上の証明中で見たように層係数コホモロジーを用いることによって問題をどんどん取り替えていき帰着することができます．これが層係数コホモロジーの利点のひとつなのです． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="section-sheaf_cohomology.html"><small>前</small>1.2 層係数コホモロジー</a><a class="next" href="subsec-derived_functor.html"><small>次</small>1.2.2 導来函手と層係数コホモロジー</a></nav></main></div>
+</body>
+</html>

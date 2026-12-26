@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.3.1 構成可能層とマイクロ台 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html" aria-current="page"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-microlocal.html">3 超局所層理論</a> › <a href="section-constructible.html">3.3 構成可能層</a></p><div class="title-row"><h1 id="subsec:constructible_ss"><span class="num">3.3.1</span> 構成可能層とマイクロ台</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>ここでは構成可能層を超局所的な視点から説明します．局所定数層あるいは局所系というものはトポロジーとも密接に関わっていて空間を調べる際に重要な対象です．構成可能層とは全体では局所系ではないかもしれないけれども，空間をうまく分割するとそれぞれのパートでは局所系になっているような層のことをいいます．このように局所系から構成可能層へと枠組みを広げておくと，（ある条件下で）Grothendieckの6演算で閉じるようになるという利点があります．この事実は特異点論的な観点から調べられていましたが，ここではマイクロ台を使って構成可能層を特徴づけて超局所的な観点から調べてみましょう． </p>
+<h4 id="a0000000654">Stratification</h4>
+<p>上で述べた「空間をうまく分割する」というのをちゃんと述べるためにはstratificationという概念が必要になります．この条件を完全に正確に述べるには非常に大変なので，まあまあ正確な定義は補足に回してここではいい加減な定義だけを説明します． </p>
+<p>さて，空間の分割に使うクラスは様々な演算で閉じていて，しかも良い条件の細分がとれるようにしたいという要望があります．これを実現するのが<b class="bfseries">実解析的</b>多様体（\(C^\omega \)級多様体）\(X\)の部分集合として定まる<b class="bfseries">劣解析的部分集合</b>（subanalytic subset）のクラスです．劣解析的集合の族とは，半解析的部分集合（局所的に\(C^\omega \)級写像\(f \colon X \to \mathbb {R}\)の等式または不等式で定まる集合<span class="nobr">\(\{ x \in X \mid f(x)=0\} \)，</span>\(\{  x \in X \mid f(x)\gt 0\} \)たちの有限個の和集合と共通部分であらわされる集合）をすべて含んでおり，</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p>局所有限の族の和集合・共通部分，</p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>補集合，</p>
+</li>
+<li class="labeled"><span class="item-label">(3)</span><p>固有写像による像</p>
+</li>
+</ul>
+<p> で閉じている最小の族のことです．劣解析的であることは局所的な条件であって，内部・閉包・逆像をとる操作で閉じていることもチェックできます． </p>
+<section class="env env-remark" id="a0000000655"><h4 class="env-head"><span class="env-label">注意 3.3.1</span></h4><div class="env-body">
+<p>上で述べたような性質を持つものは<b class="bfseries">o-極小構造</b>と呼ばれるものであって，特異点論やモデル理論で重要な概念である．</p>
+</div></section>
+<section class="env env-definition" id="a0000000656"><h4 class="env-head"><span class="env-label">定義 3.3.2</span><span class="env-title">Stratification</span></h4><div class="env-body">
+<p> \(X\)を実解析的多様体とする．このとき，分割\(X=\bigsqcup _{\alpha \in A}X_\alpha \)が<b class="bfseries">劣解析的stratification</b>（subanalytic stratification）であるとは，各\(X_\alpha \)が\(X\)の劣解析的な部分多様体である局所有限な分割で\(\overline{X_\alpha } \cap X_\beta \neq \emptyset \)ならば\(X_\beta \subset \overline{X_\alpha }\)を満たすことをいう．各\(X_\alpha \)をstratumと呼ぶ．</p>
+</div></section>
+<p>以降は常に劣解析的stratificationだけを考えるので，単に<b class="bfseries">stratification</b>と呼ぶことにします．stratificationには滑層分割という訳語もありますが，「層」の漢字が被るのが良くないので英語のまま使うことにします． </p>
+<h4 id="a0000000657">構成可能層の定義と例</h4>
+<p>ここでは上で定義したstratificationに基づいて構成可能層の定義を与えます．記述を簡単にするために以降このノートの最後まで<b class="bfseries">\(\mathbf{k}\)は体</b>であるとします．よって，\(\stackrel{\mathrm{L}}{\otimes }\)は導来しなくてよいので単に\(\otimes \)と書きます． </p>
+<section class="env env-definition" id="a0000000658"><h4 class="env-head"><span class="env-label">定義 3.3.3</span><span class="env-title">（弱）構成可能層</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>層\(F\)が<b class="bfseries">弱\(\mathbb {R}\)構成可能</b>（weakly \(\mathbb {R}\)-constructible）であるとは，\(X\)のstratification \(X=\bigsqcup _{\alpha \in A}X_\alpha \)が存在して任意の\(n \in \mathbb {Z}\)と\(\alpha \in A\)に対して\(H^n(F)|_{X_\alpha }\)が局所定数層となることをいう．弱\(\mathbb {R}\)構成可能層からなる\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)の充満部分圏を\(\mathsf{D}^\mathrm {b}_{{\text{w-}\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)であらわす．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(F\)が弱\(\mathbb {R}\)構成可能であり，さらに任意の\(x \in X\)と\(n \in \mathbb {Z}\)に対して\(H^n(F)_x\)が有限次元ベクトル空間となるとき，\(F\)は<b class="bfseries">\(\mathbb {R}\)構成可能</b>（\(\mathbb {R}\)-constructible）であるという．\(\mathbb {R}\)構成可能層からなる\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)の充満部分圏を\(\mathsf{D}^\mathrm {b}_{{\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)であらわす．</p>
+</li>
+</ol>
+</div></section>
+<p>以下，この小節では\(\mathbb {R}\)構成可能を単に構成可能と書きます． </p>
+<section class="env env-example" id="a0000000659"><h4 class="env-head"><span class="env-label">例 3.3.4</span><span class="env-title">劣解析的なstratified部分空間上の定数層</span></h4><div class="env-body">
+<p> \(S\)を\(X\)の劣解析的部分集合とすると，\(\mathbf{k}_S \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)は\(X\)上の構成可能層である．より一般に\(S\)を\(X\)の劣解析的部分集合として実現されているstratified空間とすると，\(\mathbf{k}_S\)は構成可能層である．</p>
+</div></section>
+<p>\(X\)の劣解析的なstratified部分空間\(S\)に対して\(\mathrm{R}\Gamma (X;\mathbf{k}_S) \simeq \mathrm{R}\Gamma (S;\mathbf{k}_S)\)なので，\(S\)のコホモロジーを調べるには\(X\)上の構成可能層\(\mathbf{k}_S\)を調べればよいことになります．このような観点から構成可能層は特異空間の研究にも非常に有用なのです． </p>
+<section class="env env-example" id="a0000000660"><h4 class="env-head"><span class="env-label">例 3.3.5</span><span class="env-title">二重被覆による順像</span></h4><div class="env-body">
+<p> \(f \colon \mathbb {C}\to \mathbb {C}, z \mapsto z^2\)という二重被覆による\(\mathbb {C}\)上の定数層\(\mathbf{k}_\mathbb {C}\)の順像\(F=f_*\mathbf{k}_\mathbb {C}\)を考える．例 <a href="subsec-direct_inverse_image.html#example:double_cover">1.3.14</a>で見たように\(F|_{\mathbb {C}\setminus \{ 0\} }\)は階数2の局所定数層である．また\(F_0 \simeq \mathbf{k}\)であることもわかる．よって，\(F\)は\(\mathbb {C}\)全体では局所定数層ではないが，\(\mathbb {C}=(\mathbb {C}\setminus \{ 0\} ) \sqcup \{ 0\} \)というstratificationをとれば各stratumに制限すると局所定数層となるから，このstratificationに関して構成可能層である．</p>
+</div></section>
+<p>上の例で見たように局所定数層に層の演算を施すと局所定数層の枠組みをはみ出してしまうことがあります．あとで見るようにGrothendieckの6演算で閉じていて局所定数層を含むクラスが構成可能層なのです． </p>
+<p>さて，ベクトル空間\(V\)が有限次元のとき二重双対との自然な同型\(V \xrightarrow {\sim }V^{**}\)がありました．層についての双対はVerdier双対であって，双対をVerdier双対に置き換えることで構成可能層に関して上の有限次元ベクトル空間の場合のアナロジーが成立します．線形代数で有限次元ベクトル空間が扱いやすかったように構成可能層も層理論において扱いやすい部類のクラスなのです． </p>
+<section class="env env-proposition" id="proposition:construcctible_duality"><h4 class="env-head"><a class="env-label" href="#proposition:construcctible_duality">命題 3.3.6</a><span class="env-title">構成可能層の双対性</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}_{{\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)に対して\(\mathbf{D}_X F \in \mathsf{D}^\mathrm {b}_{{\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)であり，射\(F \to \mathbf{D}_X \mathbf{D}_X F\)は自然な同型である．さらに，\(F,G \in \mathsf{D}^\mathrm {b}_{{\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)に対して，同型</p>
+<div class="display" id="a0000000661">
+  \[  \mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,G) \simeq \mathbf{D}_X (F \otimes \mathbf{D}_X G), \quad \mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}F, q_1^!G) \simeq G \boxtimes \mathbf{D}_X F  \]
+</div>
+<p> が成り立つ．ここで\(q_i \colon X \times X \to X\)は第\(i\)射影である．</p>
+</div></section>
+<p>後半1つ目の同型は有限次元ベクトル空間\(V\)と\(W\)に対する同型\(V^* \otimes W \simeq \operatorname {Hom}(V,W)\)に対応するもので</p>
+<div class="display" id="a0000000662">
+  \begin{align*}  \mathbf{D}_X (F \otimes \mathbf{D}_X G) &amp;  = \mathop{\mathrm{R}\mathcal{H}om}\nolimits (F \otimes \mathbf{D}_X G,\omega _X) \\ &amp;  \simeq \mathop{\mathrm{R}\mathcal{H}om}\nolimits (F, \mathop{\mathrm{R}\mathcal{H}om}\nolimits (\mathbf{D}_X G, \omega _X)) \\ &amp;  = \mathop{\mathrm{R}\mathcal{H}om}\nolimits (F, \mathbf{D}_X \mathbf{D}_X G) \\ &amp;  \simeq \mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,G) \end{align*}
+</div>
+<p> と機械的にできます． </p>
+<section class="env env-remark" id="a0000000663"><h4 class="env-head"><span class="env-label">注意 3.3.7</span><span class="env-title">コホモロジー的構成可能層</span></h4><div class="env-body">
+<p> <span class="cite">[<a href="sect0013.html#KS90">KS90</a>]</span>ではコホモロジー的構成可能層（cohomologically constructible sheaf）というホモロジー代数的な性質で定まる対象が定義されており，その範疇で\(F \simeq \mathbf{D}_X \mathbf{D}_X F\)が成り立つことが示されている．\(F \in \mathsf{D}^\mathrm {b}_{{\text{w-}\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)がコホモロジー的構成可能層であることと\(F \in \mathsf{D}^\mathrm {b}_{{\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)であることは同値である．</p>
+</div></section>
+<h4 id="a0000000664">構成可能層の超局所的特徴づけ</h4>
+<p>ここでは上で定義した弱構成可能層をそのマイクロ台で特徴づける定理について説明します．まず，\(X\)上の層\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)が局所定数層になることとマイクロ台について\(\operatorname{SS}(F) \subset 0_X\)となることは同値であったことを思い出しましょう（命題 <a href="subsec-ss_definition.html#proposition:ss_zero">3.1.5</a>）．よって，\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)と\(X\)のstratification \(X=\bigsqcup _{\alpha \in A}X_\alpha \)について，各\(\alpha \in A\)に対して\(\operatorname{SS}(F|_{X_\alpha }) \subset 0_{X_\alpha }\)となれば\(F\)は弱構成可能層であることがわかるわけです．ここで問題になるのは\(\operatorname{SS}(F)\)の形がわかっていても各\(X_\alpha \)がそれに対して非特性的であるかはわからないので，\(\operatorname{SS}(F|_{X_\alpha })\)は命題 <a href="subsec-ss_operation.html#proposition:ss_inverse">3.1.18</a>を使ってはすぐには評価できないということです．しかし，stratificationがあとの補足で説明する「良い条件」を満たしていれば，あとでもう少し詳しく説明するように\(\operatorname{SS}(F|_{X_\alpha })\)の評価が可能になって問題が回避されます．実はどんなstratificationも細分をとることで「良い条件」を満たすようにすることができます．このようにして次の特徴づけが得られます． </p>
+<section class="env env-theorem" id="theorem:constructible_ss"><h4 class="env-head"><a class="env-label" href="#theorem:constructible_ss">定理 3.3.8</a><span class="env-title">弱構成可能層のマイクロ台による特徴づけ</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)とする．このとき，\(F\)が弱構成可能であることと\(\operatorname{SS}(F)\)が\(T^*X\)の劣解析的ラグランジュ錐状閉部分集合であることは同値である．</p>
+</div></section>
+<details class="proof" id="a0000000665"><summary>証明（概略）</summary><div class="proof-body">
+<p> まず\(F\)が弱構成可能であるとする．このとき，あるstratification \(X=\bigsqcup _{\alpha \in A} X_\alpha \)が存在して任意の\(n \in \mathbb {Z}\)と\(\alpha \in A\)に対して\(H^n(F)|_{X_\alpha }\)が局所定数層となる．細分をとってはじめからstratificationが「良い条件」を満たすとしてよい．この「良い条件」から</p>
+<div class="display" id="a0000000666">
+  \[  \operatorname{SS}(F) \subset \bigsqcup _{\alpha \in A} T^*_{X_\alpha }X  \]
+</div>
+<p> となることがチェックできる．マイクロ台の包合性定理（定理 <a href="subsec-involutivity.html#theorem:involutivity">3.1.24</a>）から\(\operatorname{SS}(F)\)は包合的であって「良い条件」から\(\bigsqcup _{\alpha \in A} T^*_{X_\alpha }X\)は\(T^*X\)の劣解析的isotropic錐状閉部分集合なので，\(\operatorname{SS}(F)\)も劣解析的ラグランジュ錐状閉部分集合であることがわかる． </p>
+<p>逆に\(\operatorname{SS}(F)\)が劣解析的ラグランジュ錐状部分集合であるとする．このときは「良い条件」を満たすあるstratification \(X=\bigsqcup _{\alpha \in A} X_\alpha \)が存在して，\(\operatorname{SS}(F) \subset \bigsqcup _{\alpha \in A} T^*_{X_\alpha }X\)を満たす．すると，上で述べたことから任意の\(\alpha \in A\)に対して</p>
+<div class="display" id="a0000000667">
+  \[  \operatorname{SS}(F|_{X_\alpha }) \subset 0_{X_\alpha }  \]
+</div>
+<p> なる評価が得られる．よって，各\(F|_{X_\alpha }\)のコホモロジー層は局所定数層である．</p>
+</div></details>
+<p>マイクロ台による特徴づけが得られると層に対する演算に関するマイクロ台評価から弱構成可能層が層の演算で閉じていることがわかります．ただし，非特性的でない射に対する逆像などのマイクロ台の評価は述べていないので，これまでに説明したことだけからは示せません．(i)の後半は命題 <a href="subsec-ss_operation.html#proposition:ss_push">3.1.14</a>から従います． </p>
+<section class="env env-proposition" id="a0000000668"><h4 class="env-head"><span class="env-label">命題 3.3.9</span><span class="env-title">弱構成可能層は層の演算で閉じる</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(f \colon X \to Y\)を多様体の射とする．\(G \in \mathsf{D}^\mathrm {b}_{{\text{w-}\mathbb {R}\text{-c}}}(\mathbf{k}_Y)\)に対して\(f^{-1}G,f^!G \in \mathsf{D}^\mathrm {b}_{{\text{w-}\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)である．\(F \in \mathsf{D}^\mathrm {b}_{{\text{w-}\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)として\(f\)が\(\operatorname {Supp}(F)\)上固有であるとすると，\(\mathrm{R}f_*F \in \mathsf{D}^\mathrm {b}_{{\text{w-}\mathbb {R}\text{-c}}}(\mathbf{k}_Y)\)である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(F,G \in \mathsf{D}^\mathrm {b}_{{\text{w-}\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)とする．このとき，\(F \otimes G, \mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,G) \in \mathsf{D}^\mathrm {b}_{{\text{w-}\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)であり\(\mu hom(F,G) \in \mathsf{D}^\mathrm {b}_{{\text{w-}\mathbb {R}\text{-c}}}(\mathbf{k}_{T^*X})\)である．</p>
+</li>
+</ol>
+</div></section>
+<p>実は構成可能層の圏も上の演算で閉じています．(i)における同型の一部には固有の条件は必要ないことを注意しておきます． </p>
+<section class="env env-proposition" id="proposition:constructible_closed"><h4 class="env-head"><a class="env-label" href="#proposition:constructible_closed">命題 3.3.10</a><span class="env-title">構成可能層は層の演算で閉じる</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(f \colon X \to Y\)を多様体の射とする．\(G \in \mathsf{D}^\mathrm {b}_{{\mathbb {R}\text{-c}}}(\mathbf{k}_Y)\)とすると，\(f^{-1}G,f^!G \in \mathsf{D}^\mathrm {b}_{{\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)であり，同型</p>
+<div class="display" id="a0000000669">
+  \[  f^!\mathbf{D}_Y G \simeq \mathbf{D}_X f^{-1} G, \quad f^{-1} \mathbf{D}_Y G \simeq \mathbf{D}_X f^! G  \]
+</div>
+<p> が成立する．\(F \in \mathsf{D}^\mathrm {b}_{{\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)として\(f\)が\(\operatorname {Supp}(F)\)上固有であるとすると，\(\mathrm{R}f_*F \in \mathsf{D}^\mathrm {b}_{{\mathbb {R}\text{-c}}}(\mathbf{k}_Y)\)であり，同型</p>
+<div class="display" id="a0000000670">
+  \[  \mathrm{R}f_* \mathbf{D}_X F \simeq \mathbf{D}_Y \mathrm{R}f_!F, \quad \mathrm{R}f_! \mathbf{D}_X F \simeq \mathbf{D}_Y \mathrm{R}f_* F  \]
+</div>
+<p> が成立する．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(F,G \in \mathsf{D}^\mathrm {b}_{{\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)とする．このとき，\(F \otimes G, \mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,G) \in \mathsf{D}^\mathrm {b}_{{\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)であり\(\mu hom(F,G) \in \mathsf{D}^\mathrm {b}_{{\mathbb {R}\text{-c}}}(\mathbf{k}_{T^*X})\)である．</p>
+</li>
+</ol>
+</div></section>
+<details class="proof" id="a0000000671"><summary>証明（概略）</summary><div class="proof-body">
+<p> 上の命題から弱構成可能性はわかっているので茎の有限次元性を示せばよい． </p>
+<p>(i)：\((f^{-1}G)_x \simeq G_{f(x)}\)から\(f^{-1}G\)についてはよい．\(f^!G\)については同型</p>
+<div class="display" id="a0000000672">
+  \[  f^! G \simeq f^! \mathbf{D}_Y \mathbf{D}_Y G \simeq f^! \mathop{\mathrm{R}\mathcal{H}om}\nolimits (\mathbf{D}_Y G,\omega _Y) \simeq \mathop{\mathrm{R}\mathcal{H}om}\nolimits (f^{-1} \mathbf{D}_Y G, \omega _X) \simeq \mathbf{D}_X f^{-1} \mathbf{D}_Y G  \]
+</div>
+<p> が成り立つ．ここで1つ目の同型は命題 <a href="subsec-constructible_ss.html#proposition:construcctible_duality">3.3.6</a>より構成可能層の圏において\(\mathbf{D}\circ \mathbf{D}\simeq \operatorname {id}\)であることから従い，3つ目の同型は上付きびっくりの性質（命題 <a href="subsec-upper_shriek_properties.html#proposition:upper_shriek_sheaf_hom">2.3.9</a>）から従う．よって，再び命題 <a href="subsec-constructible_ss.html#proposition:construcctible_duality">3.3.6</a>と逆像の構成可能性から最後の層は構成可能である． </p>
+<p>実は順像の方が議論がずっと難しい．茎をとって\(\mathrm{R}\Gamma (f^{-1}(y);F)\)について見ればよいが，\(f\)を閉埋め込みと射影に分解して考えることではじめから射影であるとしてよい．しかも，ユークリッド空間への埋め込みと帰納法によって\(f\)が\(\mathbb {R}\to \mathrm{pt}\)のときに帰着できる．すると，\(F \in \mathsf{D}^\mathrm {b}_{{\mathbb {R}\text{-c}}}(\mathbf{k}_\mathbb {R})\)について\(\operatorname{SS}(F)\)が\(T^*\mathbb {R}\)の劣解析的ラグランジュ部分集合なので<b class="bfseries">有限個</b>の列\(t_1 \lt  \dots \lt t_N\)であって\(\operatorname {Supp}(F) \subset [t_1,t_N]\)かつ\(F|_{(t_i,t_{i+1})}\)が定数層になるものが存在することが示せる．よって，完全三角を考えると\(\mathrm{R}\Gamma (\mathbb {R};F)\)は\(0\)から始めて有限次元の変化を有限回してできるものなのでコホモロジーは有限次元である．同型は上付きびっくりの随伴（定理 <a href="subsec-upper_shriek_construction.html#theorem:verdier_duality_local">2.3.8</a>）と二重双対の性質（命題 <a href="subsec-constructible_ss.html#proposition:construcctible_duality">3.3.6</a>）から従う． </p>
+<p>(ii)の有限性はこれまでの組合せと特殊化が構成可能性を保つことから従う．</p>
+</div></details>
+<p>このようにして（弱）構成可能層の超局所的特徴づけを得ておくとマイクロ台に関する一般論で構成可能層を体系的に扱うことができることがわかったと思います．実は超局所理論の構成可能層への応用はこれだけではなく，<b class="bfseries">特性サイクル</b>を使った<b class="bfseries">柏原の指数定理</b>という形でさらに本質的に現れます．これはあとの第<a href="subsec-characteristic_cycle.html">3.3.4</a>小節で説明します． </p>
+<section class="env env-remark" id="a0000000673"><h4 class="env-head"><span class="env-label">注意 3.3.11</span><span class="env-title">構成可能層と深谷圏</span></h4><div class="env-body">
+<p> 構成可能層と余接束のラグランジュ部分多様体の関係については，ミラー対称性の文脈からも理解が進んでいる．シンプレクティック幾何では，シンプレクティック多様体\(M\)のラグランジュ部分多様体が対象でHom集合がラグランジュ交叉フレアーホモロジーである深谷圏\(\mathrm{Fuk}(M)\)が重要な研究対象である．Nadler–Zaslow <span class="cite">[<a href="sect0013.html#NZ">NZ09</a>, <a href="sect0013.html#Nad">Nad09</a>]</span>は実解析的多様体\(X\)の余接束\(T^*X\)の深谷圏\(\mathrm{Fuk}(T^*X)\)を適切に定義して，\(X\)上の構成可能層の圏\(\mathsf{D}^\mathrm {b}_{{\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)との圏同値を示した．このような観点からシンプレクティック幾何やミラー対称性の文脈でも構成可能層はますます重要な対象であると認知されつつある．</p>
+</div></section>
+<h4 id="a0000000674">補足：\(\mu \)-stratification</h4>
+<p>ここでは上で「良い条件」と言ってごまかしたものについてもう少し詳しく説明します．正確に述べるためには余接束内の2つの錐状閉部分集合に対する新たな演算を導入する必要があります． </p>
+<section class="env env-definition" id="a0000000675"><h4 class="env-head"><span class="env-label">定義 3.3.12</span></h4><div class="env-body">
+<p>\(A\)と\(B\)を\(T^*X\)の錐状閉部分集合とする．このとき，\(T^*X\)の錐状閉部分集合\(A \operatorname{\widehat{+}}B\)を</p>
+<div class="display" id="a0000000676">
+  \[  A \operatorname{\widehat{+}}B \coloneqq \left\{  (z_0;\zeta _0) \in T^*X \; \middle |\;  \begin{aligned} &amp;  {A\text{内の点列}((x_n;\xi _n))_n\text{と}B\text{内の点列}((y_n;\eta _n))_n\text{が存在して}} \\ &amp;  {x_n \xrightarrow [n]{} z_0\text{，}y_n \xrightarrow [n]{} z_0\text{，}\xi _n+\eta _n \xrightarrow [n]{} \zeta _0\text{，}|x_n-y_n||\xi _n| \xrightarrow [n]{} 0\text{を満たす}} \end{aligned} \right\}   \]
+</div>
+<p> により定める．ここで点列は\(T^*X\)の共通の局所斉次座標\((x;\xi )\)を使ってあらわしたものである．</p>
+</div></section>
+<p>この演算は非特性条件がない場合のテンソル積・sheaf Homのマイクロ台の評価に使えます．すなわち，\(F,G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に対して</p>
+<div class="display" id="a0000000677">
+  \[  \operatorname{SS}(F \stackrel{\mathrm{L}}{\otimes }G) \subset \operatorname{SS}(F) \operatorname{\widehat{+}}\operatorname{SS}(G), \quad \operatorname{SS}(\mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,G)) \subset (-\operatorname{SS}(F)) \operatorname{\widehat{+}}\operatorname{SS}(G)  \]
+</div>
+<p> が成り立ちます．さらに\(A \cap (-B) \subset 0_X\)ならば\(A \operatorname{\widehat{+}}B =A+B\)なので，上の評価は命題 <a href="subsec-ss_operation.html#proposition:ss_tensor_hom">3.1.20</a>の一般化になっていることもわかります．また，この新たな演算を使うと\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)と\(X\)の部分多様体\(Y\)について</p>
+<div class="display" id="a0000000678">
+  \[  \operatorname{SS}(F_Y) \subset \operatorname{SS}(F) \operatorname{\widehat{+}}T^*_YX  \]
+</div>
+<p> という評価をチェックできます． </p>
+<p>さて，それではこの新たな演算\(\operatorname{\widehat{+}}\)を使って「良い条件」を満たすstratificationを定義しましょう． </p>
+<section class="env env-definition" id="a0000000679"><h4 class="env-head"><span class="env-label">定義 3.3.13</span><span class="env-title">\(\mu \)-stratification</span></h4><div class="env-body">
+<p> \(X=\bigsqcup _{\alpha \in A} X_\alpha \)を（劣解析的）stratificationとする．\(X_\beta \subset \overline{X_\alpha } \setminus X_\alpha \)ならば</p>
+<div class="display" id="a0000000680">
+  \[  (T^*_{X_\alpha }X \operatorname{\widehat{+}}T^*_{X_\beta }X) \cap \pi ^{-1}(X_\beta ) \subset T^*_{X_\beta }X  \]
+</div>
+<p> を満たすとき，このstratificationは<b class="bfseries">\(\mu \)-stratification</b>であるという．</p>
+</div></section>
+<p>\(\mu \)-stratification \(X=\bigsqcup _{\alpha \in A} X_\alpha \)に対して\(\bigsqcup _{\alpha \in A}T^*_{X_\alpha }X\)は\(T^*X\)の劣解析的isotropic錐状閉部分集合となります．実際，\(X_\beta \subset \overline{X_\alpha }\)ならば，条件から\(\overline{T^*_{X_\alpha }X} \cap \pi ^{-1}(X_\beta ) \subset T^*_{X_\beta }X\)となるからです． </p>
+<p>さて，\(X=\bigsqcup _{\alpha \in A} X_\alpha \)を\(\mu \)-stratification，\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)とします．このとき，上で述べたことから\(\operatorname{SS}(F_{X_\alpha }) \subset \operatorname{SS}(F) \operatorname{\widehat{+}}T^*_{X_\alpha }X\)なので，\(\mu \)-stratificationの条件から</p>
+<div class="display" id="a0000000681">
+  \[  \operatorname{SS}(F_{X_\alpha }) \cap \pi ^{-1}(X_\alpha ) \subset T^*_{X_\alpha }X  \]
+</div>
+<p> となることがわかります．もし\(F\)が\(\operatorname{SS}(F) \subset \bigsqcup _{\alpha \in A} T^*_{X_\alpha }X\)を満たすならば命題 <a href="subsec-ss_operation.html#proposition:ss_push">3.1.14</a>の閉埋め込みの場合を使うことで\(\operatorname{SS}(F|_{X_\alpha }) \subset 0_{X_\alpha }\)が得られます．これが上で使ったことなのでした．逆に任意の\(n \in \mathbb {Z}\)と\(\alpha \in A\)に対して\(H^n(F)|_{X_\alpha }\)が局所定数層のときに\(\operatorname{SS}(F) \subset \bigsqcup _{\alpha \in A} T^*_{X_\alpha }X\)であることも\(\mu \)-stratificationの条件を使うことで示せます． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="section-constructible.html"><small>前</small>3.3 構成可能層</a><a class="next" href="subsec-stratified_morse.html"><small>次</small>3.3.2 Stratifiedモース理論と超局所層理論</a></nav></main></div>
+</body>
+</html>

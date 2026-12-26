@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.2.2 Fourier–Sato変換 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html" aria-current="page"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-microlocal.html">3 超局所層理論</a> › <a href="section-specialization_microlocalization.html">3.2 層の特殊化と超局所化・\(\mu hom\)函手</a></p><div class="title-row"><h1 id="subsec:fourier_sato"><span class="num">3.2.2</span> Fourier–Sato変換</h1></div><article>
+
+<p>函数に対する普通のFourier変換は\(\mathbb {R}^n_x\)上の函数を周波数空間\(\mathbb {R}^n_\omega \)上の函数に変換するもので，定数倍（と変数の線形変換）を除いて</p>
+<div class="display" id="a0000000606">
+  \[  \hat{f}(\omega ) \coloneqq \int _{\mathbb {R}^n} f(x) e^{-\sqrt{-1} \langle x, \omega \rangle } dx  \]
+</div>
+<p> で定義されたのでした．これは\(\mathbb {R}^n_x \times \mathbb {R}^n_\omega \)上の函数\(e^{-\sqrt{-1} \langle x, \omega \rangle }\)を核函数とした積分変換で，適当な意味で\(\mathbb {R}^n_x\)上の函数と\(\mathbb {R}^n_\omega \)上の函数の一対一対応を与えていました．この対応の層理論における類似物はいろいろと考えられていますが，ここではベクトル束\(E\)上の錐状層の圏とその双対ベクトル束\(E^*\)上の錐状層の圏との間の圏同値を与えるFourier–Sato変換を説明します．あとではFourier–Sato変換は法束\(T_MX\)上の特殊化を変換して余法束\(T^*_MX\)上の錐状層を得るために使われます． </p>
+<p>\(\tau \colon E \to X\)を階数\(r\)の実ベクトル束として，\(\pi \colon E^* \to X\)でその双対ベクトル束をあらわします．次の引き戻しの図式を考えます：</p>
+<div class="display diagram"><img alt="\xymatrix{
+    &amp; E \times_X E^* \ar[ld]_-{p_1} \ar[rd]^-{p_2} &amp; \\
+    E \ar[rd]_-{\tau} &amp; &amp; E^* \ar[ld]^-{\pi} \\
+    &amp; X. &amp;
+}" loading="lazy" src="img/ddac584c85d3d.svg" style="width:15.38em"/></div>
+<p> 普通のFourier変換との類似で\(E \times _X E^*\)上の層を使って層の意味での積分変換を考えます．\(E \times _X E^*\)の2つの部分集合\(P_+\)と\(P_-\)を</p>
+<div class="display" id="a0000000607">
+  \begin{align*}  P_+ &amp;  \coloneqq \{  (v,\xi ) \in E \times _X E^* \mid \langle v, \xi \rangle \ge 0 \} , \\ P_- &amp;  \coloneqq \{  (v,\xi ) \in E \times _X E^* \mid \langle v, \xi \rangle \le 0 \}  \end{align*}
+</div>
+<p> により定めて，\(E \times _X E^*\)上の層\(\mathbf{k}_{P_\pm }\)を核として使います．つまり\(p_1\)で\(F \in \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_E)\)を\(E \times _X E^*\)に引き戻して\(\mathbf{k}_{P_-}\)をテンソルして\(p_2\)で固有順像をとることで\(\mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{E^*})\)の対象が得られます．\(p_1\)と<span class="nobr">\(p_2\)，</span>\(P_-\)と\(P_+\)をそれぞれ入れ替えることによって逆の変換も得られます．\(\mathbf{k}_{P_\pm }\)が通常のFourier変換における核函数\(e^{\pm \sqrt{-1} \langle x, \omega \rangle }\)の類似というわけです．実は\(F \in \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_E)\)に対して，同型</p>
+<div class="display" id="a0000000608">
+  \[  \mathrm{R}{p_2}_! (p_1^{-1}F)_{P_-} \simeq \mathrm{R}{p_2}_* \mathrm{R}\Gamma _{P_+}(p_1^{-1}F) \in \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{E^*})  \]
+</div>
+<p> が成り立つことがチェックできます．同様にして\(G \in \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{E^*})\)に対して，同型</p>
+<div class="display" id="a0000000609">
+  \[  \mathrm{R}{p_1}_! (p_2^!G)_{P_+} \simeq \mathrm{R}{p_1}_* \mathrm{R}\Gamma _{P_-}(p_2^!G) \in \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{E})  \]
+</div>
+<p> が成り立ちます．ここで\(p_2\)は位相的沈めこみなので\(p_2^!\)は相対向き付け層とシフトを除いて\(p_2^{-1}\)と一致しています．つまりこちらも基本的にはシフトを除いて引き戻し・核函数のテンソル・固有順像の合成で積分変換が行われていると考えてよいです． </p>
+<section class="env env-definition" id="a0000000610"><h4 class="env-head"><span class="env-label">定義 3.2.8</span><span class="env-title">Fourier–Sato変換</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_E)\)に対して</p>
+<div class="display" id="a0000000611">
+  \[  F^\wedge \coloneqq \mathrm{R}{p_2}_! (p_1^{-1}F)_{P_-} \simeq \mathrm{R}{p_2}_* \mathrm{R}\Gamma _{P_+}(p_1^{-1}F) \in \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{E^*})  \]
+</div>
+<p> と定めて，\(F^\wedge \)を\(F\)の<b class="bfseries">Fourier–Sato変換</b>（Fourier–Sato transform）と呼ぶ．また，\(G \in \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{E^*})\)に対して</p>
+<div class="display" id="a0000000612">
+  \[  G^\vee \coloneqq \mathrm{R}{p_1}_! (p_2^!G)_{P_+} \simeq \mathrm{R}{p_1}_* \mathrm{R}\Gamma _{P_-}(p_2^!G) \in \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{E})  \]
+</div>
+<p> と定めて，\(G^\vee \)を\(G\)の<b class="bfseries">逆Fourier–Sato変換</b>（inverse Fourier–Sato transform）と呼ぶ．</p>
+</div></section>
+<p>さて，このように変換を定めると，同型を通じてFourier–Sato変換・逆変換が互いに随伴であることがわかるので，次が示せます． </p>
+<section class="env env-theorem" id="a0000000613"><h4 class="env-head"><span class="env-label">定理 3.2.9</span><span class="env-title">Fourier–Sato変換はベクトル束とその双対上の錐状層の圏の間の圏同値を誘導</span></h4><div class="env-body">
+<p> 2つの函手</p>
+<div class="display" id="a0000000614">
+  \begin{align*}  (\ast )^\wedge &amp;  \colon \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{E}) \to \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{E^*}), \\ (\ast )^\vee &amp;  \colon \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{E^*}) \to \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{E}) \end{align*}
+</div>
+<p> は圏同値を与え，互いに逆である．</p>
+</div></section>
+<p>開部分集合上の切断と閉部分集合に台を持つ相対コホモロジーは様々なところで双対の関係になっていました．Fourier–Sato変換によってもこれらが入れ替わるというのが次の命題です．ベクトル束の錐状部分集合が凸であるとは各ファイバーとの共通部分が凸であることをいい，固有であるとは各ファイバーとの共通部分が直線を含まないことをいいます．\(E\)の部分集合\(A\)に対して，その双対集合\(A^\circ \)を</p>
+<div class="display" id="a0000000615">
+  \[  A^\circ \coloneqq \{  \xi \in E^* \mid \pi (\xi ) \in \tau (A), \langle v, \xi \rangle \ge 0 \  (\forall v \in \tau ^{-1}\pi (\xi ) \cap A) \}   \]
+</div>
+<p> によって定めます．\(A^\circ \)は常に錐状集合になることに注意しましょう． </p>
+<section class="env env-proposition" id="a0000000616"><h4 class="env-head"><span class="env-label">命題 3.2.10</span><span class="env-title">Fourier–Sato変換と切断の関係</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_E)\)とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(U\)を\(E^*\)の凸開部分集合とすると，同型</p>
+<div class="display" id="a0000000617">
+  \[  \mathrm{R}\Gamma (U;F^\wedge ) \simeq \mathrm{R}\Gamma _{U^\circ }(E;F)  \]
+</div>
+<p> が成り立つ．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(A\)を\(E^*\)の零切断を含む凸固有錐状閉部分集合とすると，同型</p>
+<div class="display" id="a0000000618">
+  \[  \mathrm{R}\Gamma _{A}(E^*;F^\wedge ) \simeq \mathrm{R}\Gamma (\operatorname{Int}(-A^{\circ });F) \otimes \mathrm{or}_{\tau }[-r]  \]
+</div>
+<p> が成り立つ．ここで\(\mathrm{or}_{\tau }=\mathrm{or}_{E/X}=H^{-r}(\tau ^!\mathbf{k}_X)\)は\(\tau \colon E \to X\)に関する相対向き付け層である．</p>
+</li>
+</ol>
+</div></section>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-specialization.html"><small>前</small>3.2.1 層の特殊化</a><a class="next" href="subsec-microlocalization.html"><small>次</small>3.2.3 層の超局所化</a></nav></main></div>
+</body>
+</html>

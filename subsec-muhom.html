@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.2.4 μhom函手 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html" aria-current="page"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-microlocal.html">3 超局所層理論</a> › <a href="section-specialization_microlocalization.html">3.2 層の特殊化と超局所化・\(\mu hom\)函手</a></p><div class="title-row"><h1 id="subsec:muhom"><span class="num">3.2.4</span> \(\mu hom\)函手</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>この小節では超局所化函手の拡張となる\(\mu hom\)函手を導入して，その性質を調べます．\(\mu hom\)は\(X\)上の2つの層から余接束\(T^*X\)上の層を作る操作で，その台は2つの層のマイクロ台と関係しています．このことより\(\mu hom\)は超局所圏からの函手を誘導することがわかり，さらに強く\(\mu hom\)の\(p \in T^*X\)での茎が超局所圏\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X;p)\)のHomを回復することが示せます．超局所圏のHomは定義からは計算が難しいですが，\(\mu hom\)は具体的に構成されているので多くの場合に計算が可能であることが良い点のひとつです． </p>
+<h4 id="a0000000630">\(\mu hom\)函手の定義</h4>
+<p>ともかく\(\mu hom\)函手の定義を与えて，それから基本的な性質を見てみることにしましょう．\(\delta \colon X \to X \times X, x \mapsto (x,x)\)を対角射として\(\Delta \coloneqq \delta (X)=\{ (x,x) \in X \times X\} \)を\(X \times X\)の対角集合とします．局所的には\(T^*_{\Delta }(X \times X)=\{  (x,x;\xi ,-\xi ) \in T^*(X \times X) \mid (x;\xi ) \in T^*X \} \)となるので，<b class="bfseries">第1射影</b>\(T^*_{\Delta }(X \times X) \to T^*X\)によって\(T^*_{\Delta }(X \times X)\)と\(T^*X\)を同一視します．さらに\(q_1, q_2 \colon X \times X \to X\)をそれぞれ第1・第2射影とします． </p>
+<section class="env env-definition" id="a0000000631"><h4 class="env-head"><span class="env-label">定義 3.2.15</span><span class="env-title">\(\mu hom\)</span></h4><div class="env-body">
+<p> \(F, G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に対して，</p>
+<div class="display" id="a0000000632">
+  \[  \mu hom(F,G) \coloneqq \mu _\Delta (\mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}F,q_1^!G)) \in \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{T^*X})  \]
+</div>
+<p> と定める．これは<b class="bfseries">\(\mu hom\)函手</b>（\(\mu hom\) functor）</p>
+<div class="display" id="a0000000633">
+  \[  \mu hom \colon \mathsf{D}^\mathrm {b}(\mathbf{k}_X)^{\mathrm{op}} \times \mathsf{D}^\mathrm {b}(\mathbf{k}_X) \to \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{T^*X})  \]
+</div>
+<p> を定める．</p>
+</div></section>
+<p>超局所化の性質から次の\(\mu hom\)に関する重要な性質が得られます． </p>
+<section class="env env-proposition" id="proposition:muhom_projection"><h4 class="env-head"><a class="env-label" href="#proposition:muhom_projection">命題 3.2.16</a><span class="env-title">\(\mu hom\)の零切断への射影は\(\mathop{\mathrm{R}\mathcal{H}om}\nolimits \)</span></h4><div class="env-body">
+<p> \(F,G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)とする．このとき，同型</p>
+<div class="display" id="a0000000634">
+  \[  \mathrm{R}\pi _* \mu hom(F,G) \simeq \mu hom(F,G)|_{X} \simeq \mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,G)  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000635"><summary>証明</summary><div class="proof-body">
+<p>定理 <a href="subsec-microlocalization.html#theorem:microlocalization">3.2.12</a>の(iii)より</p>
+<div class="display" id="a0000000636">
+  \begin{align*}  \mathrm{R}\pi _* \mu hom(F,G) &amp;  \simeq \mathrm{R}\pi _* \mu _\Delta \mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}F,q_1^!G) \\ &amp;  \simeq \mathrm{R}\Gamma _\Delta (\mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}F,q_1^!G))|_\Delta \end{align*}
+</div>
+<p> が得られる．ここで同一視により\(\pi \)は射影\(T^*_\Delta (X \times X) \to \Delta \)の意味でも用いた．すると閉埋め込みの場合の上付きびっくりの計算より\(\delta ^{-1} \circ \mathrm{R}\Gamma _\Delta \simeq \delta ^!\)だから，命題 <a href="subsec-upper_shriek_properties.html#proposition:upper_shriek_sheaf_hom">2.3.9</a>（とその直後の注意）によって，これはさらに</p>
+<div class="display" id="a0000000637">
+  \[  \delta ^! \mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}F,q_1^!G) \simeq \mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,G)  \]
+</div>
+<p> と同型である．</p>
+</div></details>
+<p>さらに\(\mu hom\)は次のように超局所化函手の一般化にもなっています．この証明は超局所化の函手的性質から示せますが，前小節でそれをすっ飛ばしたので証明は述べません． </p>
+<section class="env env-proposition" id="proposition:muhom_microlocalization"><h4 class="env-head"><a class="env-label" href="#proposition:muhom_microlocalization">命題 3.2.17</a><span class="env-title">超局所化は\(\mu hom\)から回復可能</span></h4><div class="env-body">
+<p> <span class="nobr">\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)，</span>\(M\)を\(X\)の閉部分多様体とする．このとき，\(i \colon T^*_MX \hookrightarrow T^*X\)を余法束の埋め込みとすると，同型</p>
+<div class="display" id="a0000000638">
+  \[  \mu hom(\mathbf{k}_M,F) \simeq i_* \mu _M(F)  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<p>\(\mu hom\)の台とマイクロ台の関係は期待していた通り次のようになります． </p>
+<section class="env env-proposition" id="proposition:muhom_support"><h4 class="env-head"><a class="env-label" href="#proposition:muhom_support">命題 3.2.18</a><span class="env-title">\(\mu hom\)の台とマイクロ台</span></h4><div class="env-body">
+<p> \(F,G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)とする．このとき，</p>
+<div class="display" id="a0000000639">
+  \[  \operatorname {Supp}(\mu hom(F,G)) \subset \operatorname{SS}(F) \cap \operatorname{SS}(G)  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000640"><summary>証明</summary><div class="proof-body">
+<p>補題 <a href="subsec-ss_operation.html#lemma:product_ss">3.1.19</a>の(ii)の直積上のsheaf Homのマイクロ台の評価より，</p>
+<div class="display" id="a0000000641">
+  \[  \operatorname{SS}(\mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}F,q_1^!G)) \subset \operatorname{SS}(G) \times (-\operatorname{SS}(F))  \]
+</div>
+<p> となる．ゆえに，第1射影\(T^*_{\Delta }(X \times X) \xrightarrow {\sim }T^*X\)によって同一視していることに注意して命題 <a href="subsec-microlocalization.html#proposition:microlocalization_support">3.2.13</a>の超局所化の台の評価を使うと</p>
+<div class="display" id="a0000000642">
+  \[  \operatorname {Supp}(\mu hom(F,G)) \subset T^*_\Delta (X \times X) \cap (\operatorname{SS}(G) \times (-\operatorname{SS}(F))) = \operatorname{SS}(F) \cap \operatorname{SS}(G)  \]
+</div>
+<p> が得られる．</p>
+</div></details>
+<p>上の証明を見ると，第1射影\(T^*_{\Delta }(X \times X) \xrightarrow {\sim }T^*X\)による同一視によって命題の主張が成り立つように，\(\mu hom\)の定義で一見不自然な\(\mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}F,q_1^!G)\)を用いたことが理解できると思います． </p>
+<p>次のように\(\mu hom\)の茎も計算することができますが，面倒なので飛ばしても構いません．証明には超局所化の茎の計算公式（定理 <a href="subsec-microlocalization.html#theorem:microlocalization">3.2.12</a>の(i)）を使って頑張ります．第<a href="subsec-ss_operation.html">3.1.2</a>小節で有限次元ベクトル空間\(E\)内の閉凸錐\(\gamma \)に対して，超局所切り落とし函手\(P_\gamma \colon \mathsf{D}^\mathrm {b}(\mathbf{k}_E) \to \mathsf{D}^\mathrm {b}_{E \times \gamma ^\circ }(\mathbf{k}_E)\)を定義したことを思い出しましょう． </p>
+<section class="env env-proposition" id="proposition:muhom_stalk"><h4 class="env-head"><a class="env-label" href="#proposition:muhom_stalk">命題 3.2.19</a><span class="env-title">\(\mu hom\)の茎</span></h4><div class="env-body">
+<p> \(E\)を有限次元実ベクトル空間，\((x_0;\xi _0) \in T^*E\)として，\(F,G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_E)\)とする．このとき，同型</p>
+<div class="display" id="a0000000643">
+  \[  H^n(\mu hom(F,G))_{(x_0;\xi _0)} \simeq \varinjlim _{U,\gamma } H^n(U; \mathop{\mathrm{R}\mathcal{H}om}\nolimits (P_\gamma (F_U),G))  \]
+</div>
+<p> が成り立つ．ここで\(U\)は\(x_0\)の開近傍をわたり，\(\gamma \)は\(\gamma \subset \{ v \in E \mid \langle v, \xi _0 \rangle \gt 0 \}  \cup \{ 0\} \)を満たす閉凸固有錐をわたる．</p>
+</div></section>
+<h4 id="a0000000644">超局所圏との関係</h4>
+<p>次に\(\mu hom\)と第<a href="subsec-microlocalized_cat.html">3.1.4</a>小節で導入した超局所圏\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X;\Omega )\)の関係について調べていきましょう． </p>
+<p>まず，\(\mu hom\)が超局所圏からの函手を誘導することを見ましょう．\(\Omega \)を\(T^*X\)の部分集合とします．もし\(F, G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)が\(\operatorname{SS}(F) \cap \Omega =\emptyset \)または\(\operatorname{SS}(G) \cap \Omega =\emptyset \)を満たしたとすると，命題 <a href="subsec-muhom.html#proposition:muhom_support">3.2.18</a>から\(\mu hom(F,G)|_{\Omega } \simeq 0\)となることがわかります．特に\(\mu hom\)は\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X;\Omega )^{\mathrm{op}} \times \mathsf{D}^\mathrm {b}(\mathbf{k}_X;\Omega )\)から\(\mathsf{D}^\mathrm {b}(\mathbf{k}_\Omega )\)への函手を引き起こします．これも\(\mu hom \colon \mathsf{D}^\mathrm {b}(\mathbf{k}_X;\Omega )^{\mathrm{op}} \times \mathsf{D}^\mathrm {b}(\mathbf{k}_X;\Omega ) \to \mathsf{D}^\mathrm {b}(\mathbf{k}_\Omega )\)と書いてしまいます． </p>
+<p>さて，命題 <a href="subsec-muhom.html#proposition:muhom_projection">3.2.16</a>から</p>
+<div class="display" id="a0000000645">
+  \begin{align*}  \operatorname {Hom}_{\mathsf{D}^\mathrm {b}(\mathbf{k}_X)}(F,G) &amp;  \simeq H^0 \mathrm{R}\Gamma (X;\mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,G)) \\ &amp;  \simeq H^0 \mathrm{R}\Gamma (X; \mathrm{R}\pi _* \mu hom(F,G)) \\ &amp;  \simeq H^0(T^*X; \mu hom(F,G)) \end{align*}
+</div>
+<p> が得られますが，これは\(T^*X\)の部分集合\(\Omega \)に対して射</p>
+<div class="display" id="a0000000646">
+  \[  \operatorname {Hom}_{\mathsf{D}^\mathrm {b}(\mathbf{k}_X;\Omega )}(F,G) \to H^0(\Omega ;\mu hom(F,G))  \]
+</div>
+<p> を引き起こします．実際，\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)の射\(\psi \colon G \to G'\)が\(\Omega \)上同型，すなわち\(\psi \)の写像錐のマイクロ台が\(\Omega \)と交わらなければ，完全三角を考えることによって\(\mu hom(F,G)|_\Omega \xrightarrow {\sim }\mu hom(F,G')|_\Omega \)が成り立つからです．この射は一般には同型ではないのですが，\(\Omega \)が一点\(p\)の場合は次のように同型が成り立ちます．証明は超局所切り落としの考え方が活躍します． </p>
+<section class="env env-theorem" id="theorem:muhom_microlocal_cat"><h4 class="env-head"><a class="env-label" href="#theorem:muhom_microlocal_cat">定理 3.2.20</a><span class="env-title">\(\mu hom\)の茎は一点での超局所圏の\(\operatorname {Hom}\)</span></h4><div class="env-body">
+<p> <span class="nobr">\(F,G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)，</span>\(p \in T^*X\)とする．このとき，同型</p>
+<div class="display" id="a0000000647">
+  \[  \operatorname {Hom}_{\mathsf{D}^\mathrm {b}(\mathbf{k}_X;p)}(F,G) \xrightarrow {\sim }H^0(\mu hom(F,G))_p  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000648"><summary>証明（概略）</summary><div class="proof-body">
+<p> \(p \in 0_X\)のときは両辺とも\(\operatorname {Hom}_{\mathsf{D}^\mathrm {b}(\mathbf{k}_U)}(F,G)\)の\(U\)が\(X\)内の\(p\)の開近傍をわたる際の帰納極限だからよい． </p>
+<p>\(p=(x_0;\xi _0) \in \mathring {T}^*X=T^*X \setminus 0_X\)とすると，命題 <a href="subsec-muhom.html#proposition:muhom_stalk">3.2.19</a>より</p>
+<div class="display" id="a0000000649">
+  \begin{align*}  H^0(\mu hom(F,G))_{(x_0;\xi _0)} &amp;  \simeq \varinjlim _{U,\gamma } H^0(U; \mathop{\mathrm{R}\mathcal{H}om}\nolimits (P_\gamma (F_U),G)) \\ &amp;  \simeq \varinjlim _{U,\gamma } \operatorname {Hom}_{\mathsf{D}^\mathrm {b}(\mathbf{k}_X)}(P_\gamma (F_U)_U,G) \end{align*}
+</div>
+<p> が成り立つ．ここで\(U\)と\(\gamma \)は命題 <a href="subsec-muhom.html#proposition:muhom_stalk">3.2.19</a>の条件を満たすようにわたる．定理の射を\(\Xi \)とする．まず\(\Xi \)が単射であることを示す．\(\Xi (\phi )=0\)であるとすると，ある\(U\)と\(\gamma \)が存在して合成射\(P_\gamma (F_U)_U \to F \xrightarrow {\phi } G\)が\(0\)となる．ここで超局所切り落としの性質（定理 <a href="subsec-ss_operation.html#theorem:microlocal_cut-off">3.1.21</a>）より，射\(P_\gamma (F_U)_U \to F\)は\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X;p)\)における同型なので，\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X;p)\)において\(\phi \)は\(0\)となる．次に\(\Xi \)の全射性を示す．\(\psi \in H^0(\mu hom(F,G))_{p}\)とすると，ある<span class="nobr">\(U\)，</span><span class="nobr">\(\gamma \)，</span>\(\alpha \in \operatorname {Hom}_{\mathsf{D}^\mathrm {b}(\mathbf{k}_X)}(P_\gamma (F_U)_U,G)\)が存在して\(\psi \)を代表する．再び超局所切り落としの性質から射\(P_\gamma (F_U)_U \to F\)は\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X;p)\)における同型なので，\(\alpha \)は\(\operatorname {Hom}_{\mathsf{D}^\mathrm {b}(\mathbf{k}_X;p)}(F,G)\)の元を定め，この元の\(\Xi \)による像が\(\psi \)である．</p>
+</div></details>
+<p>定理で大事なことは，右辺の\(\mu hom\)は具体的な層による操作で構成されたのでしばしば計算可能になるということです．左辺は圏論的超局所化で構成されたHom集合なので一般には難しいものですが，これを具体的に構成された\(\mu hom\)の茎で計算できるというのがうれしいことなのです． </p>
+<p>この定理を用いると\(\mu hom\)の台とマイクロ台との関係について命題 <a href="subsec-muhom.html#proposition:muhom_support">3.2.18</a>よりもさらに強いことが言えます．\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に対して，\(\operatorname {Hom}_{\mathsf{D}^\mathrm {b}(\mathbf{k}_X)}(F,F) \simeq H^0 \mathrm{R}\Gamma (T^*X;\mu hom(F,F))\)であったことを思い出しましょう．これによって射</p>
+<div class="display" id="a0000000650">
+  \[  \operatorname {Hom}_{\mathsf{D}^\mathrm {b}(\mathbf{k}_X)}(F,F) \to \Gamma (T^*X;H^0(\mu hom(F,F)))  \]
+</div>
+<p> が得られます．この射による\(\operatorname {id}_F \in \operatorname {Hom}_{\mathsf{D}^\mathrm {b}(\mathbf{k}_X)}(F,F)\)の像を\(s \in \Gamma (T^*X;H^0(\mu hom(F,F)))\)と書きます． </p>
+<section class="env env-proposition" id="proposition:muhom_ss"><h4 class="env-head"><a class="env-label" href="#proposition:muhom_ss">命題 3.2.21</a><span class="env-title">マイクロ台は\(\mu hom\)から回復可能</span></h4><div class="env-body">
+<p> 上の状況で</p>
+<div class="display" id="a0000000651">
+  \[  \operatorname{supp}(s) = \operatorname {Supp}(\mu hom(F,F))=\operatorname{SS}(F)  \]
+</div>
+<p> が成り立つ．特に</p>
+<div class="display" id="a0000000652">
+  \[  p \not\in \operatorname{SS}(F) \iff \mu hom(F,F)_p \simeq 0  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000653"><summary>証明</summary><div class="proof-body">
+<p>\(\operatorname{supp}(s) \subset \operatorname {Supp}(\mu hom(F,F))\)であり，命題 <a href="subsec-muhom.html#proposition:muhom_support">3.2.18</a>から\(\operatorname {Supp}(\mu hom(F,F)) \subset \operatorname{SS}(F)\)もわかる．\(\operatorname{SS}(F) \subset \operatorname{supp}(s)\)を示す．\(p \in T^*X\)が\(p \not\in \operatorname{supp}(s)\)を満たしたとする．すると\(s_p=0\)なので，定理 <a href="subsec-muhom.html#theorem:muhom_microlocal_cat">3.2.20</a>より\(\operatorname {id}_F \in \operatorname {Hom}_{\mathsf{D}^\mathrm {b}(\mathbf{k}_X;p)}(F,F)\)は\(0\)である．ゆえに\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X;p)\)において\(F \simeq 0\)となり，これは\(p \not\in \operatorname{SS}(F)\)を意味する．</p>
+</div></details>
+<p>上の命題 <a href="subsec-muhom.html#proposition:muhom_ss">3.2.21</a>はマイクロ台の包合性定理（定理 <a href="subsec-involutivity.html#theorem:involutivity">3.1.24</a>）を示す際にも用いられます．すなわち，\(\operatorname{SS}(F)\)が包合的であることを示すのに\(\mu hom(F,F)\)の台を調べるのです．部分集合を台として持つ層を構成しておいて，その層について調べるというアイデアなのです． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-microlocalization.html"><small>前</small>3.2.3 層の超局所化</a><a class="next" href="sect0010.html"><small>次</small> まとめ</a></nav></main></div>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.3.3 近接・消滅サイクル – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html" aria-current="page"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-microlocal.html">3 超局所層理論</a> › <a href="section-constructible.html">3.3 構成可能層</a></p><div class="title-row"><h1 id="subsec:nearby_vanishing_cycles"><span class="num">3.3.3</span> 近接・消滅サイクル</h1></div><article>
+
+<p>この小節では近接・消滅サイクルについて説明したいと思います．第<a href="section-specialization_microlocalization.html">3.2</a>節で特殊化\(\nu _M\)・超局所化\(\mu _M\)という操作を導入しましたが，すべてが複素の状況だとこれらの操作を別のやり方で定式化することができ，特異点論などの分野でよく現れます．ここではそれらの操作である近接・消滅サイクル函手を導入して，これまで説明した超局所層理論とのつながりを説明します．この小節は<span class="cite">[<a href="sect0013.html#KS90">KS90</a>]</span>に加えてDimca <span class="cite">[<a href="sect0013.html#dimca2004sheaves">Dim04</a>]</span>と竹内 <span class="cite">[<a href="sect0013.html#takeuchi">竹17</a>]</span>も参考にしました． </p>
+<p>この小節では\(X\)を\(N\)次元の複素多様体とします． </p>
+<h4 id="a0000000688">\(\mathbb {C}\)構成可能層</h4>
+<p>第<a href="subsec-constructible_ss.html">3.3.1</a>小節で説明した構成可能層は実解析的多様体上のものでしたが，複素多様体上ではその複素構造に応じた構成可能層を考えることができます．まずこれについて簡単に説明します． </p>
+<p>いま\(X\)は複素多様体なので，\(T^*X\)には\(\mathbb {C}^\times \)の作用が入ります．\(T^*X\)の閉解析的部分集合\(\Lambda \)が錐状であることと\(\Lambda \)が\(\mathbb {C}^\times \)作用で不変であることは同値であることがチェックできます．また，\(X\)の\(\mu \)-stratification \(X=\bigsqcup _{\alpha \in A} X_\alpha \)が複素\(\mu \)-stratificationであるとは各\(X_\alpha \)が\(X\)の複素部分多様体となることをいいます．すると，弱\(\mathbb {R}\)構成可能層の特徴づけの類似として次が得られます． </p>
+<section class="env env-theorem" id="a0000000689"><h4 class="env-head"><span class="env-label">定理 3.3.16</span><span class="env-title">複素版の弱構成可能層の超局所的特徴づけ</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に対して次の3条件は同値である：</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p>ある複素\(\mu \)-stratification \(X=\bigsqcup _{\alpha \in A} X_\alpha \)が存在して任意の\(n \in \mathbb {Z}\)と\(\alpha \in A\)に対して\(H^n(F)|_{X_\alpha }\)が局所定数層となる．</p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>\(\operatorname{SS}(F)\)は\(T^*X\)の解析的ラグランジュ錐状閉部分集合である．</p>
+</li>
+<li class="labeled"><span class="item-label">(3)</span><p>\(F \in \mathsf{D}^\mathrm {b}_{{\text{w-}\mathbb {R}\text{-c}}}(\mathbf{k}_X)\)であり，\(\operatorname{SS}(F)\)は\(\mathbb {C}^\times \)の作用で不変である．</p>
+</li>
+</ul>
+</div></section>
+<section class="env env-definition" id="a0000000690"><h4 class="env-head"><span class="env-label">定義 3.3.17</span><span class="env-title">（弱）\(\mathbb {C}\)構成可能層</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(F\)が<b class="bfseries">弱\(\mathbb {C}\)構成可能</b>（weakly \(\mathbb {C}\)-constructible）であるとは\(F\)が上の定理の同値な条件を満たすことをいう．弱\(\mathbb {C}\)構成可能層からなる\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)の充満部分圏を\(\mathsf{D}^\mathrm {b}_{{\text{w-}\mathbb {C}\text{-c}}}(\mathbf{k}_X)\)であらわす．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(F\)が弱\(\mathbb {C}\)構成可能であり，さらに任意の\(x \in X\)と\(n \in \mathbb {Z}\)に対して\(H^n(F)_x\)が有限次元ベクトル空間となるとき，\(F\)は<b class="bfseries">\(\mathbb {C}\)構成可能</b>（\(\mathbb {C}\)-constructible）であるという．\(\mathbb {C}\)構成可能層からなる\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)の充満部分圏を\(\mathsf{D}^\mathrm {b}_{{\mathbb {C}\text{-c}}}(\mathbf{k}_X)\)であらわす．</p>
+</li>
+</ol>
+</div></section>
+<p>たとえば複素多様体\(X\)の解析的部分集合\(V\)に対して\(\mathbf{k}_V\)は\(\mathbb {C}\)構成可能層となります．定理の弱構成可能性の超局所的特徴づけと超局所層理論のモース理論的な議論を用いることで，命題 <a href="subsec-constructible_ss.html#proposition:constructible_closed">3.3.10</a>と同様に（弱）\(\mathbb {C}\)構成可能層の圏は層の演算で閉じていることも示すことができます． </p>
+<section class="env env-remark" id="a0000000691"><h4 class="env-head"><span class="env-label">注意 3.3.18</span><span class="env-title">ホロノミック\(\mathcal{D}\)加群の解複体</span></h4><div class="env-body">
+<p> 連接\(\mathcal{D}_X\)加群\(\mathcal{M}\)がホロノミックであるとは，その特性多様体\(\operatorname{char}(\mathcal{M})\)が\(T^*X\)の解析的ラグランジュ部分多様体となることをいう．例 <a href="subsec-ss_definition.html#example:ss_dmod">3.1.10</a>で見たように\(\operatorname{SS}(\mathop{\mathrm{R}\mathcal{H}om}\nolimits _{\mathcal{D}_X}(\mathcal{M},\mathcal{O}_X))=\operatorname{char}(\mathcal{M})\)なので，\(\mathop{\mathrm{R}\mathcal{H}om}\nolimits _{\mathcal{D}_X}(\mathcal{M},\mathcal{O}_X)\)は構成可能層である．</p>
+</div></section>
+<h4 id="a0000000692">構成可能層の近接・消滅サイクル</h4>
+<p>ここではまず近接・消滅サイクルを天下り的に定義して，あとでMilnorファイバーや特殊化・超局所化とのつながりを見ていくことにしましょう． </p>
+<p>\(X\)を\(N\)次元の複素多様体として\(f \colon X \to \mathbb {C}\)を正則函数とします．\(Y \coloneqq f^{-1}(0)\)として，\(i \colon Y \hookrightarrow X\)で埋め込みをあらわします．\(p \colon \tilde{\mathbb {C}}^*=\mathbb {C}\to \mathbb {C}, t \mapsto \exp (2\pi \sqrt{-1}t)\)を\(\mathbb {C}^*=\mathbb {C}\setminus \{ 0\} \)の普遍被覆と埋め込みの合成として，\(\tilde{X}^* \coloneqq X \times _\mathbb {C}\tilde{\mathbb {C}}^*\)と定めます．\(\tilde{p} \colon \tilde{X}^* \to X\)を\(p\)に付随する射影とすると，次の四角がファイバー積になる図式が得られます：</p>
+<div class="display diagram"><img alt="\xymatrix{
+    &amp; \tilde{X}^* \ar[r] \ar[d]_-{\tilde{p}} &amp; \tilde{\bC}^* \ar[d]^-{p} \\
+    Y \ar@{^{(}-&gt;}[r]_-{i} &amp; X \ar[r]_-{f} &amp; \bC.
+}" loading="lazy" src="img/dd07d6b250d4d.svg" style="width:12.31em"/></div>
+<p> \(\tilde{p}\)のファイバーは\(0\)次元なので\(\tilde{p}_!\)は完全函手となることに注意しましょう． </p>
+<section class="env env-definition" id="a0000000693"><h4 class="env-head"><span class="env-label">定義 3.3.19</span><span class="env-title">近接サイクル</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に対して</p>
+<div class="display" id="a0000000694">
+  \[  \psi _f(F) \coloneqq i^{-1} \mathrm{R}\tilde{p}_* \tilde{p}^{-1} F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_{Y})  \]
+</div>
+<p> と定めて，\(F\)の\(f\)による<b class="bfseries">近接サイクル</b>（nearby cycle）と呼ぶ．</p>
+</div></section>
+<p>函手\(\psi _f \colon \mathsf{D}^\mathrm {b}(\mathbf{k}_X) \to \mathsf{D}^\mathrm {b}(\mathbf{k}_Y)\)は近接サイクル函手と呼ばれます．随伴から自然な射\(i^{-1}F \to \psi _f(F)\)が定まることにも注意しましょう．基本的には消滅サイクルはこの自然な射の写像錐のことで，そのように定義している本も多いのですが，以下では<span class="cite">[<a href="sect0013.html#KS90">KS90</a>]</span>に従って具体的に定義するやり方をとります． </p>
+<p>\(\tilde{p}\)に関しては\(\tilde{p}^! \simeq \tilde{p}^{-1}\)が成り立つことがわかるので，次の同型が成り立ちます：</p>
+<div class="display" id="a0000000695">
+  \begin{align*}  \mathrm{R}\tilde{p}_* \tilde{p}^{-1} F &amp;  \simeq \mathrm{R}\tilde{p}_* \mathop{\mathrm{R}\mathcal{H}om}\nolimits (\mathbf{k}_{\tilde{X}^*}, \tilde{p}^{-1} F) \\ &amp;  \simeq \mathop{\mathrm{R}\mathcal{H}om}\nolimits (\tilde{p}_! \mathbf{k}_{\tilde{X}^*}, F) \\ &amp;  \simeq \mathop{\mathrm{R}\mathcal{H}om}\nolimits (f^{-1}p_! \mathbf{k}_{\tilde{\mathbb {C}}^*},F). \end{align*}
+</div>
+<p> ここで最後の同型には固有基底変換（命題 <a href="subsec-operation_derived_cat.html#proposition:proper_base_change">2.2.18</a>）を用いました．この同型を通すと，\(\tilde{\mathbb {C}}^*=\mathbb {C}\)における\(1 \in \mathbb {Z}\)の作用によって\(p_! \mathbf{k}_{\tilde{\mathbb {C}}^*}\)の自己同型が誘導され，これにより\(\psi _f(F)\)の自己同型\(M_\psi \colon \psi _f(F) \to \psi _f(F)\)が引き起こされます．この自己同型\(M_\psi \)は\(\psi _f(F)\)のモノドロミーと呼ばれます．さて，上の同型を睨んで次の\(\mathbf{k}_\mathbb {C}\)が\(0\)次に位置する複体\(K\)を考えます：</p>
+<div class="display" id="a0000000696">
+  \[  K : 0 \to p_! \mathbf{k}_{\tilde{\mathbb {C}}^*} \to \mathbf{k}_\mathbb {C}\to 0.  \]
+</div>
+<p> ここで微分射は\( p_! \mathbf{k}_{\tilde{\mathbb {C}}^*} \simeq p_! p^! \mathbf{k}_\mathbb {C}\to \mathbf{k}_\mathbb {C}\)なる射です． </p>
+<section class="env env-definition" id="a0000000697"><h4 class="env-head"><span class="env-label">定義 3.3.20</span><span class="env-title">消滅サイクル</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に対して</p>
+<div class="display" id="a0000000698">
+  \[  \phi _f(F) \coloneqq i^{-1} \mathop{\mathrm{R}\mathcal{H}om}\nolimits (f^{-1}K,F) \in \mathsf{D}^\mathrm {b}(\mathbf{k}_{Y})  \]
+</div>
+<p> と定めて，\(F\)の\(f\)による<b class="bfseries">消滅サイクル</b>（vanishing cycle）と呼ぶ．</p>
+</div></section>
+<p>\(\phi _f \colon \mathsf{D}^\mathrm {b}(\mathbf{k}_X) \to \mathsf{D}^\mathrm {b}(\mathbf{k}_Y)\)は消滅サイクル函手と呼ばれます．上で見た\(p_! \mathbf{k}_{\tilde{\mathbb {C}}^*}\)の自己同型と\(\mathbf{k}_\mathbb {C}\)の恒等射で\(K\)の自己同型が定まって，これによって\(\phi _f(F)\)のモノドロミー自己同型\(M_\phi \colon \phi _f(F) \to \phi _f(F)\)が引き起こされます． </p>
+<section class="env env-remark" id="a0000000699"><h4 class="env-head"><span class="env-label">注意 3.3.21</span><span class="env-title">消滅サイクルのシフトのずれ</span></h4><div class="env-body">
+<p> 多くの文献では，Milnorファイバーとの関係で上で定義した\(\phi _f(F)\)の\(1\)次シフト\(\phi _f(F)[1]\)を消滅サイクルとしている．ここでのシフトは<span class="cite">[<a href="sect0013.html#KS90">KS90</a>]</span>に従っており，これはあとで見る超局所化との同型にシフトが現れないようにするためだと思われる．</p>
+</div></section>
+<p>構成から2つの完全三角</p>
+<div class="display" id="a0000000700">
+  \begin{align*} &amp;  \mathbf{k}_\mathbb {C}\to K \to p_! \mathbf{k}_{\tilde{\mathbb {C}}^*}[1] \to \mathbf{k}_\mathbb {C}[1], \\ &amp;  p_! \mathbf{k}_{\tilde{\mathbb {C}}^*}[1] \to K \to \mathbf{k}_{\{ 0\} } \to p_! \mathbf{k}_{\tilde{\mathbb {C}}^*}[2] \end{align*}
+</div>
+<p> が存在することがチェックできます．ここから\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に対して2つの完全三角</p>
+<div class="display" id="a0000000701">
+  \begin{align*} &amp;  \psi _f(F)[-1] \overset {\mathrm{can}}{\to } \phi _f(F) \to i^{-1}F \to \psi _f(F), \\ &amp;  i^!F \to \phi _f(F) \overset {\mathrm{var}}{\to } \psi _f(F)[-1] \to i^!F[1] \end{align*}
+</div>
+<p> が存在して，</p>
+<div class="display" id="a0000000702">
+  \[  \begin{cases}  \mathrm{can} \circ \mathrm{var} = 1-M_\phi , \\ \mathrm{var} \circ \mathrm{can} = 1-M_\psi \end{cases}  \]
+</div>
+<p> が成り立ちます． </p>
+<p>さて，これまでは天下り的に近接・消滅サイクルを導入しましたが，これらはMilnorファイバーとそれに付随するモノドロミーに密接に結びついています．それを説明するためにMilnor <span class="cite">[<a href="sect0013.html#milnor">Mil12</a>]</span>に従ってMilnorファイバーについて少しだけ説明しましょう．\(X\)は\(\mathbb {C}^N\)に埋め込まれているとして，\(f \colon X \to \mathbb {C}\)を\(0\)でない正則函数，\(x \in f^{-1}(0)\)とします．このとき，Milnor <span class="cite">[<a href="sect0013.html#milnor">Mil12</a>]</span>の結果によると，ある\(0 \lt  \delta \ll \varepsilon \ll 1\)が存在して，\(f\)の制限</p>
+<div class="display" id="a0000000703">
+  \[  X \cap B(x;\varepsilon ) \cap f^{-1}(D^*(0;\delta )) \to D^*(0;\delta )  \]
+</div>
+<p> はファイバーバンドルになります．ここで\(B(x;\varepsilon )\)は\(\mathbb {C}^N\)の\(x\)を中心とする半径\(\varepsilon \)の開球で，\(D^*(0;\delta )\)は\(\mathbb {C}\)の原点\(0\)を中心とする半径\(\delta \)の穴あき円盤をあらわします．このファイバーをここでは\(\mathrm{MF}_x\)と書いて<b class="bfseries">Milnorファイバー</b>（Milnor fiber）と呼びます（一般には\(F_x\)と書かれますが，層の茎と区別できないため別の記号を使います）．\(D^*(0;\delta )\)を一周回ることでMilnorファイバーのコホモロジーに<b class="bfseries">Milnorモノドロミー</b>と呼ばれる自己同型</p>
+<div class="display" id="a0000000704">
+  \[  M_n \colon H^n(\mathrm{MF}_x;\mathbf{k}) \to H^n(\mathrm{MF}_x;\mathbf{k})  \]
+</div>
+<p> が定まります．概念的には図 <a href="subsec-nearby_vanishing_cycles.html#fig:milnor_fiber">3.3.1</a>を参照してください．実は\(x\)が正則函数\(f \colon \mathbb {C}^N \to \mathbb {C}\)の孤立特異点のときにはMilnorファイバーは\(S^{N-1}\)の有限個のブーケ\(S^{N-1} \vee \dots \vee S^{N-1}\)とホモトピー同値となることがMilnorによりモース理論を用いて示されています．このときは，Milnorファイバーのコホモロジーも簡単になるのでMilnorモノドロミーに関しても様々な結果が知られています．非孤立特異点を持つ場合にはMilnorファイバーのコホモロジーとモノドロミーを調べる問題は非常に難しいですが，一般に次の近接・消滅サイクルとの関係があり，これを通して部分的な情報が得られています． </p>
+<figure id="fig:milnor_fiber">
+<div class="centered"><img alt="Milnorファイバー・Milnorモノドロミーの概念図" class="photo" loading="lazy" src="img/MST-7.jpg" style="width:50%"/> <figcaption>
+<span class="caption_title">図</span>
+<span class="caption_ref">3.3.1</span>
+<span class="caption_text">Milnorファイバー・Milnorモノドロミーの概念図</span>
+</figcaption> </div>
+</figure>
+<section class="env env-proposition" id="a0000000705"><h4 class="env-head"><span class="env-label">命題 3.3.22</span><span class="env-title">近接・消滅サイクルとMilnorファイバーのコホモロジーとの関係</span></h4><div class="env-body">
+<p> \(x \in f^{-1}(0)\)に対して，同型</p>
+<div class="display" id="a0000000706">
+  \[  H^n(\mathrm{MF}_x;\mathbf{k}) \simeq H^n(\psi _f(\mathbf{k}_X))_x, \quad \tilde{H}^n(\mathrm{MF}_x;\mathbf{k}) \simeq H^{n+1}(\phi _f(\mathbf{k}_X))_x  \]
+</div>
+<p> が成り立つ．ここで\(\tilde{H}^n\)は\(n\)次の簡約コホモロジーである．さらに，これらの同型は両辺のモノドロミーと両立する．すなわち同型はMilnorモノドロミーと近接・消滅サイクルのモノドロミーと可換である．</p>
+</div></section>
+<p>2つ目の同型でコホモロジー側の次数が\(n+1\)となっていますが，ここを\(n\)にするために多くの本では上で定義した<span class="cite">[<a href="sect0013.html#KS90">KS90</a>]</span>流の消滅サイクルのシフトと次数が\(1\)ずれています．上のMilnorファイバーとの関係は近接・消滅サイクルの名前の由来を明らかにします．孤立特異点の状況を考えれば，近接サイクル函手の茎は特異ファイバーの近くのMilnorファイバーのコホモロジーを与えていて，消滅サイクル函手の茎はMilnorファイバーのサイクルで特異ファイバーに送ると消滅してしまうものをあらわしています（図 <a href="subsec-nearby_vanishing_cycles.html#fig:milnor_fiber">3.3.1</a>を参照）．実は近接・消滅サイクル函手は\(\mathcal{D}\)加群の側にも定義されて，リーマン・ヒルベルト対応によって構成可能層の近接・消滅サイクル函手と両立しています．こうしてMilnorファイバーに関する研究にも\(\mathcal{D}\)加群が有効に用いられています． </p>
+<p>最後に\(Y=f^{-1}(0)\)が非特異の場合に近接・消滅サイクルと特殊化・超局所化との関係を主張だけ述べて終わりにしましょう．\(Y=f^{-1}(0)\)が非特異の場合は\(df\)によって函数\(\tilde{f} \colon T_YX \to \mathbb {C}\)が定まります．\(s \colon Y \to T_YX\)を\(\tilde{f}^{-1}(1)\)で定まる\(T_YX\)の切断，\(s' \colon Y \to T^*_YX\)を\(df\)で定まる\(T^*_YX\)の切断とします． </p>
+<section class="env env-proposition" id="a0000000707"><h4 class="env-head"><span class="env-label">命題 3.3.23</span><span class="env-title">近接・消滅サイクルと特殊化・超局所化との関係</span></h4><div class="env-body">
+<p> \(Y=f^{-1}(0)\)が非特異であると仮定して，\(s\)と\(s'\)を上のように定める．このとき，\(F \in \mathsf{D}^\mathrm {b}_{{\text{w-}\mathbb {C}\text{-c}}}(\mathbf{k}_X)\)に対して，同型</p>
+<div class="display" id="a0000000708">
+  \[  \psi _f(F) \simeq s^{-1} \nu _Y(F), \quad \phi _f(F) \simeq s'^{-1} \mu _Y(F)  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<p>証明は面倒なので述べませんが，特殊化・超局所化が\(\mathbb {C}^\times \)作用で不変であることを使う必要があることだけを注意しておきます．上の命題の2つ目の同型から，弱\(\mathbb {C}\)構成可能層に対してはマイクロ台が消滅サイクルから回復できることがわかります． </p>
+<section class="env env-proposition" id="a0000000709"><h4 class="env-head"><span class="env-label">命題 3.3.24</span><span class="env-title">マイクロ台と消滅サイクル</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}_{{\text{w-}\mathbb {C}\text{-c}}}(\mathbf{k}_X)\)とする．このとき，\(p \in T^*X\)に対して次の2条件は同値である：</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p>\(p \not\in \operatorname{SS}(F)\). </p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>\(p\)のある開近傍\(U\)であって任意の\(x \in X\)と任意の\(x\)の近傍で定義された\(f(x)=0\)かつ\(df(x) \in U\)を満たす正則函数\(f\)に対して，\(\phi _f(F)_x \simeq 0\)である．</p>
+</li>
+</ul>
+</div></section>
+<p>実際，これらの同値性は超局所化の台の評価（命題 <a href="subsec-microlocalization.html#proposition:microlocalization_support">3.2.13</a>）と上の同型，およびstratifiedモース理論のところでも使った超局所的な同型（命題 <a href="subsec-microlocalized_cat.html#proposition:microlocal_isom">3.1.27</a>の(ii)）を使って証明することができます． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-stratified_morse.html"><small>前</small>3.3.2 Stratifiedモース理論と超局所層理論</a><a class="next" href="subsec-characteristic_cycle.html"><small>次</small>3.3.4 特性サイクルと柏原の指数定理</a></nav></main></div>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.2.1 層の特殊化 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html" aria-current="page"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-microlocal.html">3 超局所層理論</a> › <a href="section-specialization_microlocalization.html">3.2 層の特殊化と超局所化・\(\mu hom\)函手</a></p><div class="title-row"><h1 id="subsec:specialization"><span class="num">3.2.1</span> 層の特殊化</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>層の特殊化は\(X\)上の層から法束\(T_MX\)上の層を作り出す操作です．これによって層\(F\)が与えられたときに，\(M\)の法方向に無限小の意味で錐状になっている開部分集合\(U\)（図 <a href="subsec-specialization.html#fig:specialization_open">3.2.3</a>を参照）をわたる切断\(F(U)\)の帰納極限を層として表示することができます．層の特殊化は法変形（または法束への変形）と呼ばれる幾何学的な構成を通して定義されます． </p>
+<h4 id="a0000000591">法変形（法束への変形）</h4>
+<p>ここでは次の条件を満たす多様体\(\widetilde{X_M}\)と2つの多様体の射<span class="nobr">\(t \colon \widetilde{X_M} \to \mathbb {R}\)，</span>\(p \colon \widetilde{X_M} \to X\)の3つ組を構成します：</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p><span class="nobr">\(t^{-1}(\mathbb {R}\setminus \{ 0 \} ) \simeq X \times (\mathbb {R}\setminus \{ 0\} )\)，</span></p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p><span class="nobr">\(t^{-1}(0) \simeq T_M X\)，</span></p>
+</li>
+<li class="labeled"><span class="item-label">(3)</span><p>\(p^{-1}(X \setminus M) \simeq (X \setminus M) \times (\mathbb {R}\setminus \{ 0\} )\). </p>
+</li>
+</ul>
+<p> この\(\widetilde{X_M}\)は局所的に構成して，それらを適当な変換で貼り合わせることによって得られます．まず局所的なモデルとして\(X=\mathbb {R}^d\)で\(M=\{  x=(x',x'') \mid x'=(x_1,\dots ,x_l)=0 \} \)の場合を考えます．このときは，</p>
+<div class="display" id="a0000000592">
+  \[  \widetilde{X_M} \coloneqq \{  (x,t) \in \mathbb {R}^d \times \mathbb {R}\} , t \colon (x,t) \mapsto t, p \colon (x,t) \mapsto (tx',x'')  \]
+</div>
+<p> と定めれば条件を満たします．一般の場合は次のように局所的なモデルを貼り合わせます．開被覆\(X=\bigcup _i U_i\)と開埋め込み\(\phi _i \colon U_i \to \mathbb {R}^d\)で\(U_i \cap M=\phi _i^{-1}(\{ 0\} ^l \times \mathbb {R}^{d-l})\)となるものをとります．そして</p>
+<div class="display" id="a0000000593">
+  \begin{align*} &amp;  V_i \coloneqq \{  (x,t) \in \mathbb {R}^d \times \mathbb {R}\mid (tx',x”) \in \phi _i(U_i) \} , \\ &amp;  t_{V_i} \colon V_i \to \mathbb {R}, (x,t) \mapsto t, \quad p_{V_i} \colon V_i \to U_i, (x,t) \mapsto \phi _i^{-1}(tx',x”) \end{align*}
+</div>
+<p> と定めます．さらに\(\psi _{ji} \colon V_i \times _{U_i} (U_i \cap U_j) \to \mathbb {R}^d\)を</p>
+<div class="display" id="a0000000594">
+  \[  \psi _{ji}(x,t)=(\psi '_{ji}(x,t),\psi ''_{ji}(x,t)), \quad (t\psi '_{ji}(x,t),\psi ''_{ji}(x,t))=\phi _j \phi _i^{-1}(tx',x'')  \]
+</div>
+<p> によって定めます（\(t=0\)のときは\(\phi _j \phi _i^{-1}(tx',x'')\)の最初の\(l\)成分が消滅するので大丈夫）．こうして\((x_i,t_i) \in V_i\)と\((x_j,t_j) \in V_j\)を\(t_i=t_j\)かつ\(x_j=\psi _{ji}(x_i,t_i)\)のとき同一視して貼り合わせると\(\widetilde{X_M}\)が得られます．また，各\(V_i\)への制限がそれぞれ\(t_{V_i}\)と\(p_{V_i}\)になるように，\(t\)と\(p\)もwell-definedに定めることができます．このように定めると変換函数を調べることで\(t^{-1}(0)\)が法束\(T_MX\)と同型になることがチェックできます． </p>
+<section class="env env-definition" id="a0000000595"><h4 class="env-head"><span class="env-label">定義 3.2.1</span><span class="env-title">法変形</span></h4><div class="env-body">
+<p> 上で構成した\(\widetilde{X_M}\)を\(X\)の\(M\)への<b class="bfseries">法変形</b>（normal deformation）または法束への変形（deformation to normal bundle）と呼ぶ．</p>
+</div></section>
+<p>図 <a href="subsec-specialization.html#fig:normal_deformation">3.2.1</a>は法変形の模式的な図です．\(x \in X \setminus M\)に対してファイバー\(p^{-1}(x)\)は\(T_MX\)の無限遠の方に飛んでいきます． </p>
+<figure id="fig:normal_deformation">
+<div class="centered"><img alt="法変形の模式図" class="photo" loading="lazy" src="img/normal_deformation.png" style="width:60%"/> <figcaption>
+<span class="caption_title">図</span>
+<span class="caption_ref">3.2.1</span>
+<span class="caption_text">法変形の模式図</span>
+</figcaption> </div>
+</figure>
+<p>ここで得た法変形はFulton <span class="cite">[<a href="sect0013.html#fulton1998">Ful98</a>]</span>などに載っている代数幾何的な法束への変形の実多様体版とみなすことができます． </p>
+<p>さて，法変形を使って\(M\)の近傍で法方向に無限大に引き伸ばす操作を考えてみましょう．\(\Omega \coloneqq t^{-1}((0,+\infty ))\)を\(\widetilde{X_M}\)の開部分集合として\(j \colon \Omega \hookrightarrow \widetilde{X_M}\)で埋め込みをあらわし，\(\tilde{p} \coloneqq p \circ j \colon \Omega \to X\)と定めます．\(s \colon T_MX =\{ t=0\}  \hookrightarrow \widetilde{X_M}\)で法束の埋め込みをあらわします．すると次の多様体の可換図式が得られます：</p>
+<div class="display diagram"><img alt="\xymatrix{
+    T_M X \ar@{^{(}-&gt;}[r]^-{s} \ar[d]_-{\tau} &amp; \widetilde{X_M} \ar[d]^-{p} &amp; \Omega \ar@{_{(}-&gt;}[l]_-{j} \ar[ld]^-{\tilde{p}} \\
+    M \ar[r]_-{i} &amp; X.
+}" loading="lazy" src="img/dcd063fbbaad0.svg" style="width:13.89em"/></div>
+<section class="env env-definition" id="definition:normal_cone"><h4 class="env-head"><a class="env-label" href="#definition:normal_cone">定義 3.2.2</a><span class="env-title">法錐</span></h4><div class="env-body">
+<p> \(X\)の部分集合\(S\)に対して，\(C_M(S) \coloneqq T_MX \cap \overline{\tilde{p}^{-1}(S)}=s^{-1} (\overline{j(\tilde{p}^{-1}(S))}) \subset T_M X\)と定めて，\(C_M(S)\)を\(M\)に沿った\(S\)の<b class="bfseries">法錐</b>（normal cone）と呼ぶ．</p>
+</div></section>
+<p>上の模式図でも見たように\(M\)の近くで法方向に\(S\)を無限大に引き伸ばしたものが法錐\(C_M(S)\)になるわけです．法錐の模式図は図 <a href="subsec-specialization.html#fig:normal_cone">3.2.2</a>に示してあります．第<a href="subsec-involutivity.html">3.1.3</a>小節の包合性のところで出てきた\(C_p(S)\)はこれのことでした．図を見れば\(S\)が部分多様体なら\(C_p(S)\)が接束\(T_pS\)になることも理解できると思います． </p>
+<figure id="fig:normal_cone">
+<div class="centered"><img alt="法錐の模式図" class="photo" loading="lazy" src="img/normal_cone.png" style="width:30%"/> <figcaption>
+<span class="caption_title">図</span>
+<span class="caption_ref">3.2.2</span>
+<span class="caption_text">法錐の模式図</span>
+</figcaption> </div>
+</figure>
+<h4 id="a0000000596">特殊化</h4>
+<p>さて上の法錐の構成と似た操作を層に対して行ったものが特殊化です．すなわち\(X\)上の層\(F\)を\(M\)の法方向に無限大に引き伸ばして法束\(T_MX\)上の層に変換したものです．実は\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に対して，同型\(s^{-1}\mathrm{R}j_*\tilde{p}^{-1}F \simeq s^! j_! \tilde{p}^!F\)が成り立つことがチェックできるので，これを\(M\)に沿った特殊化と定めます． </p>
+<section class="env env-definition" id="a0000000597"><h4 class="env-head"><span class="env-label">定義 3.2.3</span><span class="env-title">層の特殊化</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に対して</p>
+<div class="display" id="a0000000598">
+  \[  \nu _M(F) \coloneqq s^{-1} \mathrm{R}j_* \tilde{p}^{-1} F \simeq s^! j_! \tilde{p}^! F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_{T_MX})  \]
+</div>
+<p> と定めて，\(\nu _M(F)\)を\(F\)の\(M\)に沿った<b class="bfseries">特殊化</b>（specialization）と呼ぶ．</p>
+</div></section>
+<section class="env env-theorem" id="theorem:specialization"><h4 class="env-head"><a class="env-label" href="#theorem:specialization">定理 3.2.4</a><span class="env-title">特殊化の性質</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(\nu _M(F) \in \mathsf{D}^\mathrm {b}(\mathbf{k}_{T_MX})\)は\(T_MX\)のファイバーへの\(\mathbb {R}_{\gt 0}\)の作用で不変であり，台について\(\operatorname {Supp}(\nu _M(F)) \subset C_M(\operatorname {Supp}(F))\)が成り立つ．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(V\)を\(T_MX\)の錐状開部分集合とすると，同型</p>
+<div class="display" id="a0000000599">
+  \[  H^n(V;\nu _M(F)) \simeq \varinjlim _{U} H^n(U;F)  \]
+</div>
+<p> が成り立つ．ここで\(U\)は\(C_M(X \setminus U) \cap V=\emptyset \)を満たす\(X\)の開部分集合をわたる（図 <a href="subsec-specialization.html#fig:specialization_open">3.2.3</a>を参照）． </p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>\(A\)を\(T_MX\)の錐状閉部分集合とすると，同型</p>
+<div class="display" id="a0000000600">
+  \[  H^n_{A}(T_MX;\nu _M(F)) \simeq \varinjlim _{Z,U} H^n_{Z \cap U}(U;F)  \]
+</div>
+<p> が成り立つ．ここで，\(U\)は\(X\)内の\(M\)の開近傍，\(Z\)は\(C_M(Z) \subset A\)を満たす\(X\)の閉部分集合をわたる（図 <a href="subsec-specialization.html#fig:specialization_closed">3.2.4</a>を参照）． </p>
+<figure id="fig:specialization_open">
+<div class="centered"><img alt="条件を満たす開部分集合" class="photo" loading="lazy" src="img/MST-4_open.jpg" style="width:40%"/> <figcaption>
+<span class="caption_title">図</span>
+<span class="caption_ref">3.2.3</span>
+<span class="caption_text">条件を満たす開部分集合</span>
+</figcaption> </div>
+</figure>
+<figure id="fig:specialization_closed">
+<p><img alt="条件を満たす閉部分集合と開部分集合" class="photo" loading="lazy" src="img/MST-4_closed.jpg" style="width:50%"/> </p>
+<figcaption>
+<span class="caption_title">図</span>
+<span class="caption_ref">3.2.4</span>
+<span class="caption_text">条件を満たす閉部分集合と開部分集合</span>
+</figcaption>
+</figure>
+</li>
+<li class="labeled"><span class="item-label">(iv)</span><p>同型</p>
+<div class="display" id="a0000000601">
+  \[  \nu _M(F)|_M \simeq F|_M, \quad \mathrm{R}\Gamma _M(\nu _M(F))|_M \simeq \mathrm{R}\Gamma _M(F)|_M  \]
+</div>
+<p> が成り立つ．ここで\(M\)は\(T_MX\)の零切断とみなす．</p>
+</li>
+</ol>
+</div></section>
+<details class="proof" id="a0000000602"><summary>証明（お気持ち）</summary><div class="proof-body">
+<p> (i)：\(\tilde{p}^{-1}F\)が\(\mathbb {R}_{\gt 0}\)の作用で不変なのでよい． </p>
+<p>(ii)：上でも述べたように法錐は\(M\)の近傍で法方向に無限大に引き伸ばしたものなので，\(X\)の開部分集合\(U\)が\(C_M(X \setminus U) \cap V=\emptyset \)を満たしていれば射\(\mathrm{R}\Gamma (U;F) \to \mathrm{R}\Gamma (V;\nu _M(F))\)が存在する．あとは帰納極限をとって同型になることを頑張ってチェックすればよい． </p>
+<p>(iii)は(ii)と五項補題から従う．(iv)は(ii)と(iii)の同型から示すことができる（特殊化の定義における2つのうちいずれかの相性の良い方を使って示すのが簡単）．</p>
+</div></details>
+<section class="env env-example" id="a0000000603"><h4 class="env-head"><span class="env-label">例 3.2.5</span><span class="env-title">正則函数の層の特殊化</span></h4><div class="env-body">
+<p> \(M\)を実解析的多様体，\(X\)をその複素化，\(F=\mathcal{O}_X\)を\(X\)上の正則函数の層とする．このとき，\(\nu _M(\mathcal{O}_X)\)は\(T_MX \simeq \sqrt{-1}TM\)上の層であって，定理 <a href="subsec-specialization.html#theorem:specialization">3.2.4</a>の(ii)から\(\sqrt{-1}TM\)の錐状開部分集合\(V\)上の切断が無限小の意味で法方向に\(V\)だけ開きがある開部分集合（昔は無限小楔と呼ばれていた）上で正則な函数全体をあらわしている．佐藤超函数は無限小楔上で正則な函数の境界値の和としてあらわされるべきもので，これを定式化するために佐藤幹夫が最初に特殊化を導入したという歴史がある．</p>
+</div></section>
+<p>ベクトル空間上の層であって\(\mathbb {R}_{\gt 0}\)によるファイバーへの作用で不変なものはよく出てくるのでその部分圏の記号を定義しておきましょう．ここでも層の複体と層を区別しないで単に層と呼んでしまうことにします． </p>
+<section class="env env-definition" id="a0000000604"><h4 class="env-head"><span class="env-label">定義 3.2.6</span><span class="env-title">錐状層</span></h4><div class="env-body">
+<p> \(\tau \colon E \to X\)を実ベクトル束とする．このとき，\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_E)\)が<b class="bfseries">錐状</b>（conic）であるとは任意の\(\mathbb {R}_{\gt 0}\)の軌道\(\mathbb {R}_{\gt 0}v\)<span class="nobr">（\(v \in E\)）</span>への制限のコホモロジー層\(H^n(F|_{\mathbb {R}_{\gt 0}v})\)が任意の\(n \in \mathbb {Z}\)に対して定数層になることをいう．\(\mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_E)\)で錐状層からなる\(\mathsf{D}^\mathrm {b}(\mathbf{k}_E)\)の充満部分圏をあらわす．</p>
+</div></section>
+<p>この記号を用いると上の定理の(i)は\(\nu _M(F) \in \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{T_MX})\)であることを述べています．特殊化は函手\(\nu _M \colon \mathsf{D}^\mathrm {b}(\mathbf{k}_X) \to \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_{T_MX})\)を定めます．錐状層に対しては次の同型が成り立っていて計算上いろいろと役立つことがあります．つまり錐状層に対しては射影による順像（固有順像）と零切断による逆像（上付きびっくり）が同型になるということです． </p>
+<section class="env env-lemma" id="lemma:conic_isom"><h4 class="env-head"><a class="env-label" href="#lemma:conic_isom">補題 3.2.7</a><span class="env-title">錐状層に対する射影と零切断による操作の同型</span></h4><div class="env-body">
+<p> \(\tau \colon E \to X\)を実ベクトル束として\(i \colon X \to E\)で零切断をあらわす．\(F \in \mathsf{D}^\mathrm {b}_{\mathbb {R}_{\gt 0}}(\mathbf{k}_E)\)とする．このとき，同型</p>
+<div class="display" id="a0000000605">
+  \[  \mathrm{R}\tau _* F \simeq i^{-1}F, \quad \mathrm{R}\tau _!F \simeq i^!F  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<p>この補題を用いると定理 <a href="subsec-specialization.html#theorem:specialization">3.2.4</a>の(iv)の同型において同型\(\mathrm{R}\tau _* \nu _M(F) \simeq \nu _M(F)|_M \simeq F|_M\)と\(\mathrm{R}\tau _!\nu _M(F) \simeq \mathrm{R}\Gamma _M(\nu _M(F))|_M \simeq \mathrm{R}\Gamma _M(F)|_M\)が得られます（\(i^! \simeq i^{-1} \circ \mathrm{R}\Gamma _X\)であったことを思い出しましょう）． </p>
+<p>順像・逆像に関する特殊化の函手的性質も得られますが，ここでは省略します． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="section-specialization_microlocalization.html"><small>前</small>3.2 層の特殊化と超局所化・\(\mu hom\)函手</a><a class="next" href="subsec-fourier_sato.html"><small>次</small>3.2.2 Fourier–Sato変換</a></nav></main></div>
+</body>
+</html>

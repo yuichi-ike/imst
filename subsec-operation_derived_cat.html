@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.2.2 層の導来圏の間の函手 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html" aria-current="page"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-derived_category.html">2 導来圏と層理論</a> › <a href="section-derived_sheaves.html">2.2 層の導来圏</a></p><div class="title-row"><h1 id="subsec:operation_derived_cat"><span class="num">2.2.2</span> 層の導来圏の間の函手</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>この小節では層の演算を導来函手として導来圏に持ち上げることを考えましょう． </p>
+<h4 id="a0000000300">Homとテンソル積</h4>
+<p> ここでは内部演算のsheaf Homとテンソル積の導来函手について考えます． </p>
+<p>まず，sheaf Hom \(\mathop{{\mathcal{H}}om}\nolimits \)を考えましょう．これは2変数函手なので難しいですが，上で見た\(\mathop{\mathrm{R}\mathrm{Hom}}\nolimits \)が参考になりそうです．\(F,G \in \mathsf{C}(\mathbf{k}_X)\)に対して</p>
+<div class="display" id="a0000000301">
+  \[  \mathop{{\mathcal{H}}om}\nolimits ^\bullet (F,G)^n \coloneqq \prod _{k \in \mathbb {Z}} \mathop{{\mathcal{H}}om}\nolimits (F^k, G^{n+k})  \]
+</div>
+<p> として，微分は\(\operatorname {Hom}^\bullet \)のときと同様に定めることで，2変数の函手\(\mathop{{\mathcal{H}}om}\nolimits ^\bullet \colon \mathsf{C}(\mathbf{k}_X)^\mathrm{op}\times \mathsf{C}(\mathbf{k}_X) \to \mathsf{C}(\mathbf{k}_X)\)が定まります．これはホモトピー圏の間の函手\(\mathop{{\mathcal{H}}om}\nolimits ^\bullet \colon \mathsf{K}(\mathbf{k}_X)^\mathrm{op}\times \mathsf{K}(\mathbf{k}_X) \to \mathsf{K}(\mathbf{k}_X)\)を誘導します．各開部分集合での切断をとり\(\mathop{\mathrm{R}\mathrm{Hom}}\nolimits \)のところで見たことを使うと，\(I \in \mathsf{K}^+(\mathbf{k}_X)\)を入射的層からなる下に有界な複体とすると，\(F \in \mathsf{K}(\mathbf{k}_X)\)が非輪状または\(I\)が非輪状ならば\(\mathop{{\mathcal{H}}om}\nolimits ^\bullet (F,I)\)も非輪状になることがわかります．ゆえに，\(F \in \mathsf{D}(\mathbf{k}_X)\)と\(G \in \mathsf{D}^+(\mathbf{k}_X)\)に対して，入射的層からなる下に有界な複体\(I \in \mathsf{K}^+(\mathbf{k}_X)\)で\(G \underset {\text{qis}}{\overset {\sim }{\to }} I\)となるものをとって，\(\mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,G) \coloneqq Q \circ \mathop{{\mathcal{H}}om}\nolimits ^\bullet (F,I) \in \mathsf{D}(\mathbf{k}_X)\)とすればwell-definedになります．こうして，\(\mathop{{\mathcal{H}}om}\nolimits \)の右導来函手</p>
+<div class="display" id="a0000000302">
+  \[  \mathop{\mathrm{R}\mathcal{H}om}\nolimits \colon \mathsf{D}(\mathbf{k}_X)^\mathrm{op}\times \mathsf{D}^+(\mathbf{k}_X) \to \mathsf{D}(\mathbf{k}_X)  \]
+</div>
+<p> が得られました．このノートでは，空間\(X\)上であることを強調するために\(\mathop{\mathrm{R}\mathcal{H}om}\nolimits _X\)（Homの導来函手についても<span class="nobr">\(\mathop{\mathrm{R}\mathrm{Hom}}\nolimits _X\)）</span>と書いたりもします． </p>
+<section class="env env-lemma" id="a0000000303"><h4 class="env-head"><span class="env-label">補題 2.2.4</span><span class="env-title">導来sheaf Homの大域切断はRHom</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^-(\mathbf{k}_X)\)と\(G \in \mathsf{D}^+(\mathbf{k}_X)\)に対して，同型</p>
+<div class="display" id="a0000000304">
+  \[  \mathrm{R}\Gamma (X;\mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,G)) \simeq \mathop{\mathrm{R}\mathrm{Hom}}\nolimits (F,G)  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000305"><summary>証明</summary><div class="proof-body">
+<p>入射的層からなる下に有界な複体\(I \in \mathsf{K}^+(\mathbf{k}_X)\)で\(G \underset {\text{qis}}{\overset {\sim }{\to }} I\)となるものをとる．すると，左辺は\(\mathrm{R}\Gamma (X;\mathop{{\mathcal{H}}om}\nolimits ^\bullet (F,I))\)であるが，\(I\)が入射的だから補題 <a href="subsec-proper_direct_image.html#lemma:sheaf_hom_flabby">1.3.36</a>より\(\mathop{{\mathcal{H}}om}\nolimits ^\bullet (F,I)\)は脆弱層からなる複体である．よって，\(\mathrm{R}\Gamma (X;\ast )\)を施す際に取り替える必要がなく，左辺は\(\Gamma (X;\mathop{{\mathcal{H}}om}\nolimits ^\bullet (F,I)) \simeq \operatorname {Hom}^\bullet (F,I)\)である．これは\(I\)が入射的だから右辺に等しい．</p>
+</div></details>
+<p>さて，テンソル積はどうすればよいでしょうか？これも2変数の函手なので二重複体の全複体を考えればよいわけです．記号が煩雑になるのを避けるために以下でもテンソル積\(\otimes _\mathbf{k}\)を単に\(\otimes \)と書いてしまいます．\(F,G \in \mathsf{C}(\mathbf{k}_X)\)に対して</p>
+<div class="display" id="a0000000306">
+  \[  (F \otimes ^\bullet G)^n \coloneqq \bigoplus _{j+k=n} F^j \otimes G^k  \]
+</div>
+<p> として，\(d^n|_{F^j \otimes G^k} \coloneqq d_F^j \otimes \operatorname {id}_{G^k} + (-1)^j \operatorname {id}_{F^j} \otimes d_G^k\)とすると，\(F \otimes ^\bullet G \in \mathsf{C}(\mathbf{k}_X)\)が定まります．いつものようにこれは2変数の函手\(\otimes ^\bullet \colon \mathsf{C}(\mathbf{k}_X) \times \mathsf{C}(\mathbf{k}_X) \to \mathsf{C}(\mathbf{k}_X)\)および\(\mathsf{K}(\mathbf{k}_X) \times \mathsf{K}(\mathbf{k}_X) \to \mathsf{K}(\mathbf{k}_X)\)を定めます．さて問題は擬同型をこの函手で送っても擬同型のままになるようにふるまう充満部分圏をどうとって導来函手を作ればよいかということです．写像錐をとるいつもの議論でこの充満部分圏の対象からなる非輪状な複体を送って非輪状になってくれればよい，つまりこの部分圏上でテンソル積が完全になればよいわけです． </p>
+<section class="env env-definition" id="a0000000307"><h4 class="env-head"><span class="env-label">定義 2.2.5</span><span class="env-title">平坦な層</span></h4><div class="env-body">
+<p> \(F \in \operatorname {Mod}(\mathbf{k}_X)\)が\(\mathbf{k}\)上<b class="bfseries">平坦</b>（flat）であるとは，函手\(F \otimes _\mathbf{k}(\ast ) \colon \operatorname {Mod}(\mathbf{k}_X) \to \operatorname {Mod}(\mathbf{k}_X)\)が完全函手となることをいう．</p>
+</div></section>
+<p>明らかな場合は「\(\mathbf{k}\)上」というのを省略します．層の完全性は茎の完全性と同値であることとテンソル積の茎は茎のテンソル積であることから，\(F\)が平坦であることと任意の\(x \in X\)に対して\(F_x\)が平坦\(\mathbf{k}\)加群であることは同値です．さて，任意の層は入射的層への単射が存在したのでした．これと逆向きに任意の層に対して平坦層からの全射が存在します． </p>
+<section class="env env-lemma" id="lemma:flat_epi"><h4 class="env-head"><a class="env-label" href="#lemma:flat_epi">補題 2.2.6</a><span class="env-title">任意の層には平坦層からの全射がある</span></h4><div class="env-body">
+<p> 任意の\(F \in \operatorname {Mod}(\mathbf{k}_X)\)に対して，\(\mathbf{k}\)上平坦な層\(P \in \operatorname {Mod}(\mathbf{k}_X)\)と全射\(P \to F\)が存在する．</p>
+</div></section>
+<details class="proof" id="a0000000308"><summary>証明</summary><div class="proof-body">
+<p>\(\mathfrak {S} \coloneqq \{  (U,s) \mid {U\text{は}X\text{の開部分集合，}s \in \Gamma (U;F)} \} \)とする．\((U,s) \in \mathfrak {S}\)に対して，\(\mathbf{k}(U,s) \coloneqq \mathbf{k}_U \in \operatorname {Mod}(\mathbf{k}_X)\)と定める．同型\(\operatorname {Hom}(\mathbf{k}_U,F) \simeq \Gamma (U;F)\)により，\(s\)に対応する射\(\mathbf{k}_U \to F\)で\(\Gamma (U;\mathbf{k}_U) \ni 1 \mapsto s \in \Gamma (U;F)\)なるものが存在する．\(P \coloneqq \oplus _{(U,s) \in \mathfrak {S}} \mathbf{k}(U,s)\)と定めて，上の射から誘導される射を\(P \to F\)とする．すると，任意の\(x \in X\)に対して\(P_x\)は\(\mathbf{k}\)の直和だから平坦で，作り方から射\(P \to F\)は全射である．</p>
+</div></details>
+<p>上の補題と茎での平坦性を考えることで，\(\operatorname {Mod}(\mathbf{k}_X)\)の平坦層のなす充満部分圏は\(\otimes \)射影的（\(T\)入射的の定義で射の向きを逆にしたもの）となることがわかります．これよりテンソル積の左導来函手</p>
+<div class="display" id="a0000000309">
+  \[  \stackrel{\mathrm{L}}{\otimes }\colon \mathsf{D}^-(\mathbf{k}_X) \times \mathsf{D}^-(\mathbf{k}_X) \to \mathsf{D}^-(\mathbf{k}_X)  \]
+</div>
+<p> が定まります．\(F,G \in \mathsf{D}^-(\mathbf{k}_X)\)に対して，平坦層からなる上に有界な複体\(P \in \mathsf{K}^-(\mathbf{k}_X)\)で\(P \underset {\text{qis}}{\overset {\sim }{\to }} F\)となるものをとって\(F \stackrel{\mathrm{L}}{\otimes }G \coloneqq P \otimes ^\bullet G\)とすればよいわけです．平坦層からなる上に有界な複体\(Q \in \mathsf{K}^-(\mathbf{k}_X)\)で\(Q \underset {\text{qis}}{\overset {\sim }{\to }} G\)となるものをとって\(F \otimes ^\bullet Q\)を考えても，さらに\(P \otimes ^\bullet Q\)を考えても導来圏では同型になります． </p>
+<p>しかし，ここで出てきたのは上に有界な導来圏\(\mathsf{D}^-(\mathbf{k}_X)\)でした．これまでに出てきた右導来函手は下に有界な導来圏の間の函手だったので，これは都合が悪いことがあります．下に有界・有界な導来圏の間の函手としてテンソル積を考えたい場合はさらに条件が必要です．それは，ある\(n \in \mathbb {Z}_{\ge 0}\)が存在して任意の\(\mathbf{k}\)加群が長さ\(n\)以下の平坦加群による分解を持つことです（\(\mathbf{k}\)の弱大域次元が\(n\)以下といいます）．この条件はたとえば\(\mathbf{k}\)がPIDならば満たされます．さて，この条件のもとでは\(*=+,\mathrm{b}\)について\(F \in \mathsf{K}^*(\mathbf{k}_X)\)に対して平坦層からなる複体\(P \in \mathsf{K}^*(\mathbf{k}_X)\)で\(P \underset {\text{qis}}{\overset {\sim }{\to }} F\)となるものが存在します．つまり，層の複体が下に有界・有界ならば，それぞれ下に有界・有界な平坦層からなる複体に擬同型に取り替えられるのです．したがって，\(\mathbf{k}\)の弱大域次元が有限ならばテンソル積の左導来函手は</p>
+<div class="display" id="a0000000310">
+  \[  \stackrel{\mathrm{L}}{\otimes }\colon \mathsf{D}^*(\mathbf{k}_X) \times \mathsf{D}^*(\mathbf{k}_X) \to \mathsf{D}^*(\mathbf{k}_X) \quad (*=+,-,\mathrm{b})  \]
+</div>
+<p> と，下に有界・有界な導来圏の間の函手にもなります．以下では常に\(\mathbf{k}\)の弱大域次元が有限であることを仮定しましょう．特に\(\mathbf{k}\)が体ならテンソル積は完全函手なので，そのままテンソル積を施せばよいことになります．この場合は導来しなくてよいので\(\stackrel{\mathrm{L}}{\otimes }\)を単に\(\otimes \)と書きます．同じ仮定のもとで外テンソル積の左導来函手</p>
+<div class="display" id="a0000000311">
+  \[  \stackrel{\mathrm{L}}{\boxtimes }\colon \mathsf{D}^*(\mathbf{k}_X) \times \mathsf{D}^*(\mathbf{k}_Y) \to \mathsf{D}^*(\mathbf{k}_{X \times Y}) \quad (*=+,-,\mathrm{b})  \]
+</div>
+<p> も定まることに注意します． </p>
+<p>さて，導来する前のテンソル積とsheaf Homの間には随伴の関係がありました．それは導来函手にしても成り立ちます． </p>
+<section class="env env-proposition" id="a0000000312"><h4 class="env-head"><span class="env-label">命題 2.2.7</span><span class="env-title">導来圏でも層のテンソル積とsheaf Homは随伴</span></h4><div class="env-body">
+<p> \(F,G \in \mathsf{D}^-(\mathbf{k}_X)\)と\(H \in \mathsf{D}^+(\mathbf{k}_X)\)に対して自然な同型</p>
+<div class="display" id="a0000000313">
+  \[  \mathop{\mathrm{R}\mathrm{Hom}}\nolimits (F \stackrel{\mathrm{L}}{\otimes }G,H) \simeq \mathop{\mathrm{R}\mathrm{Hom}}\nolimits (F,\mathop{\mathrm{R}\mathcal{H}om}\nolimits (G,H))  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000314"><summary>証明（概略）</summary><div class="proof-body">
+<p> まず\(Q \in \operatorname {Mod}(\mathbf{k}_X)\)が平坦層で\(I \in \operatorname {Mod}(\mathbf{k}_X)\)が入射的層であるとき，\(\mathop{{\mathcal{H}}om}\nolimits (Q,I) \in \operatorname {Mod}(\mathbf{k}_X)\)は入射的層であることに注意する．実際，アーベル圏での随伴から\(\operatorname {Hom}(\ast ,\mathop{{\mathcal{H}}om}\nolimits (Q,I)) \simeq \operatorname {Hom}((\ast ) \otimes Q,I)\)であり，右辺は完全函手の合成として完全函手だからである． </p>
+<p>さて，平坦層からなる上に有界な複体\(Q \in \mathsf{K}^-(\mathbf{k}_X)\)で\(Q \underset {\text{qis}}{\overset {\sim }{\to }} G\)となるものと入射的層からなる下に有界な複体\(I \in \mathsf{K}^+(\mathbf{k}_X)\)で\(H \underset {\text{qis}}{\overset {\sim }{\to }} I\)となるものをとる．すると，左辺は\(\operatorname {Hom}^\bullet (F \otimes ^\bullet Q,I)\)で，上で見たことから\(\mathop{{\mathcal{H}}om}\nolimits ^\bullet (Q,I)\)が既に入射的層からなる複体なので取り替えなくてよく，右辺は\(\operatorname {Hom}^\bullet (F,\mathop{{\mathcal{H}}om}\nolimits ^\bullet (Q,I))\)である．符号の計算を頑張るとアーベル圏の随伴からこれらが同型であることがわかるので，結果が従う．</p>
+</div></details>
+<p>\(\mathop{\mathrm{R}\mathrm{Hom}}\nolimits \)の\(0\)次コホモロジーは導来圏の\(\operatorname {Hom}\)なので，随伴\((\stackrel{\mathrm{L}}{\otimes }, \mathop{\mathrm{R}\mathcal{H}om}\nolimits )\)が成り立つことに注意しましょう．また，\(G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)ならば証明の\(Q\)を有界にとれるので，\(F \in \mathsf{D}^+(\mathbf{k}_X)\)に対しても同じ同型が成り立ちます．同様の議論で，\(F,G \in \mathsf{D}^-(\mathbf{k}_X)\)と\(H \in \mathsf{D}^+(\mathbf{k}_X)\)に対して自然な同型</p>
+<div class="display" id="a0000000315">
+  \[  \mathop{\mathrm{R}\mathcal{H}om}\nolimits (F \stackrel{\mathrm{L}}{\otimes }G,H) \simeq \mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,\mathop{\mathrm{R}\mathcal{H}om}\nolimits (G,H))  \]
+</div>
+<p> も得られます．この証明のようにあるクラスの層に演算をかけても良いクラスに送られるという条件を用いて導来圏で様々な同型を示すことが基本的なテクニックです． </p>
+<h4 id="a0000000316">順像と逆像</h4>
+<p> さて次に外部演算の順像と逆像について考えます．以下では\(f \colon X \to Y\)を連続写像とします． </p>
+<p>順像函手\(f_* \colon \operatorname {Mod}(\mathbf{k}_X) \to \operatorname {Mod}(\mathbf{k}_Y)\)は左完全函手で，脆弱層からなる\(\operatorname {Mod}(\mathbf{k}_X)\)の充満部分圏が\(f_*\)入射的となるのでした．したがって，右導来函手の存在定理（定理 <a href="subsec-derived_functor_derived_cat.html#theorem:derived_functor_existence">2.1.28</a>）より，右導来函手\(\mathrm{R}f_* \colon \mathsf{D}^+(\mathbf{k}_X) \to \mathsf{D}^+(\mathbf{k}_Y)\)が存在します．\(F \in \mathsf{D}^+(\mathbf{k}_X)\)に対して，脆弱層からなる下に有界な複体\(F' \in \mathsf{K}^+(\mathbf{k}_X)\)で\(F \underset {\text{qis}}{\overset {\sim }{\to }} F'\)となるものをとって\(\mathrm{R}f_*F=f_*F'\)と計算されます．\(f_*\)は脆弱層を脆弱層に送る（補題 <a href="subsec-direct_inverse_image.html#lemma:push_flabby">1.3.15</a>）ので，導来函手の合成についての命題 <a href="subsec-derived_functor_derived_cat.html#proposition:derived_functor_composition">2.1.31</a>から次が得られます． </p>
+<section class="env env-proposition" id="a0000000317"><h4 class="env-head"><span class="env-label">命題 2.2.8</span><span class="env-title">合成の導来順像は導来順像の合成</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)と\(g \colon Y \to Z\)を2つの連続写像とすると，\(F \in \mathsf{D}^+(\mathbf{k}_X)\)に対して自然に\(\mathrm{R}(g \circ f)_*F \simeq \mathrm{R}g_*\mathrm{R}f_* F\)が成り立つ．</p>
+</div></section>
+<p>一点への連続写像\(a_X \colon X \to \mathrm{pt}\)に対しては\(\mathrm{R}{a_X}_*=\mathrm{R}\Gamma (X;\ast )\)であって，\(n \in \mathbb {Z}\)に対して\(H^n(X;\ast )=H^n \circ \mathrm{R}\Gamma (X;\ast )\)とあらわします．これは以前定義した層係数コホモロジーと一致しています．特に層係数コホモロジー導入の動機であった完全列を右に引き伸ばすという話は，「\(\mathsf{D}^+(\mathbf{k}_X)\)における完全三角\(F \to G \to H \to F[1]\)に対して\(\mathrm{R}\Gamma (X;F) \to \mathrm{R}\Gamma (X;G) \to \mathrm{R}\Gamma (X;H) \to \mathrm{R}\Gamma (X;F)[1]\)が\(\mathsf{D}^+(Ab)\)における完全三角である」というところに吸収されたのでした．実際，これは右導来函手\(\mathrm{R}\Gamma (X;\ast )\)が完全三角を完全三角に送ることから成り立っていて，\(H^0\)がコホモロジー的函手であることと\(H^n=H^0 \circ [n]\)であることから，後者の完全三角から長完全列</p>
+<div class="display" id="a0000000318">
+  \[  \cdots \to H^{n-1}(X;H) \to H^n(X;F) \to H^n(X;G) \to H^n(X;H) \to H^{n+1}(X;F) \to \cdots  \]
+</div>
+<p> が得られるからです． </p>
+<section class="env env-remark" id="a0000000319"><h4 class="env-head"><span class="env-label">注意 2.2.9</span><span class="env-title">連結準同型の符号</span></h4><div class="env-body">
+<p> 図式追跡あるいは蛇の補題で普通に作った連結準同型の符号と導来圏での射\(H \to F[1]\)から誘導される射は符号がずれることがあるので注意が必要である．</p>
+</div></section>
+<p>次に逆像\(f^{-1} \colon \operatorname {Mod}(\mathbf{k}_Y) \to \operatorname {Mod}(\mathbf{k}_X)\)ですが，これは完全函手なのでした．したがって，任意の擬同型を擬同型に送るので何も気にする必要がなくただ\(f^{-1}\)を施すだけで函手\(f^{-1} \colon \mathsf{D}^*(\mathbf{k}_Y) \to \mathsf{D}^*(\mathbf{k}_X)\)<span class="nobr">（\(*=\emptyset ,+,-,\mathrm{b}\)）</span>が定まります． </p>
+<p>逆像と順像は層のアーベル圏においては随伴でしたが，それは導来圏でも成り立ちます． </p>
+<section class="env env-proposition" id="a0000000320"><h4 class="env-head"><span class="env-label">命題 2.2.10</span><span class="env-title">導来圏でも逆像と順像は随伴</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^+(\mathbf{k}_X)\)と\(G \in \mathsf{D}(\mathbf{k}_Y)\)に対して，自然な同型</p>
+<div class="display" id="a0000000321">
+  \[  \mathop{\mathrm{R}\mathrm{Hom}}\nolimits _X(f^{-1}G,F) \simeq \mathop{\mathrm{R}\mathrm{Hom}}\nolimits _Y(G,\mathrm{R}f_*F)  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000322"><summary>証明</summary><div class="proof-body">
+<p>はじめから\(F\)は入射的層からなる複体としてよい．すると，右辺は\(\mathop{\mathrm{R}\mathrm{Hom}}\nolimits _Y(G,f_*F)\)であるが，入射的層の順像も入射的（命題 <a href="subsec-direct_inverse_image.html#proposition:injective_push">1.3.27</a>）なので，これは\(\operatorname {Hom}^\bullet _Y(G,f_*F)\)である．アーベル圏での随伴を使うと最後の複体は\(\operatorname {Hom}^\bullet _X(f^{-1}G,F)\)と同型になるが，これは左辺に等しい．</p>
+</div></details>
+<p>さらに強くsheaf Homについても同型が言えます． </p>
+<section class="env env-proposition" id="a0000000323"><h4 class="env-head"><span class="env-label">命題 2.2.11</span><span class="env-title">逆像と導来順像の随伴のsheaf Hom版</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^+(\mathbf{k}_X)\)と\(G \in \mathsf{D}^-(\mathbf{k}_Y)\)に対して，自然な同型</p>
+<div class="display" id="a0000000324">
+  \[  \mathrm{R}f_* \mathop{\mathrm{R}\mathcal{H}om}\nolimits _X(f^{-1}G,F) \simeq \mathop{\mathrm{R}\mathcal{H}om}\nolimits _Y(G,\mathrm{R}f_*F)  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000325"><summary>証明</summary><div class="proof-body">
+<p>はじめから\(F\)は入射的層からなる複体としてよい．すると，上と同様にして右辺は\(\mathop{{\mathcal{H}}om}\nolimits ^\bullet _Y(G,f_*F)\)である．一方，左辺は\(\mathop{{\mathcal{H}}om}\nolimits ^\bullet _X(f^{-1}G,F)\)が脆弱層からなる複体であることから，\(f_*\mathop{{\mathcal{H}}om}\nolimits ^\bullet _X(f^{-1}G,F)\)である．よって，アーベル圏での同型から結果が得られる．</p>
+</div></details>
+<p>だんだんと証明のやり方にも慣れてきたと思うので，以下ではときどき証明は省略します． </p>
+<h4 id="a0000000326">固有順像</h4>
+<p> さて，それでは固有順像について考えてみましょう．\(f \colon X \to Y\)を（局所コンパクトハウスドルフ空間の間の）連続写像とすると，固有順像\(f_! \colon \operatorname {Mod}(\mathbf{k}_X) \to \operatorname {Mod}(\mathbf{k}_Y)\)は左完全函手でした．この函手の右導来函手を計算するために，\(f_!\)入射的な充満部分圏であって\(f_!\)で送ってもその性質を満たすものがあるとうれしいわけです．それが以下で説明するc柔軟層というものです． </p>
+<p>\(F \in \operatorname {Mod}(\mathbf{k}_X)\)と\(X\)のコンパクト部分集合\(K\)に対して，\(\Gamma (K;F|_K)\)は\(K\)を含む\(X\)の開部分集合\(U\)をわたる\(F\)の切断の帰納極限と同型になります．すなわち</p>
+<div class="display" id="a0000000327">
+  \[  \Gamma (K;F|_K) \simeq \varinjlim _{K \subset U} \Gamma (U;F)  \]
+</div>
+<p> が成り立つことがわかります．随伴に付随する射または上の帰納極限との同型により制限写像\(\rho _{K,X} \colon \Gamma (X;F) \to \Gamma (K;F|_K)\)が誘導されます．c柔軟層とは脆弱層の定義で任意の開部分集合への制限写像が全射のところを任意のコンパクト部分集合への制限写像が全射に置き換えたものです．cはコンパクトを意味します． </p>
+<section class="env env-definition" id="a0000000328"><h4 class="env-head"><span class="env-label">定義 2.2.12</span><span class="env-title">c柔軟層</span></h4><div class="env-body">
+<p> \(F \in \operatorname {Mod}(\mathbf{k}_X)\)が<b class="bfseries">c柔軟</b>（c-soft）であるとは，任意の\(X\)のコンパクト部分集合\(K\)に対して制限写像\(\rho _{K,X} \colon \Gamma (X;F) \to \Gamma (K;F|_K)\)が全射であることをいう．</p>
+</div></section>
+<section class="env env-example" id="example:c-soft"><h4 class="env-head"><a class="env-label" href="#example:c-soft">例 2.2.13</a><span class="env-title">c柔軟層の例</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>上で見たコンパクト部分集合上の切断と帰納極限との同型により，脆弱層はc柔軟層である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(X\)を\(C^\infty \)級多様体とすると，\(X\)上の\(C^\infty \)級函数の層\(C^\infty _X\)は\(1\)の分割の存在によりc柔軟である．</p>
+</li>
+</ol>
+</div></section>
+<p>c柔軟層の性質は次のようにまとめられます． </p>
+<section class="env env-proposition" id="proposition:c-soft"><h4 class="env-head"><a class="env-label" href="#proposition:c-soft">命題 2.2.14</a><span class="env-title">c柔軟層の性質</span></h4><div class="env-body">
+<p> \(F \in \operatorname {Mod}(\mathbf{k}_X)\)をc柔軟層とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(Z\)を\(X\)の局所閉部分集合とすると\(F|_Z\)はc柔軟である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(f \colon X \to Y\)を連続写像とすると\(f_!F\)はc柔軟である．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>\(Z\)を\(X\)の局所閉部分集合とすると\(F_Z\)はc柔軟である．</p>
+</li>
+</ol>
+</div></section>
+<details class="proof" id="a0000000329"><summary>証明（概略）</summary><div class="proof-body">
+<p> \(F\)がc柔軟であることと，任意の\(X\)の閉部分集合\(Z\)に対して制限写像\(\Gamma _c(X;F) \to \Gamma _c(Z;F|_Z)\)が全射であることとが同値であることがチェックできる． </p>
+<p>(i)は上のことを使えばよい．(ii)は任意の\(Y\)のコンパクト部分集合\(K\)に対して固有基底変換を使って\(\Gamma (K;f_!F) \simeq \Gamma _c(f^{-1}(K);F|_{f^{-1}(K)})\)であることと上のことから従う．(iii)は(i)と(ii)から得られる．</p>
+</div></details>
+<p>c柔軟層のなす\(\operatorname {Mod}(\mathbf{k}_X)\)の充満部分圏は実際に\(f_!\)入射的になっています． </p>
+<section class="env env-proposition" id="proposition:c-soft_injective"><h4 class="env-head"><a class="env-label" href="#proposition:c-soft_injective">命題 2.2.15</a><span class="env-title">c柔軟層のなす部分圏は固有順像に関して入射的</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)を連続写像とする．このとき，c柔軟層のなす\(\operatorname {Mod}(\mathbf{k}_X)\)の充満部分圏は\(f_!\)入射的である．</p>
+</div></section>
+<details class="proof" id="a0000000330"><summary>証明（概略）</summary><div class="proof-body">
+<p> 3つの条件を確かめればよい． </p>
+<p>(1)は脆弱層がc柔軟であることと，任意の層は脆弱層に単射で埋め込めることから従う． </p>
+<p>(3)は任意の\(y \in Y\)に対して\(y\)の茎での完全性を調べればよいが，固有順像の茎は計算できて\((f_!F)_y \simeq \Gamma _c(f^{-1}(y);F|_{f^{-1}(y)})\)であること（命題 <a href="subsec-proper_direct_image.html#proposition:proper_direct_image_stalk">1.3.30</a>）と制限もc柔軟であることから，\(f=a_X \colon X \to \mathrm{pt}\)として示せばよい．つまり，\(0 \to F \to G \to H \to 0\)を\(\operatorname {Mod}(\mathbf{k}_X)\)の完全列で\(F\)がc柔軟のときに\(0 \to \Gamma _c(X;F) \to \Gamma _c(X;G) \to \Gamma _c(X;H) \to 0\)が完全であることを示せばよい．これはちょっと面倒で脆弱層と大域切断函手に対して同様のことを示したとき（命題 <a href="subsec-flabby_cohomology.html#proposition:flabby">1.2.6</a>の(i)）にZornの補題を使ったところをコンパクト性を使って有限被覆の議論に置き換えればできる． </p>
+<p>(2)は脆弱層のときと同じ議論で(3)とc柔軟の定義から従う．</p>
+</div></details>
+<section class="env env-remark" id="remark:c-soft"><h4 class="env-head"><a class="env-label" href="#remark:c-soft">注意 2.2.16</a><span class="env-title">遠可算型空間上のc柔軟層の部分圏は大域切断函手に関しても入射的</span></h4><div class="env-body">
+<p> \(X\)が遠可算型（countable at infinity）のときは命題 <a href="subsec-operation_derived_cat.html#proposition:c-soft">2.2.14</a>の(iii)を使うことで次がわかる． </p>
+<section class="env env-claim" id="a0000000331"><h4 class="env-head"><span class="env-label">主張</span></h4><div class="env-body">
+<p>\(0 \to F \to G \to H \to 0\)が\(\operatorname {Mod}(\mathbf{k}_X)\)の完全列で\(F\)がc柔軟ならば\(0 \to \Gamma (X;F) \to \Gamma (X;G) \to \Gamma (X;H) \to 0\)は完全列である．</p>
+</div></section>
+<p>これはc柔軟層のなす\(\operatorname {Mod}(\mathbf{k}_X)\)の充満部分圏は\(\Gamma (X;\ast )\)入射的であることを示しているので，大域切断函手の右導来函手はc柔軟層に擬同型で取り替えて計算することができる．特にc柔軟層は非輪状である（例 <a href="subsec-flabby_cohomology.html#example:acyclic">1.2.17</a>）．これが命題 <a href="subsec-flabby_cohomology.html#proposotion:deRham">1.2.19</a>で見たde Rham複体で定数層の層係数コホモロジーが計算できる理由である．</p>
+</div></section>
+<p>上の命題 <a href="subsec-operation_derived_cat.html#proposition:c-soft_injective">2.2.15</a>によって\(f_!\)の右導来函手\(\mathrm{R}f_! \colon \mathsf{D}^+(\mathbf{k}_X) \to \mathsf{D}^+(\mathbf{k}_Y)\)が存在します．この導来函手は，\(F \in \mathsf{D}^+(\mathbf{k}_X)\)に対してc柔軟層からなる下に有界な複体\(F' \in \mathsf{K}^+(\mathbf{k}_X)\)で\(F \underset {\text{qis}}{\overset {\sim }{\to }} F'\)となるものをとって\(\mathrm{R}f_!F=f_!F'\)と計算できます．\(f_!\)はc柔軟層をc柔軟層に送るので，導来函手の合成に関する命題 <a href="subsec-derived_functor_derived_cat.html#proposition:derived_functor_composition">2.1.31</a>から次が得られます． </p>
+<section class="env env-proposition" id="a0000000332"><h4 class="env-head"><span class="env-label">命題 2.2.17</span><span class="env-title">合成の導来固有順像は導来固有順像の合成</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)と\(g \colon Y \to Z\)を2つの連続写像とすると，\(F \in \mathsf{D}^+(\mathbf{k}_X)\)に対して自然に\(\mathrm{R}(g \circ f)_!F \simeq \mathrm{R}g_!\mathrm{R}f_! F\)が成り立つ．</p>
+</div></section>
+<p>固有基底変換も次のように導来函手に拡張されます． </p>
+<section class="env env-proposition" id="proposition:proper_base_change"><h4 class="env-head"><a class="env-label" href="#proposition:proper_base_change">命題 2.2.18</a><span class="env-title">固有基底変換（proper base change）</span></h4><div class="env-body">
+<p> 位相空間のファイバー積の図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+        X' \ar[r]^-{f'} \ar[d]_-{g'} &amp; Y' \ar[d]^-{g} \\
+        X \ar[r]_-{f} &amp; Y
+    }" loading="lazy" src="img/d8f32a85d249b.svg" style="width:8.04em"/></div>
+<p> と\(F \in \mathsf{D}^+(\mathbf{k}_X)\)に対して，自然な同型</p>
+<div class="display" id="a0000000333">
+  \[  g^{-1}\mathrm{R}f_!F \simeq \mathrm{R}f'_! g'^{-1}F \in \mathsf{D}^+(\mathbf{k}_{Y'})  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<p>特に\(f \colon X \to Y\)と\(F \in \mathsf{D}^+(\mathbf{k}_X)\)に対して，任意の\(y \in Y\)について\((\mathrm{R}f_!F)_y \simeq \mathrm{R}\Gamma _c(f^{-1}(y);F|_{f^{-1}(y)})\)が成り立つことに注意しましょう． </p>
+<p>次は<b class="bfseries">射影公式</b>（projection formula）と呼ばれ，いろいろなところで役立つ同型です． </p>
+<section class="env env-proposition" id="proposition:projection_formula"><h4 class="env-head"><a class="env-label" href="#proposition:projection_formula">命題 2.2.19</a><span class="env-title">射影公式（projection formula）</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)を連続写像，<span class="nobr">\(F \in \mathsf{D}^+(\mathbf{k}_X)\)，</span>\(G \in \mathsf{D}^+(\mathbf{k}_Y)\)とする．このとき，同型</p>
+<div class="display" id="a0000000334">
+  \[  \mathrm{R}f_!F \stackrel{\mathrm{L}}{\otimes }G \simeq \mathrm{R}f_!(F \stackrel{\mathrm{L}}{\otimes }f^{-1}G)  \]
+</div>
+<p> が成り立つ．（\(\mathbf{k}\)は有限な弱大域次元を持つと仮定していたことに注意する．）</p>
+</div></section>
+<details class="proof" id="a0000000335"><summary>証明（概略）</summary><div class="proof-body">
+<p> まず\(S \in \operatorname {Mod}(\mathbf{k}_X)\)と\(\mathbf{k}\)上平坦な加群\(M\)に対して，同型\(\Gamma _c(X;S) \otimes _\mathbf{k}M \simeq \Gamma _c(X;S \otimes M_X)\)が成り立つことが示せる．特に，\(S\)がc柔軟なら\(S \otimes _\mathbf{k}M_X\)もc柔軟である．ゆえに\(H \in \operatorname {Mod}(\mathbf{k}_Y)\)が\(\mathbf{k}\)上平坦な層ならば，茎を考えることにより\((\ast ) \otimes f^{-1}H\)は\(X\)上のc柔軟層を任意のファイバー\(f^{-1}(y)\)に制限したときにc柔軟となる層に送る．任意のファイバー\(f^{-1}(y)\)に制限したときにc柔軟となる層のなす\(\operatorname {Mod}(\mathbf{k}_X)\)の充満部分圏は\(f_!\)入射的であるから，命題を示すには\(G\)が\(\mathbf{k}\)上平坦な層からなる複体として茎の同型を見ればよい．</p>
+</div></details>
+<p>さてテンソル積とsheaf Hom・逆像と順像はそれぞれ導来圏でも随伴になっていたのでした．しかし，固有順像には相方がいなくて悲しくなってしまいます．これはアーベル圏では存在しないと以前説明しましたが，マイルドな仮定のもとで導来した固有順像\(\mathrm{R}f_! \colon \mathsf{D}^+(\mathbf{k}_X) \to \mathsf{D}^+(\mathbf{k}_Y)\)には右随伴\(f^! \colon \mathsf{D}^+(\mathbf{k}_Y) \to \mathsf{D}^+(\mathbf{k}_X)\)が存在します．これが<b class="bfseries">上付きびっくり</b>というものなのです．これは次節でゆっくり説明します． </p>
+<h4 id="a0000000336">その他の演算</h4>
+<p>さて上の5つの演算の他にも役立つ演算があったのでした．その導来函手について少しだけ説明します． </p>
+<h4 id="a0000000337">台の切り落としと相対コホモロジー</h4>
+<p>\(Z\)を\(X\)の局所閉部分集合としたとき，台の切り落とし函手\((\ast )_Z \colon \operatorname {Mod}(\mathbf{k}_X) \to \operatorname {Mod}(\mathbf{k}_X)\)は完全だったので，導来圏の函手\((\ast )_Z \colon \mathsf{D}^*(\mathbf{k}_X) \to \mathsf{D}^*(\mathbf{k}_X)\)<span class="nobr">（\(*=\emptyset ,+,-,\mathrm{b}\)）</span>を誘導します．複体の短完全列が導来圏における完全三角を与えること（補題 <a href="subsec-derived_cat_abelian.html#lemma:exact_sequence_triangle">2.1.20</a>）と台の切り落としに付随する完全列（命題 <a href="subsec-relative_cohomology.html#proposition:cut-off_exact">1.3.42</a>）から次が得られます．(i)は切除，(ii)と(iii)はMayer–Vietorisに対応します． </p>
+<section class="env env-proposition" id="a0000000338"><h4 class="env-head"><span class="env-label">命題 2.2.20</span><span class="env-title">台の切り落としに付随する完全三角</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^+(\mathbf{k}_X)\)とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(Z\)を\(X\)の閉部分集合とすると，完全三角</p>
+<div class="display" id="a0000000339">
+  \[  F_{X \setminus Z} \to F \to F_Z \to F_{X \setminus Z}[1]  \]
+</div>
+<p> が存在する．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(Z_1\)と\(Z_2\)を\(X\)の2つの閉部分集合とすると，完全三角</p>
+<div class="display" id="a0000000340">
+  \[  F_{Z_1 \cup Z_2} \to F_{Z_1} \oplus F_{Z_2} \to F_{Z_1 \cap Z_2} \to F_{Z_1 \cup Z_2}[1]  \]
+</div>
+<p> が存在する．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>\(U_1\)と\(U_2\)を\(X\)の2つの開部分集合とすると，完全三角</p>
+<div class="display" id="a0000000341">
+  \[  F_{U_1 \cap U_2} \to F_{U_1} \oplus F_{U_2} \to F_{U_1 \cup U_2} \to F_{U_1 \cap U_2}[1]  \]
+</div>
+<p> が存在する．</p>
+</li>
+</ol>
+</div></section>
+<p>次に相対コホモロジーについて考えましょう．\(\operatorname {Mod}(\mathbf{k}_X)\)は十分多くの入射的対象を持つので，左完全函手\(\Gamma _Z \colon \operatorname {Mod}(\mathbf{k}_X) \to \operatorname {Mod}(\mathbf{k}_X)\)の右導来函手\(\mathrm{R}\Gamma _Z \colon \mathsf{D}^+(\mathbf{k}_X) \to \mathsf{D}^+(\mathbf{k}_X)\)が考えられます．\(F \in \mathsf{D}^+(\mathbf{k}_X)\)に対して入射的層からなる複体\(I\)で\(F \underset {\text{qis}}{\overset {\sim }{\to }} I\)となるものをとって，\(\mathrm{R}\Gamma _Z(F)=\Gamma _Z(I)\)と計算されるわけです．入射的層は脆弱であること（補題 <a href="subsec-derived_functor.html#lemma:injective_implies_flabby">1.2.38</a>）・脆弱層に対する相対コホモロジーの完全列（補題 <a href="subsec-relative_cohomology.html#lemma:relative_exact_flabby">1.3.47</a>）・複体の短完全列が導来圏における完全三角を与えること（補題 <a href="subsec-derived_cat_abelian.html#lemma:exact_sequence_triangle">2.1.20</a>）から次も得られます．ここでもやはり(i)は切除，(ii)と(iii)はMayer–Vietorisに対応します． </p>
+<section class="env env-proposition" id="a0000000342"><h4 class="env-head"><span class="env-label">命題 2.2.21</span><span class="env-title">相対コホモロジーの完全三角</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^+(\mathbf{k}_X)\)とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(Z\)を\(X\)の局所閉部分集合，\(Z'\)を\(Z\)の閉部分集合とすると，完全三角</p>
+<div class="display" id="a0000000343">
+  \[  \mathrm{R}\Gamma _{Z'}(F) \to \mathrm{R}\Gamma _Z(F) \to \mathrm{R}\Gamma _{Z \setminus Z'}(F) \to \mathrm{R}\Gamma _{Z'}(F)[1]  \]
+</div>
+<p> が存在する．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(Z_1\)と\(Z_2\)を\(X\)の2つの閉部分集合とすると，完全三角</p>
+<div class="display" id="a0000000344">
+  \[  \mathrm{R}\Gamma _{Z_1 \cap Z_2}(F) \to \mathrm{R}\Gamma _{Z_1}(F) \oplus \mathrm{R}\Gamma _{Z_2}(F) \to \mathrm{R}\Gamma _{Z_1 \cup Z_2}(F) \to \mathrm{R}\Gamma _{Z_1 \cap Z_2}(F)[1]  \]
+</div>
+<p> が存在する．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>\(U_1\)と\(U_2\)を\(X\)の2つの開部分集合とすると，完全三角</p>
+<div class="display" id="a0000000345">
+  \[  \mathrm{R}\Gamma _{U_1 \cup U_2}(F) \to \mathrm{R}\Gamma _{U_1}(F) \oplus \mathrm{R}\Gamma _{U_2}(F) \to \mathrm{R}\Gamma _{U_1 \cap U_2}(F) \to \mathrm{R}\Gamma _{U_1 \cup U_2}(F)[1]  \]
+</div>
+<p> が存在する．</p>
+</li>
+</ol>
+</div></section>
+<p>台の切り落とし函手と相対コホモロジーは導来圏でも随伴の関係です． </p>
+<section class="env env-lemma" id="a0000000346"><h4 class="env-head"><span class="env-label">補題 2.2.22</span><span class="env-title">導来圏でも台の切り落とし函手と相対コホモロジーは随伴</span></h4><div class="env-body">
+<p> \(Z\)を\(X\)の局所閉部分集合とする．このとき，\(F,G \in \mathsf{D}^+(\mathbf{k}_X)\)に対して，自然な同型</p>
+<div class="display" id="a0000000347">
+  \[  \mathop{\mathrm{R}\mathrm{Hom}}\nolimits (F_Z,G) \simeq \mathop{\mathrm{R}\mathrm{Hom}}\nolimits (F,\mathrm{R}\Gamma _Z(G))  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000348"><summary>証明</summary><div class="proof-body">
+<p>\(G\)を入射的層からなる複体として示せばよいが，アーベル圏での随伴から\(\Gamma _Z\)は入射的層を入射的層に送るので結果が従う．</p>
+</div></details>
+<h4 id="a0000000349">層の合成演算</h4>
+<p>ここでいろいろな場面で役立つ層の意味での積分変換を導入しておきましょう．そのために，函数の積分変換を思い出してみます．\(Y\)上の函数\(g(y)\)の\(X \times Y\)上の核函数\(k(x,y)\)による積分変換は可積分性などを無視すると，</p>
+<div class="display" id="a0000000350">
+  \[  \int _Y k(x,y) g(y) dy  \]
+</div>
+<p> と定義されたのでした．よく考えるとこれは</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">1.</span><p>\(Y\)上の函数\(g(y)\)を\(Y\)の成分のみに依存する\(X \times Y\)上の函数とみなす．</p>
+</li>
+<li class="labeled"><span class="item-label">2.</span><p>\(X \times Y\)上の函数\(k(x,y)\)をかける．</p>
+</li>
+<li class="labeled"><span class="item-label">3.</span><p>\(Y\)成分で積分する．</p>
+</li>
+</ul>
+<p> という操作の組合せでできています．これを層の言葉に直していけば層の積分変換は次のように定めるのが自然です：\(G \in \mathsf{D}^+(\mathbf{k}_Y)\)に対して</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">1.</span><p>\(G\)を射影\(X \times Y \to Y\)で引き戻して\(X \times Y\)上の層を作る．</p>
+</li>
+<li class="labeled"><span class="item-label">2.</span><p>\(K \in \mathsf{D}^+(\mathbf{k}_{X \times Y})\)をテンソルする．</p>
+</li>
+<li class="labeled"><span class="item-label">3.</span><p>射影\(X \times Y \to X\)の固有順像をとる．</p>
+</li>
+</ul>
+<p>実際，固有順像はファイバーに沿った積分という気分なのでした．これをもうちょっとだけ一般化して，層の意味の核の合成演算を定義します． </p>
+<section class="env env-definition" id="definition:sheaf_composition"><h4 class="env-head"><a class="env-label" href="#definition:sheaf_composition">定義 2.2.23</a><span class="env-title">核の合成演算</span></h4><div class="env-body">
+<p> <span class="nobr">\(X\)，</span><span class="nobr">\(Y\)，</span>\(Z\)を位相空間として<span class="nobr">\(q_{XY}\)，</span><span class="nobr">\(q_{XZ}\)，</span>\(q_{YZ}\)をそれぞれ\(X \times Y \times Z\)からの<span class="nobr">\(X \times Y\)，</span><span class="nobr">\(X \times Z\)，</span>\(Y \times Z\)への射影とする：</p>
+<div class="display diagram"><img alt="\xymatrix{
+        &amp; X \times Y \times Z \ar[ld]_-{q_{XY}} \ar[d]^-{q_{XZ}} \ar[rd]^-{q_{YZ}} &amp; \\
+        X \times Y &amp; X \times Z &amp; Y \times Z.
+    }" loading="lazy" src="img/db99ae5673c08.svg" style="width:20.97em"/></div>
+<p> このとき，\(K_{XY} \in \mathsf{D}^+(\mathbf{k}_{X \times Y})\)と\(K_{YZ} \in \mathsf{D}^+(\mathbf{k}_{Y \times Z})\)に対して，</p>
+<div class="display" id="a0000000351">
+  \[  K_{XY} \circ _Y K_{YZ} \coloneqq \mathrm{R}{q_{XZ}}_!\left( q_{XY}^{-1}K_{XY} \stackrel{\mathrm{L}}{\otimes }q_{YZ}^{-1} K_{YZ} \right)  \]
+</div>
+<p> と定め，\(K_{XY} \circ _Y K_{YZ}\)を\(K_{XY}\)と\(K_{YZ}\)の\(Y\)上の<b class="bfseries">合成</b>（composition）と呼ぶ．文脈から明らかな場合は\(\circ _Y\)を単に\(\circ \)と書く．</p>
+</div></section>
+<p>合成演算は結合的であることがチェックできます．さっき考えていた積分変換は\(Z=\mathrm{pt}\)の場合に対応します．この合成演算は次のように固有順像と逆像（とテンソル積）を特殊な場合として含んでいます．\(f \colon X \to Y\)を連続写像として\(\Gamma _f \subset X \times Y\)を\(f\)のグラフとします．このとき，\(\Gamma _f\)上の定数層の零延長\(\mathbf{k}_{\Gamma _f} \in \operatorname {Mod}(\mathbf{k}_{X \times Y})\)に関する積分変換を考えれば，\(F \in \mathsf{D}^+(\mathbf{k}_X)\)と\(G \in \mathsf{D}^+(\mathbf{k}_Y)\)に対して</p>
+<div class="display" id="a0000000352">
+  \[  \mathrm{R}f_! F \simeq F \circ \mathbf{k}_{\Gamma _f}, \quad f^{-1}G \simeq \mathbf{k}_{\Gamma _f} \circ G  \]
+</div>
+<p> となることがわかります．何かと便利な合成演算は新しい層を作る際に大活躍します． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-derived_cat_sheaves.html"><small>前</small>2.2.1 層の導来圏</a><a class="next" href="sect0006.html"><small>次</small> まとめ</a></nav></main></div>
+</body>
+</html>

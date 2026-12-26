@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.1.1 アーベル圏の導来圏 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details open><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html" aria-current="page"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-derived_category.html">2 導来圏と層理論</a> › <a href="section-derived_cat.html">2.1 導来圏と導来函手</a></p><div class="title-row"><h1 id="subsec:derived_cat_abelian"><span class="num">2.1.1</span> アーベル圏の導来圏</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>まず一般論としてアーベル圏の導来圏について説明します．これは以前にもちょっと説明したように「コホモロジーのことを考えたいけどコホモロジーはとりたくない」という悩みをある意味で解決してくれる道具なのです． </p>
+<p>以下ではずっと\(\mathcal{A}\)をアーベル圏とします．\(\mathcal{A}\)における複体</p>
+<div class="display" id="a0000000239">
+  \[  L^\bullet = \left[\cdots \xrightarrow {d^{n-2}} L^{n-1} \xrightarrow {d^{n-1}} L^n \xrightarrow {d^n} L^{n+1} \xrightarrow {d^{n+1}} \cdots \right]  \]
+</div>
+<p> と\(n \in \mathbb {Z}\)に対して，その複体の\(n\)次<b class="bfseries">コホモロジー</b>とは</p>
+<div class="display" id="a0000000240">
+  \[  H^n(L^\bullet ) \coloneqq \operatorname {Ker}d^n / \operatorname {Im}d^{n-1}  \]
+</div>
+<p> のことをいうのでした．複体の射\(f^\bullet \colon L^\bullet \to M^\bullet \)はコホモロジーに射\(H^n(f^\bullet ) \colon H^n(L^\bullet ) \to H^n(M^\bullet )\)を誘導して，\(f^\bullet \)と\(g^\bullet \colon L^\bullet \to M^\bullet \)がチェインホモトピックならばすべての\(n\)に対して\(H^n(f^\bullet )=H^n(g^\bullet )\)となるのでした． </p>
+<h4 id="a0000000241">分解について考え直してみる</h4>
+<p> 導来圏の定義をする前に，（かなり天下り的ですが）どうしてそのようなものを考えたいのかについて説明します．そのために層係数コホモロジーや導来函手を定義するときに使った分解というものについて，もう一度考え直してみましょう． </p>
+<p>\(\mathcal{A}\)の対象\(A \in \mathcal{A}\)の分解とは完全列\(0 \to A \xrightarrow {\varepsilon } L^0 \xrightarrow {d^0} L^1 \xrightarrow {d^1} L^2 \xrightarrow {d^2} \cdots \)のことでした．ここで\(L^n\)たちは良い対象（層係数コホモロジーでは脆弱層，一般の右導来函手では入射的対象）をとったのでした．さて，この分解を次のように書いてみます：</p>
+<div class="display diagram"><img alt="\xymatrix{
+    \cdots \ar[r] &amp; 0 \ar[r] \ar[d] &amp; A \ar[r] \ar[d]^-{\varepsilon} &amp; 0 \ar[r] \ar[d] &amp; 0 \ar[r] \ar[d] &amp; \cdots \\
+    \cdots \ar[r] &amp; 0 \ar[r] &amp; L^0 \ar[r]_-{d^0} &amp; L^1 \ar[r]_-{d^1} &amp; L^2 \ar[r]_-{d^2} &amp; \cdots.
+}" loading="lazy" src="img/d4a3bbd6d6d86.svg" style="width:26.84em"/></div>
+<p> すると，上の行は\(0\)次にだけ\(A\)がいて他は\(0\)である複体\(A^\bullet =[\cdots \to 0 \to A \to 0 \to \cdots ]\)であって，下の行は\(0\)次から始まっている複体\(L^\bullet =[\cdots \to 0 \to L^0 \to L^1 \to L^2 \to \cdots ]\)だと思えます．当たり前ですが縦の射たちと複体の微分は可換なので，縦の射たちは複体の射\(\varepsilon ^\bullet \colon A^\bullet \to L^\bullet \)を定めています．さて，分解であることは</p>
+<div class="display" id="a0000000242">
+  \[  \varepsilon \colon A \xrightarrow {\sim }\operatorname {Ker}d^0=H^0(L^\bullet ), \quad H^n(L^\bullet )=\operatorname {Ker}d^n / \operatorname {Im}d^{n-1} \simeq 0 \quad (n \in \mathbb {Z}_{\gt 0})  \]
+</div>
+<p> と言い換えられます．これらの条件と上の図式をよく見比べてみましょう．すると，条件は複体のコホモロジーに誘導される射\(H^n(\varepsilon ^\bullet ) \colon H^n(A^\bullet ) \to H^n(L^\bullet )\)がすべての\(n \in \mathbb {Z}\)に対して同型であることと同値になっています．このような観察から次のように考えてみます．</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">1.</span><p>コホモロジーに同型を誘導する複体の射があったとき，2つの複体は「同じもの」であるとみなしたい．上では\(A^\bullet \)と\(L^\bullet \)は同じものである．特にコホモロジーに同型を誘導する複体の射が同型となる圏があればうれしい．</p>
+</li>
+<li class="labeled"><span class="item-label">2.</span><p>\(A \in \mathcal{A}\)という\(\mathcal{A}\)の対象からスタートしても「同型」で複体に取り替えるので，はじめから複体の圏を考えて，そこにコホモロジーに同型を誘導する射の逆を付け加えればよい．\(\mathcal{A}\)の対象\(A \in \mathcal{A}\)は上で考えたように\(0\)次にだけ\(A\)がいて他は\(0\)という複体とみなせばよさそう．</p>
+</li>
+</ul>
+<p> これらを実現したのが次に説明する導来圏というものなのです．ここで何回も「コホモロジーに同型を誘導する複体の射」というのが面倒なので用語を導入しておきましょう． </p>
+<section class="env env-definition" id="a0000000243"><h4 class="env-head"><span class="env-label">定義 2.1.1</span><span class="env-title">擬同型</span></h4><div class="env-body">
+<p> 複体の射\(f^\bullet \colon L^\bullet \to M^\bullet \)が<b class="bfseries">擬同型</b>（quasi-isomorphism）であるとは，任意の\(n \in \mathbb {Z}\)に対して\(H^n(f^\bullet ) \colon H^n(L^\bullet ) \to H^n(M^\bullet )\)が\(\mathcal{A}\)における同型となることである．これを単に\(f^\bullet \colon L^\bullet \underset {\text{qis}}{\overset {\sim }{\to }} M^\bullet \)と書いたりする．</p>
+</div></section>
+<h4 id="a0000000244">導来圏の定義</h4>
+<p> さて，導来圏を作るには上で言った2つのことを実行すればよいだけなのですが，第<a href="subsec-derived_functor.html">1.2.2</a>小節で入射分解を考えたときには「チェインホモトピーを除いて」というものが出てきたのでまずこの関係で割った圏，ホモトピー圏を考えるとよさそうです．実は導来圏を考えるとこれまでたくさん使ってきて重要だった短完全列という概念がなくなってしまうのですが，それに代わる概念として「完全三角」というものを導入できます．これを考える際にもホモトピー圏が役立ちます． </p>
+<p>これまでは複体であることを強調するのに<span class="nobr">\(M^\bullet \)，</span>複体の射であることを強調するのに\(f^\bullet \)と書いてきましたが，今後はめんどくさいのと複体と複体でない\(\mathcal{A}\)の対象を区別する必要がないので単に\(M\)とか\(f\)と書いてしまいます． </p>
+<section class="env env-definition" id="a0000000245"><h4 class="env-head"><span class="env-label">定義 2.1.2</span><span class="env-title">複体の圏とホモトピー圏</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>対象が複体</p>
+<div class="display" id="a0000000246">
+  \[  L = \left[\cdots \xrightarrow {d^{n-2}_L} L^{n-1} \xrightarrow {d^{n-1}_L} L^n \xrightarrow {d^n_L} L^{n+1} \xrightarrow {d^{n+1}_L} \cdots \right]  \]
+</div>
+<p> たちで射が複体の射である圏を\(\mathsf{C}(\mathcal{A})\)と書き，\(\mathcal{A}\)の複体の圏と呼ぶ．\(\mathsf{C}(\mathcal{A})\)の充満部分圏で対象が\(n \ll 0\)<span class="nobr">（\(n \gg 0\)）</span>に対して\(L^n=0\)を満たすもの全体からなるものを\(\mathsf{C}^+(\mathcal{A})\)<span class="nobr">（\(\mathsf{C}^-(\mathcal{A})\)）</span>と書き，\(\mathcal{A}\)の下に（上に）有界な複体の圏と呼ぶ．また，\(\mathsf{C}(\mathcal{A})\)の充満部分圏で対象が\(|n| \gg 0\)に対して\(L^n=0\)を満たす複体\(L\)全体からなるものを\(\mathsf{C}^\mathrm {b}(\mathcal{A})\)と書き，\(\mathcal{A}\)の有界な複体の圏と呼ぶ．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(f, g \in \operatorname {Hom}_{\mathsf{C}(\mathcal{A})}(L,M)\)に対して，\(f\)と\(g\)がチェインホモトピックであるとき，\(f \underset {\text{ht}}{\sim } g\)と書くと，\(\underset {\text{ht}}{\sim }\)は同値関係になる．圏\(\mathsf{K}(\mathcal{A})\)を</p>
+<div class="display" id="a0000000247">
+  \[  \begin{cases}  \mathrm{Ob}(\mathsf{K}(\mathcal{A})) \coloneqq \mathrm{Ob}(\mathsf{C}(\mathcal{A})) \\ \operatorname {Hom}_{\mathsf{K}(\mathcal{A})}(L,M) \coloneqq \operatorname {Hom}_{\mathsf{C}(\mathcal{A})}(L,M)/\underset {\text{ht}}{\sim } \end{cases}  \]
+</div>
+<p> と定め，\(\mathsf{C}(\mathcal{A})\)の<b class="bfseries">ホモトピー圏</b>（homotopy category）と呼ぶ．\(\mathsf{C}\)を<span class="nobr">\(\mathsf{C}^+\)，</span><span class="nobr">\(\mathsf{C}^-\)，</span>\(\mathsf{C}^\mathrm {b}\)に取り替えて，<span class="nobr">\(\mathsf{K}^+(\mathcal{A})\)，</span><span class="nobr">\(\mathsf{K}^-(\mathcal{A})\)，</span>\(\mathsf{K}^\mathrm {b}(\mathcal{A})\)もそれぞれ同様に定める．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>\(L \in \mathsf{C}(\mathcal{A})\)と\(k \in \mathbb {Z}\)に対して，複体\(L[k] \in \mathsf{C}(\mathcal{A})\)を</p>
+<div class="display" id="a0000000248">
+  \[  \begin{cases}  L[k]^n \coloneqq L^{n+k} \\ d_{L[k]}^n \coloneqq (-1)^k d_L^{n+k} \end{cases}  \]
+</div>
+<p> により定め，複体の射\(f \colon L \to M\)に対して\(f[k] \colon L[k] \to M[k]\)を\(f[k]^n \coloneqq f^{n+k}\)により定める．すると，\([k] \colon \mathsf{C}(\mathcal{A}) \to \mathsf{C}(\mathcal{A}), L \mapsto L[k]\)は自己同型函手となる．これを\(k\)次の<b class="bfseries">シフト函手</b>（shift functor）と呼ぶ．\(k\)次のシフト函手\([k]\)は\(\mathsf{C}^*(\mathcal{A})\)と\(\mathsf{K}^*(\mathcal{A})\)<span class="nobr">（\(*=+,-,\mathrm{b}\)）</span>の自己同型函手も引き起こすが，これも\(k\)次のシフト函手と呼び，同じ\([k]\)であらわす．単にシフト函手と言ったら\(1\)次のシフト函手のことを指す．</p>
+</li>
+</ol>
+</div></section>
+<section class="env env-remark" id="a0000000249"><h4 class="env-head"><span class="env-label">注意 2.1.3</span><span class="env-title">擬同型はホモトピー圏の射に対してもwell-defined</span></h4><div class="env-body">
+<p> チェインホモトピックな2つの射はコホモロジーに同じ射を誘導するので，擬同型の概念はホモトピー圏の射に対しても定義される．</p>
+</div></section>
+<p>以下，導来函手の手前まで述べることは有界・非有界共通に成り立つので，<span class="nobr">\(\mathsf{C}^*(\mathcal{A})\)，</span>\(\mathsf{K}^*(\mathcal{A})\)と書いて，\(*\)には何も入らないか\(+,-,\mathrm{b}\)が入る（これを\(*=\emptyset , +,-,\mathrm{b}\)と書いてしまいます）として議論します． </p>
+<p>複体の圏はアーベル圏だったので短完全列が考えられましたが，ホモトピー圏に行くとチェインホモトピックな射を同一視してしまったので，これはアーベル圏ではなくなってしまい短完全列を考えることができなくなってしまいました．その代わりに次の完全三角というものを使います． </p>
+<section class="env env-definition" id="a0000000250"><h4 class="env-head"><span class="env-label">定義 2.1.4</span><span class="env-title">写像錐と完全三角</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(\mathsf{C}^*(\mathcal{A})\)の射\(f \colon L \to M\)に対して，\(f\)の<b class="bfseries">写像錐</b>（mapping cone）\(\operatorname{Mc}(f) \in \mathsf{C}^*(\mathcal{A})\)を</p>
+<div class="display" id="a0000000251">
+  \[  \begin{cases}  \operatorname{Mc}(f)^n \coloneqq L^{n+1} \oplus M^n \\ d_{\operatorname{Mc}(f)}^n \coloneqq \begin{bmatrix}  -d_{L}^{n+1} 
+
+&amp;  0 
+
+\\ f^{n+1} 
+
+&amp;  d_{M}^n 
+
+\end{bmatrix}\end{cases}  \]
+</div>
+<p> によって定める．また，複体の射\(\alpha (f) \colon M \to \operatorname{Mc}(f)\)と\(\beta (f) \colon \operatorname{Mc}(f) \to L[1]\)を</p>
+<div class="display" id="a0000000252">
+  \[  \alpha (f)^n \coloneqq \begin{bmatrix}  0 
+
+\\ \operatorname {id}_{M^n} 
+
+\end{bmatrix}, \quad \beta (f)^n \coloneqq \begin{bmatrix}  \operatorname {id}_{L^{n+1}} 
+
+&amp;  0 
+
+\end{bmatrix}  \]
+</div>
+<p> により定める．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>ホモトピー圏\(\mathsf{K}^*(\mathcal{A})\)における射の列\(L \xrightarrow {f} M \xrightarrow {g} N \xrightarrow {h} L[1]\)が<b class="bfseries">完全三角</b>（exact triangle, distinguished triangle）であるとは，ある複体の射\(f' \colon L' \to M'\)とホモトピー圏\(\mathsf{K}^*(\mathcal{A})\)で同型となる複体の射<span class="nobr">\(u \colon L \to L'\)，</span><span class="nobr">\(v \colon M \to M'\)，</span>\(w \colon N \to \operatorname{Mc}(f')\)が存在して，図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+            L \ar[r]^-{f} \ar[d]^-{u}_-{\rotatebox{90}{$\sim$}} &amp; M \ar[r]^-{g} \ar[d]^-{v}_-{\rotatebox{90}{$\sim$}} &amp; N \ar[r]^-{h} \ar[d]^-{w}_-{\rotatebox{90}{$\sim$}} &amp; L[1] \ar[d]^-{u[1]}_-{\rotatebox{90}{$\sim$}} \\
+            L' \ar[r]_-{f'} &amp; M' \ar[r]_-{\alpha(f')} &amp; \Mc(f') \ar[r]_-{\beta(f')} &amp; L'[1]
+        }" loading="lazy" src="img/d784bd4f9a31d.svg" style="width:21.34em"/></div>
+<p> が\(\mathsf{K}^*(\mathcal{A})\)の可換図式となることをいう．</p>
+</li>
+</ol>
+</div></section>
+<p>上の(ii)の可換図式は実は三角の同型という概念ですが完全三角しか使わないので飛ばしました．完全三角を三角形の図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+    L \ar[rr] &amp; &amp; M \ar[ld] \\
+    &amp; N \ar@{..&gt;}[lu]^-{+1} &amp;
+}" loading="lazy" src="img/d4361541b174e.svg" style="width:11.37em"/></div>
+<p> や最後の射に\(+1\)を付けて\(L \to M \to N \xrightarrow {+1}\)であらわすこともあります．完全三角については次のような性質があります．これらのいくつかの可換性は複体の圏では成り立たず，ホモトピー圏でないと正しくありません． </p>
+<section class="env env-proposition" id="proposition:TR"><h4 class="env-head"><a class="env-label" href="#proposition:TR">命題 2.1.5</a><span class="env-title">完全三角の性質</span></h4><div class="env-body">
+<p> \(\mathsf{K}^*(\mathcal{A})\)における完全三角の集まりは次の性質を満たす．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(TR0)</span><p>完全三角と同型な三角は完全三角である．</p>
+</li>
+<li class="labeled"><span class="item-label">(TR1)</span><p>任意の\(L \in \mathsf{K}^*(\mathcal{A})\)に対して\(L \xrightarrow {\operatorname {id}_L} L \to 0 \to L[1]\)は完全三角である．</p>
+</li>
+<li class="labeled"><span class="item-label">(TR2)</span><p>任意の\(\mathsf{K}^*(\mathcal{A})\)の射\(f \colon L \to M\)に対して，完全三角\(L \xrightarrow {f} M \to N \to L[1]\)が存在する．</p>
+</li>
+<li class="labeled"><span class="item-label">(TR3)</span><p>\(L \xrightarrow {f} M \xrightarrow {g} N \xrightarrow {h} L[1]\)が完全三角であることと\(M \xrightarrow {g} N \xrightarrow {h} L[1] \xrightarrow {-f[1]} M[1]\)が完全三角であることは同値である．</p>
+</li>
+<li class="labeled"><span class="item-label">(TR4)</span><p>2つの完全三角<span class="nobr">\(L \xrightarrow {f} M \to N \to L[1]\)，</span>\(L' \xrightarrow {f'} M' \to N' \to L'[1]\)と\(\mathsf{K}^*(\mathcal{A})\)の射<span class="nobr">\(u \colon L \to L'\)，</span>\(v \colon M \to M'\)であって\(f' \circ u = v \circ f\)を満たすものに対して，\(\mathsf{K}^*(\mathcal{A})\)における射\(w \colon N \to N'\)が存在して（一意であることは仮定しない）次の図式が可換となる：</p>
+<div class="display diagram"><img alt="\xymatrix{
+                L \ar[r]^-{f} \ar[d]^-{u} &amp; M \ar[r] \ar[d]^-{v} &amp; N \ar[r] \ar@{--&gt;}[d]^-{w} &amp; L[1] \ar[d]^-{u[1]} \\
+                L' \ar[r]_{f'} &amp; M' \ar[r] &amp; N' \ar[r] &amp; L'[1].
+            }" loading="lazy" src="img/d6e15e417007d.svg" style="width:19.14em"/></div>
+</li>
+</ol>
+</div></section>
+<p>実は完全三角の集まりは<b class="bfseries">八面体公理</b>（octahedral axiom）と呼ばれる(TR5)の条件も満たしますが，このノートではこの部分について完全にごまかすので省略しました． </p>
+<section class="env env-definition" id="a0000000253"><h4 class="env-head"><span class="env-label">定義 2.1.6</span><span class="env-title">三角圏</span></h4><div class="env-body">
+<p> 圏\(\mathcal{T}\)で自己同型函手\([1] \colon \mathcal{T}\to \mathcal{T}\)と完全三角と呼ばれる\(\mathcal{T}\)の射の列\(L \to M \to N \to L[1]\)の集まりが定まっていて，命題 <a href="subsec-derived_cat_abelian.html#proposition:TR">2.1.5</a>の(TR0)から(TR4)までと八面体公理と呼ばれる条件(TR5)を満たすとき，\(\mathcal{T}\)（と自己同型函手\([1]\)と完全三角の集まりの3つ組）は<b class="bfseries">三角圏</b>（triangulated category）と呼ばれる．</p>
+</div></section>
+<p>性質のうち面白いのは(TR3)です．完全三角があったとき，それをクルクルと回しても完全三角になることを言っています．そうすると完全三角に対して完全列を返すような函手を考えたくなってきますが，それが次のコホモロジー的函手です． </p>
+<section class="env env-definition" id="a0000000254"><h4 class="env-head"><span class="env-label">定義 2.1.7</span><span class="env-title">コホモロジー的函手</span></h4><div class="env-body">
+<p> \(\mathcal{B}\)をアーベル圏とする．加法函手\(T \colon \mathsf{K}^*(\mathcal{A}) \to \mathcal{B}\)が<b class="bfseries">コホモロジー的函手</b>（cohomological functor）であるとは，任意の完全三角\(L \to M \to N \to L[1]\)に対して，\(\mathcal{B}\)における列\(T(L) \to T(M) \to T(N)\)が完全となることをいう．</p>
+</div></section>
+<p>上の定義を見て「あれ？完全列3つだけでよいのかな？」と思うかもしれませんが，これで十分なのです．実際，(TR3)からクルっと回した\(M \to N \to L[1] \to M[1]\)も完全三角なので，列\(T(M) \to T(N) \to T(L[1])\)も完全です．これを繰り返すことで</p>
+<div class="display" id="a0000000255">
+  \[  \cdots \to T(N[k-1]) \to T(L[k]) \to T(M[k]) \to T(N[k]) \to T(L[k+1]) \to \cdots  \]
+</div>
+<p> という長完全列を得ることができます．コホモロジー的函手は完全三角があれば定義できるので，三角圏からの函手に対して定義できることにも注意しましょう． </p>
+<section class="env env-proposition" id="proposition:cohomological_functor"><h4 class="env-head"><a class="env-label" href="#proposition:cohomological_functor">命題 2.1.8</a><span class="env-title">コホモロジー的函手の例</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>函手\(H^0 \colon \mathsf{K}^*(\mathcal{A}) \to \mathcal{A}, L \mapsto H^0(L)\)はコホモロジー的函手である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(K \in \mathsf{K}^*(\mathcal{A})\)に対して函手\(\operatorname {Hom}_{\mathsf{K}^*(\mathcal{A})}(K,\ast ) \colon \mathsf{K}^*(\mathcal{A}) \to Ab\)と\(\operatorname {Hom}_{\mathsf{K}^*(\mathcal{A})}(\ast ,K) \colon \mathsf{K}^*(\mathcal{A})^{\mathrm{op}} \to Ab\)はコホモロジー的函手である．</p>
+</li>
+</ol>
+</div></section>
+<details class="proof" id="a0000000256"><summary>証明</summary><div class="proof-body">
+<p>(i)：\(L \xrightarrow {f} M \to \operatorname{Mc}(f) \to L[1]\)の形の完全三角について示せばよいが，\(0 \to M \to \operatorname{Mc}(f) \to L[1] \to 0\)は\(\mathsf{C}^*(\mathcal{A})\)における短完全列なので，\(H^0(M) \to H^0(\operatorname{Mc}(f)) \to H^0(L[1])\)は完全列である． </p>
+<p>(ii)：\(L \xrightarrow {f} M \xrightarrow {g} N \to L[1]\)を完全三角として，</p>
+<div class="display" id="a0000000257">
+  \[  \operatorname {Hom}(K,L) \xrightarrow {f \circ } \operatorname {Hom}(K,M) \xrightarrow {g \circ } \operatorname {Hom}(K,N)  \]
+</div>
+<p> が完全であることを示せばよい．まず(TR1)と(TR4)から次の図式で点線の射が存在して図式を可換にする：</p>
+<div class="display diagram"><img alt="\xymatrix{
+        L \ar[r]^-{\id_L} \ar[d]^-{\id_L} &amp; L \ar[r] \ar[d]^-{f} &amp; 0 \ar[r] \ar@{--&gt;}[d] &amp; L[1] \ar[d]^-{\id_L[1]} \\
+        L \ar[r]_-{f} &amp; M \ar[r]_-{g} &amp; N \ar[r] &amp; L[1]. 
+    }" loading="lazy" src="img/dd0eaa4dc1e21.svg" style="width:18.84em"/></div>
+<p> よって，\(g \circ f=0\)である．次に\(\phi \in \operatorname {Hom}(K,M)\)が\(g \circ \phi =0\)を満たしたとすると，(TR1)，(TR3)，(TR4)から次の図式で点線の射\(\psi \)が存在して図式を可換にする：</p>
+<div class="display diagram"><img alt="\xymatrix{
+        K \ar[r]^-{\id_K} \ar@{--&gt;}[d]^-{\psi} &amp; K \ar[r] \ar[d]^-{\phi} &amp; 0 \ar[r] \ar[d] &amp; K[1] \ar@{--&gt;}[d]^-{\psi[1]} \\
+        L \ar[r]_-{f} &amp; M \ar[r]_-{g} &amp; N \ar[r] &amp; L[1]. 
+    }" loading="lazy" src="img/d35af5f609f39.svg" style="width:18.37em"/></div>
+<p> これは\(\psi \in \operatorname {Hom}(K,L)\)が存在して\(f \circ \psi =\phi \)を満たすことを意味する．</p>
+</div></details>
+<p>\(L \in \mathsf{K}^*(\mathcal{A})\)と\(k \in \mathbb {Z}\)に対して\(H^0(L[k])=H^k(L)\)なので，完全三角\(L \xrightarrow {f} M \xrightarrow {g} N \to L[1]\)に対して上で見たことから</p>
+<div class="display" id="a0000000258">
+  \[  \cdots \to H^{k-1}(N) \to H^k(L) \to H^k(M) \to H^k(N) \to H^{k+1}(L) \to \cdots  \]
+</div>
+<p> という長完全列が得られます． </p>
+<p>上の命題 <a href="subsec-derived_cat_abelian.html#proposition:cohomological_functor">2.1.8</a>を使うといろいろなことが系として得られます． </p>
+<section class="env env-lemma" id="a0000000259"><h4 class="env-head"><span class="env-label">補題 2.1.9</span><span class="env-title">射が擬同型であることと写像錐が非輪状であることは同値</span></h4><div class="env-body">
+<p> \(f \in \operatorname {Hom}_{\mathsf{K}^*(\mathcal{A})}(L,M)\)が擬同型であることと\(H^n(\operatorname{Mc}(f))=0\)<span class="nobr">（\(n \in \mathbb {Z}\)）</span>であることは同値である．</p>
+</div></section>
+<p>この補題はいろいろなところで有用です．射が擬同型かチェックしたいときに，その写像錐という対象を使って判定できるからです．つまり，射の情報を対象としてエンコードできるのが写像錐ということで，その点で制限写像の情報をエンコードしていた相対コホモロジーと似ています． </p>
+<section class="env env-lemma" id="a0000000260"><h4 class="env-head"><span class="env-label">補題 2.1.10</span><span class="env-title">完全三角の射において2つが同型ならば残り1つも同型</span></h4><div class="env-body">
+<p> \(L \to M \to N \to L[1]\)と\(L' \to M' \to N' \to L'[1]\)を2つの完全三角とする．このとき，\(\mathsf{K}^*(\mathcal{A})\)の可換図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+        L \ar[r] \ar[d]^-{u} &amp; M \ar[r] \ar[d]^-{v} &amp; N \ar[r] \ar[d]^-{w} &amp; L[1] \ar[d]^-{u[1]} \\
+        L' \ar[r] &amp; M' \ar[r] &amp; N' \ar[r] &amp; L'[1]
+    }" loading="lazy" src="img/d5f0e96d48d0e.svg" style="width:18.98em"/></div>
+<p> において\(u\)と\(v\)が同型ならば\(w\)も同型である．</p>
+</div></section>
+<details class="proof" id="a0000000261"><summary>証明</summary><div class="proof-body">
+<p>任意に\(K \in \mathsf{K}^*(\mathcal{A})\)をとりコホモロジー的函手\(\operatorname {Hom}(K,\ast )\)を施すと長完全列の間の射が得られて，\(u\)と\(v\)に関する射はすべて同型である．したがって，五項補題より\(w\)に関する射も同型であるから結論は米田の補題から従う．</p>
+</div></details>
+<p>さて，上で説明したように我々は擬同型を同型だと思いたいのでした．これにはどうすればよいでしょうか？擬同型の逆元を付け加えてやればよいのです．それには整数環から有理数体を作る，より一般に環\(R\)を積閉集合\(S\)で局所化して\(R[S^{-1}]\)を作るのと同じ考え方をします．まずこれについて説明するために圏に対する積閉系の定義から始めます． </p>
+<section class="env env-definition" id="a0000000262"><h4 class="env-head"><span class="env-label">定義 2.1.11</span><span class="env-title">積閉系</span></h4><div class="env-body">
+<p> \(\mathcal{C}\)を圏，\(S\)を\(\mathcal{C}\)の射の族とする．\(S\)が\(\mathcal{C}\)における<b class="bfseries">右積閉系</b>であるとは，次の(M1)–(M4)を満たすことをいう：</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(M1)</span><p>任意の\(A \in \mathcal{C}\)に対して\(\operatorname {id}_A \in S\)である．</p>
+</li>
+<li class="labeled"><span class="item-label">(M2)</span><p>任意の\(f,g \in S\)に対して\(g \circ f\)が存在すれば\(g \circ f \in S\)である．</p>
+</li>
+<li class="labeled"><span class="item-label">(M3)</span><p>任意の\(f \colon A \to B'\)と\((s \colon A \to A') \in S\)に対して，\((t \colon B' \to B'') \in S\)と\(g \colon A' \to B''\)が存在して\(g \circ s=t \circ f\)を満たす．</p>
+<div class="display diagram"><img alt="\xymatrix{
+			A' \ar@{--&gt;}[r]^-{g} &amp; B'' \\
+			A \ar[r]_-{f} \ar[u]^-{s} &amp; B' \ar@{--&gt;}[u]_-{t}
+		}" loading="lazy" src="img/d532d8c577d23.svg" style="width:7.66em"/></div>
+</li>
+<li class="labeled"><span class="item-label">(M4)</span><p>\(f,g \colon A \to B\)を2つの射とする．ある\((s \colon D \to A) \in S\)が存在して\(f \circ s=g \circ s\)ならば，\((t \colon B \to C) \in S\)が存在して\(t \circ f=t \circ g\)を満たす．</p>
+<div class="display diagram"><img alt="\xymatrix{
+			D \ar[r]^{s} &amp; A \ar@&lt;+0.5ex&gt;[r]^-{f} \ar@&lt;-0.5ex&gt;[r]_-{g} &amp; B \ar@{--&gt;}[r]^{t} &amp; C
+		}" loading="lazy" src="img/d4b172a0bbd43.svg" style="width:15.52em"/></div>
+</li>
+</ol>
+<p> (M3)と(M4)の射の向きを逆にすることで左積閉系が定義される．右かつ左積閉系のとき<b class="bfseries">積閉系</b>（multiplicative system）であるという．</p>
+</div></section>
+<p>さて，圏\(\mathcal{C}\)とその積閉系\(S\)が与えられたとします．このとき，新たな圏\(\mathcal{C}[S^{-1}]\)を\(\mathrm{Ob}(\mathcal{C}[S^{-1}]) \coloneqq \mathrm{Ob}(\mathcal{C})\)で</p>
+<div class="display" id="a0000000263">
+  \[  \operatorname {Hom}_{\mathcal{C}[S^{-1}]}(A,B) \coloneqq \left\{  (f',s) \;  \middle | \;  A \xrightarrow {f'} B' \xleftarrow {s} B, \  s \in S \right\}  \Big/ \sim  \]
+</div>
+<p> と定めます．ここで，同値関係\((f',s) \sim (g',t)\)とは\(u \in S\)である可換図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+        &amp; B' \ar[d] &amp; \\
+        A \ar[ru]^-{f'} \ar[rd]_-{g'} \ar[r]^-{h'}  &amp; B''' &amp; B \ar[lu]_-{s} \ar[ld]^-{t} \ar[l]_-{u} \\
+        &amp; B'' \ar[u] &amp;
+    }" loading="lazy" src="img/da876e80e5802.svg" style="width:11.88em"/></div>
+<p> が存在することとします．これは\(s^{-1} \circ f'\)たちという気持ちです．写像の合成は\([(f',s)] \in \operatorname {Hom}_{\mathcal{C}[S^{-1}]}(A,B)\)と\([(g',t)] \in \operatorname {Hom}_{\mathcal{C}[S^{-1}]}(B,C)\)に対して，積閉系の条件(M3)から可換図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+        &amp; &amp; C'' &amp; &amp; \\
+        &amp; B' \ar@{--&gt;}[ru]^-{h'} &amp; &amp; C' \ar@{--&gt;}[lu]_-{u} &amp; \\
+        A \ar[ru]^-{f'} &amp; &amp; B \ar[lu]_-{s} \ar[ru]^-{g'} &amp; &amp; C \ar[lu]_-{t}
+    }" loading="lazy" src="img/df57b037561f7.svg" style="width:21.15em"/></div>
+<p> が存在するので，\([(h' \circ f', u \circ t)] \in \operatorname {Hom}_{\mathcal{C}[S^{-1}]}(A,C)\)をそれらの合成とすればうまく定まっていることもチェックできます．これは</p>
+<div class="display" id="a0000000264">
+  \[  (t^{-1} \circ g') \circ (s^{-1} \circ f')=t^{-1} \circ (g' \circ s^{-1}) \circ f'=t^{-1} \circ (u^{-1} \circ h') \circ f'=(u \circ t)^{-1} \circ (h' \circ f')  \]
+</div>
+<p> という気持ちです．\(\mathcal{C}\)における射\(f \colon A \to B\)に対して\([(f,\operatorname {id}_B)] \in \operatorname {Hom}_{\mathcal{C}[S^{-1}]}(A,B)\)を対応させることで，函手\(Q \colon \mathcal{C}\to \mathcal{C}[S^{-1}]\)が定まります．この新しい圏\(\mathcal{C}[S^{-1}]\)では\(S\)に入っている射は同型になります．つまり，\(s \in S\)に対して\(Q(s)\)は\(\mathcal{C}[S^{-1}]\)における同型です．<span class="nobr">\(s^{-1}\)，</span>つまり\([(\operatorname {id},s)]\)という逆が存在するからです．しかも，この\(\mathcal{C}[S^{-1}]\)と\(Q\)は次の普遍性を満たします： </p>
+<p>（普遍性）：任意の\(T \colon \mathcal{C}\to \mathcal{D}\)であって\(s \in S\)に対して\(T(s)\)が\(\mathcal{D}\)の同型になるものに対して，函手\(T_S \colon \mathcal{C}[S^{-1}] \to \mathcal{D}\)が一意的に存在して\(T = T_S \circ Q\)を満たす． </p>
+<p>図式で書くと次の通りです：</p>
+<div class="display diagram"><img alt="\xymatrix{
+    \cC \ar[r]^-{T} \ar[d]_-{Q} &amp; \cD \\
+    \cC[S^{-1}]. \ar@{--&gt;}[ru]_-{T_S} &amp;
+}" loading="lazy" src="img/dd0ee515e9091.svg" style="width:9.36em"/></div>
+<p> 実際，\([(f',s)] \in \operatorname {Hom}_{\mathcal{C}[S^{-1}]}(A,B)\)（これは\(s^{-1} \circ f'\)という気持ちでした）に対して，\(T(s)^{-1} \circ T(f')\)を対応させて\(T_S\)を定めることができます．この普遍性を満たす圏は圏同値を除いて一意であることもいつもの議論でチェックすることができます． </p>
+<section class="env env-definition" id="a0000000265"><h4 class="env-head"><span class="env-label">定義 2.1.12</span><span class="env-title">圏の局所化</span></h4><div class="env-body">
+<p> \(\mathcal{C}\)を圏として\(S\)をその積閉系とする．このとき，上で定義された圏\(\mathcal{C}[S^{-1}]\)と函手\(Q \colon \mathcal{C}\to \mathcal{C}[S^{-1}]\)の組\((\mathcal{C}[S^{-1}], Q)\)を\(\mathcal{C}\)の\(S\)による<b class="bfseries">局所化</b>（localization）と呼ぶ．\(Q\)は局所化函手とも呼ばれる．誤解がない場合は単に\(\mathcal{C}[S^{-1}]\)や\(Q\)を局所化と呼ぶ．</p>
+</div></section>
+<p>\(\mathsf{K}^*(\mathcal{A})\)における擬同型の集まり\(S\)が積閉系になっていることがわかれば，\(S\)で\(\mathsf{K}^*(\mathcal{A})\)を局所化して所望の圏\(\mathsf{K}^*(\mathcal{A})[S^{-1}]\)が得られます．これはより一般に三角圏の中のゼロ系と呼ばれる対象の集まりで商圏をとる操作とみなせるのでこれを説明しましょう． </p>
+<p>\(\mathcal{T}\)を三角圏として\([1] \colon \mathcal{T}\to \mathcal{T}\)を付随する自己同型函手とします．このとき，\(\mathcal{T}\)の対象\(\operatorname{Ob}(\mathcal{T})\)の部分族\(\mathcal{N}\)に関して，三角圏\(\mathcal{T}'\)と函手\(Q \colon \mathcal{T}\to \mathcal{T}'\)の組\((\mathcal{T}',Q)\)であって次の2条件を満たすものが存在すれば，この\(\mathcal{T}'\)を\(\mathcal{N}\)による局所化\(\mathcal{T}/\mathcal{N}\)と定めたくなります．</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p>\(Q\)は三角函手，すなわちシフトと可換で完全三角を完全三角に送るものであって，任意の\(L \in \mathcal{N}\)に対して<span class="nobr">\(Q(L) \simeq 0\)．</span></p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>\(T \colon \mathcal{T}\to \mathcal{C}\)を三角圏の間の三角函手として，任意の\(L \in \mathcal{N}\)に対して\(T(L) \simeq 0\)を満たすと仮定する．このとき，\(T' \colon \mathcal{T}' \to \mathcal{C}\)が一意的に存在して，\(T \simeq T' \circ Q\)を満たす．</p>
+</li>
+</ul>
+<p> \(\mathcal{N}\)が次のゼロ系という条件を満たすときには，この割る操作が実現可能になります． </p>
+<section class="env env-definition" id="definition:null_system"><h4 class="env-head"><a class="env-label" href="#definition:null_system">定義 2.1.13</a><span class="env-title">ゼロ系</span></h4><div class="env-body">
+<p> \(\operatorname{Ob}(\mathcal{T})\)の部分族\(\mathcal{N}\)が<b class="bfseries">ゼロ系</b>（null system）であるとは，次の3条件を満たすことをいう．</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p><span class="nobr">\(0 \in \mathcal{N}\)，</span></p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p><span class="nobr">\(L \in \mathcal{N}\Longleftrightarrow L[1] \in \mathcal{N}\)，</span></p>
+</li>
+<li class="labeled"><span class="item-label">(3)</span><p>\(L \to M \to N \to L[1]\)が完全三角で\(L, M \in \mathcal{N}\)ならば\(N \in \mathcal{N}\)である．</p>
+</li>
+</ul>
+</div></section>
+<section class="env env-example" id="example:null_system_homotopy"><h4 class="env-head"><a class="env-label" href="#example:null_system_homotopy">例 2.1.14</a><span class="env-title">コホモロジーが消滅する複体はホモトピー圏内のゼロ系</span></h4><div class="env-body">
+<p> \(\mathcal{A}\)をアーベル圏として，複体のホモトピー圏\(\mathsf{K}^*(\mathcal{A})\)を考える．このとき，</p>
+<div class="display" id="a0000000266">
+  \[  \mathcal{N}\coloneqq \{  L \in \mathsf{K}^*(\mathcal{A}) \mid H^n(L) \simeq 0 \  (\forall n \in \mathbb {Z}) \}   \]
+</div>
+<p> と定めると\(\mathcal{N}\)はゼロ系となる．実際，(1)と(2)の条件が満たされることはよく，(3)は\(H^0\)がコホモロジー的函手であることから従う．</p>
+</div></section>
+<p>ゼロ系に対しては次のように積閉系を対応させることができます． </p>
+<section class="env env-proposition" id="proposition:null_multiplicative"><h4 class="env-head"><a class="env-label" href="#proposition:null_multiplicative">命題 2.1.15</a><span class="env-title">ゼロ系から積閉系を構成</span></h4><div class="env-body">
+<p> \(\mathcal{N}\)を\(\mathcal{T}\)のゼロ系として，</p>
+<div class="display" id="a0000000267">
+  \[  S(\mathcal{N}) \coloneqq \{  s \colon L \to M \mid {\text{完全三角}L \xrightarrow {s} M \to N \to L[1]\text{で}N \in \mathcal{N}\text{なるものが存在する}} \}   \]
+</div>
+<p> と定める．このとき，次が成立する．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(S(\mathcal{N})\)は積閉系である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(\mathcal{T}_S\)と\(Q \colon \mathcal{T}\to \mathcal{T}_S\)を\(\mathcal{T}\)の\(S \coloneqq S(\mathcal{N})\)による局所化とすると，\(Q\)による\(\mathcal{T}\)の完全三角の像と同型なものを完全三角と定めることで\(\mathcal{T}_S\)は三角圏となり，組\((\mathcal{T}_S,Q)\)は上の局所化の条件を満たす．</p>
+</li>
+</ol>
+</div></section>
+<details class="proof" id="a0000000268"><summary>証明（概略）</summary><div class="proof-body">
+<p> (i)はそれほど難しくなく頑張ればできる．ただし八面体公理を使わないといけない． </p>
+<p>(ii)で面倒なのは\(\mathcal{T}_S\)が三角圏になる部分である．これはたとえばKashiwara–Schapira <span class="cite">[<a href="sect0013.html#MR2182076">KS06</a>]</span>（とその訂正文献）を参照せよ．それができてしまえば，条件のチェックは次のように難しくない． </p>
+<p>(1)：完全三角\(0 \to L \xrightarrow {\operatorname {id}_L} L \to 0\)を考えれば\(L \in \mathcal{N}\)なら\(0 \to L\)は\(S\)に入るので\(\mathcal{T}_S\)では同型である． </p>
+<p>(2)：\(s \in S\)とすると完全三角\(L \xrightarrow {s} M \to N \to L[1]\)で\(N \in \mathcal{N}\)なるものが存在する．ここに三角函手\(T \colon \mathcal{T}\to \mathcal{C}\)を施すと完全三角\(T(L) \xrightarrow {T(s)} T(M) \to T(N) \to T(L)[1]\)が得られるが，\(T(N) \simeq 0\)なので\(T(s)\)は同型である．</p>
+</div></details>
+<section class="env env-example" id="a0000000269"><h4 class="env-head"><span class="env-label">例 2.1.16</span><span class="env-title">ゼロ系と擬同型</span></h4><div class="env-body">
+<p> 上の例 <a href="subsec-derived_cat_abelian.html#example:null_system_homotopy">2.1.14</a>の\(\mathcal{N}\)を再び考える．このとき，\(S(\mathcal{N})\)は\(\mathsf{K}(\mathcal{A})\)の擬同型全体に他ならない．</p>
+</div></section>
+<section class="env env-definition" id="definition:localization_null_sytem"><h4 class="env-head"><a class="env-label" href="#definition:localization_null_sytem">定義 2.1.17</a><span class="env-title">ゼロ系による三角圏の局所化</span></h4><div class="env-body">
+<p> \(\mathcal{N}\)を\(\mathcal{T}\)のゼロ系として上の命題 <a href="subsec-derived_cat_abelian.html#proposition:null_multiplicative">2.1.15</a>の記号を用いる．\(\mathcal{T}/\mathcal{N}\coloneqq \mathcal{T}_{S}\)と定めて\(\mathcal{T}\)の\(\mathcal{N}\)による局所化と呼ぶ．</p>
+</div></section>
+<p>こうして導来圏の定義にたどり着きました． </p>
+<section class="env env-definition" id="a0000000270"><h4 class="env-head"><span class="env-label">定義 2.1.18</span><span class="env-title">導来圏</span></h4><div class="env-body">
+<p> \(\mathcal{N}\)を例 <a href="subsec-derived_cat_abelian.html#example:null_system_homotopy">2.1.14</a>で定めた\(\mathsf{K}^*(\mathcal{A})\)のゼロ系とする（\(S(\mathcal{N})\)は擬同型全体の集まりである）．このとき，\(\mathsf{D}^*(\mathcal{A})\)を\(\mathsf{K}^*(\mathcal{A})\)の\(\mathcal{N}\)による局所化</p>
+<div class="display" id="a0000000271">
+  \[  \mathsf{D}^*(\mathcal{A}) \coloneqq \mathsf{K}^*(\mathcal{A})/\mathcal{N}= \mathsf{K}^*(\mathcal{A})[S(\mathcal{N})^{-1}] \quad (*=\emptyset , +, -, \mathrm{b})  \]
+</div>
+<p> と定めて，それぞれ\(\mathcal{A}\)の（非有界な・下に有界な・上に有界な・有界な）<b class="bfseries">導来圏</b>（derived category）と呼ぶ．導来圏\(\mathsf{D}^*(\mathcal{A})\)における<b class="bfseries">完全三角</b>（exact triangle）\(L \to M \to N \to L[1]\)は\(\mathsf{K}^*(\mathcal{A})\)における完全三角の局所化函手\(Q\)による像（と同型なもの）全体として定める．</p>
+</div></section>
+<section class="env env-remark" id="a0000000272"><h4 class="env-head"><span class="env-label">注意 2.1.19</span><span class="env-title">導来圏は三角圏</span></h4><div class="env-body">
+<p> 導来圏における完全三角の集まりも(TR0)から(TR5)までの条件を満たすので，導来圏も三角圏の構造を持つ．導来圏においても<span class="nobr">\(H^0\)，</span><span class="nobr">\(\operatorname {Hom}_{\mathsf{D}^*(\mathcal{A})}(K,\ast )\)，</span>\(\operatorname {Hom}_{\mathsf{D}^*(\mathcal{A})}(\ast ,K)\)はコホモロジー的函手となる．実際，\(H^0\)については完全三角の定義から従い，Hom函手については命題 <a href="subsec-derived_cat_abelian.html#proposition:cohomological_functor">2.1.8</a>の証明では(TR1)，(TR3)，(TR4)しか使っていないので同じように証明が進む．</p>
+</div></section>
+<p>アーベル圏\(\mathsf{C}^*(\mathcal{A})\)では短完全列が考えられましたが，それは導来圏\(\mathsf{D}^*(\mathcal{A})\)の完全三角を与えます． </p>
+<section class="env env-lemma" id="lemma:exact_sequence_triangle"><h4 class="env-head"><a class="env-label" href="#lemma:exact_sequence_triangle">補題 2.1.20</a><span class="env-title">複体の短完全列は導来圏で完全三角</span></h4><div class="env-body">
+<p> \(0 \to L \xrightarrow {f} M \xrightarrow {g} N \to 0\)を\(\mathsf{C}^*(\mathcal{A})\)の短完全列とする．このとき，\(\phi ^n \coloneqq [0,g^n] \colon L^{n+1} \oplus M^n \to N^n\)と定めると\(\phi \colon \operatorname{Mc}(f) \to N\)は擬同型である．特に，\(L \to M \to N \to L[1]\)なる完全三角が存在する．</p>
+</div></section>
+<p>\(\mathcal{A}\)は導来圏\(\mathsf{D}^*(\mathcal{A})\)の\(0\)次に集中している複体からなる充満部分圏と同一視されます． </p>
+<section class="env env-lemma" id="a0000000273"><h4 class="env-head"><span class="env-label">補題 2.1.21</span><span class="env-title">アーベル圏は導来圏の\(0\)次に集中している複体からなる部分圏</span></h4><div class="env-body">
+<p> 標準的な函手\(\mathcal{A}\to \mathsf{K}^*(\mathcal{A}) \xrightarrow {Q} \mathsf{D}^*(\mathcal{A})\)により\(\mathcal{A}\)は\(H^n(L)=0\)<span class="nobr">（\(n \neq 0\)）</span>を満たす対象\(L\)からなる\(\mathsf{D}^*(\mathcal{A})\)の充満部分圏と圏同値である．</p>
+</div></section>
+<p>導来圏の射の集まりは局所化で定義したので一般にはよくわからないですが，\(\mathcal{A}\)が十分多くの入射的対象を持つ場合は入射的対象からなる\(\mathcal{A}\)の部分圏のホモトピー圏と圏同値になります．ここで，ホモトピー圏はコホモロジーをまだ考えていなかったので加法圏に対して定義されることに注意します．次は下に有界なものを有界なものに単純に取り替えるだけでは成立しません． </p>
+<section class="env env-proposition" id="proposition:enough_injective_equivalence"><h4 class="env-head"><a class="env-label" href="#proposition:enough_injective_equivalence">命題 2.1.22</a><span class="env-title">アーベル圏の導来圏は入射的対象の部分圏のホモトピー圏と圏同値</span></h4><div class="env-body">
+<p> \(\mathcal{A}\)は十分多くの入射的対象を持つと仮定して，\(\mathcal{I}_\mathcal{A}\)で入射的対象からなる\(\mathcal{A}\)の充満部分圏をあらわす．このとき，圏同値\(\mathsf{K}^+(\mathcal{I}_\mathcal{A}) \simeq \mathsf{D}^+(\mathcal{A})\)が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000274"><summary>証明（概略）</summary><div class="proof-body">
+<p> 入射分解の間に誘導される複体の射がチェインホモトピーを除いて一意的に存在する（命題 <a href="subsec-derived_functor.html#proposition:injective_resolution">1.2.31</a>の(i)）ことの証明から，\(I\)が入射的対象からなる複体で\(H^n(I)=0\)<span class="nobr">（\(n \in \mathbb {Z}\)）</span>を満たせば（\(\mathsf{D}^+(\mathcal{A})\)だけでなく）\(\mathsf{K}^+(\mathcal{A})\)の対象として\(I \simeq 0\)であることがわかる．ゆえに，\(\mathsf{K}^+(\mathcal{I}_\mathcal{A})\)の射\(f \colon I \to J\)が擬同型ならば\(\operatorname{Mc}(f)\)は入射的対象からなる複体でコホモロジーがすべて\(0\)なので\(\mathsf{K}^+(\mathcal{I}_\mathcal{A})\)において\(0\)だから，実は\(f\)は\(\mathsf{K}^+(\mathcal{I}_\mathcal{A})\)で同型である． </p>
+<p>一方で入射分解の存在をもう少し頑張ると，任意の\(L \in \mathsf{K}^+(\mathcal{A})\)に対して，\(I \in \mathsf{K}^+(\mathcal{I}_\mathcal{A})\)と擬同型\(L \underset {\text{qis}}{\overset {\sim }{\to }} I\)が作れる．これはナイーブには下に有界であることを使う． </p>
+<p>以上から，自然な函手\(\mathsf{K}^+(\mathcal{I}_\mathcal{A}) \to \mathsf{D}^+(\mathcal{A})\)は忠実充満で本質的全射であるから圏同値である．</p>
+</div></details>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="section-derived_cat.html"><small>前</small>2.1 導来圏と導来函手</a><a class="next" href="subsec-derived_functor_derived_cat.html"><small>次</small>2.1.2 導来圏における導来函手</a></nav></main></div>
+</body>
+</html>

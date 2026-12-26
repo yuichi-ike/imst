@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2.3.4 上付きびっくりの性質 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html" aria-current="page"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-derived_category.html">2 導来圏と層理論</a> › <a href="section-upper_shriek.html">2.3 上付きびっくり（Poincaré–Verdier双対性） </a></p><div class="title-row"><h1 id="subsec:upper_shriek_properties"><span class="num">2.3.4</span> 上付きびっくりの性質</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>ここでは上付きびっくりの随伴を使うことで得られる様々な射や同型について説明します．上付きびっくりは固有順像の右随伴なので，随伴でうつして固有順像のいろいろな性質を使うことができます．特に固有順像には固有基底変換と射影公式という2つの性質がありました（命題 <a href="subsec-operation_derived_cat.html#proposition:proper_base_change">2.2.18</a>と命題 <a href="subsec-operation_derived_cat.html#proposition:projection_formula">2.2.19</a>）．これら2つがどのように使われるかを見ながら重要さを見ていきたいと思います． </p>
+<p>最初は上付きびっくりとsheaf Homの関係です．sheaf Homに上付きびっくりを施すと，前の方には逆像で後ろの方には上付きびっくりで入ります． </p>
+<section class="env env-proposition" id="proposition:upper_shriek_sheaf_hom"><h4 class="env-head"><a class="env-label" href="#proposition:upper_shriek_sheaf_hom">命題 2.3.9</a><span class="env-title">sheaf Homに上付きびっくりを施す</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_Y)\)と\(G \in \mathsf{D}^+(\mathbf{k}_Y)\)に対して，同型</p>
+<div class="display" id="a0000000402">
+  \[  f^! \mathop{\mathrm{R}\mathcal{H}om}\nolimits _Y(F,G) \simeq \mathop{\mathrm{R}\mathcal{H}om}\nolimits _X(f^{-1}F,f^!G)  \]
+</div>
+<p> が成立する．</p>
+</div></section>
+<details class="proof" id="a0000000403"><summary>証明</summary><div class="proof-body">
+<p>任意の\(H \in \mathsf{D}^+(\mathbf{k}_X)\)に対して，随伴を繰り返し用いることで</p>
+<div class="display" id="a0000000404">
+  \begin{align*}  \operatorname {Hom}_X(H,f^!\mathop{\mathrm{R}\mathcal{H}om}\nolimits _Y(F,G)) &amp;  \simeq \operatorname {Hom}_Y(\mathrm{R}f_!H,\mathop{\mathrm{R}\mathcal{H}om}\nolimits _Y(F,G)) \\ &amp;  \simeq \operatorname {Hom}_Y(\mathrm{R}f_!H \stackrel{\mathrm{L}}{\otimes }F,G) \\ &amp;  \simeq \operatorname {Hom}_Y(\mathrm{R}f_!(H \stackrel{\mathrm{L}}{\otimes }f^{-1}F),G) \\ &amp;  \simeq \operatorname {Hom}_X(H \stackrel{\mathrm{L}}{\otimes }f^{-1}F,f^!G) \\ &amp;  \simeq \operatorname {Hom}_X(H,\mathop{\mathrm{R}\mathcal{H}om}\nolimits _X(f^{-1}F,f^!G)) \end{align*}
+</div>
+<p> が得られる．ここで3つ目の同型には射影公式（命題 <a href="subsec-operation_derived_cat.html#proposition:projection_formula">2.2.19</a>）を用いた．よって，米田の補題から結論が得られる．</p>
+</div></details>
+<p>上の同型は特に次のように使われることが多いです．\(q_1\)と\(q_2\)をそれぞれ\(X \times X\)からの第1・第2射影として，\(\delta \colon X \hookrightarrow X \times X\)を対角集合への埋め込みとします．すると，\(F \in \mathsf{D}^+(\mathbf{k}_X)\)と\(G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に対して</p>
+<div class="display" id="a0000000405">
+  \[  \delta ^!\mathop{\mathrm{R}\mathcal{H}om}\nolimits _{X \times X}(q_2^{-1}G,q_1^!F) \simeq \mathop{\mathrm{R}\mathcal{H}om}\nolimits _X(G,F)  \]
+</div>
+<p> が成り立ちます．Homの前の方に第2射影\(q_2\)が後ろの方に第1射影\(q_1\)がいて気持ちが悪く感じるかもしれませんが，これはあとで\(X \times X\)の対角集合\(\Delta \)を第1射影で\(X\)と同一視するときに整合性を保つためなので我慢しましょう． </p>
+<p>次は直積上のsheaf Homを（コンパクト台）大域切断であらわす式です． </p>
+<section class="env env-proposition" id="a0000000406"><h4 class="env-head"><span class="env-label">命題 2.3.10</span><span class="env-title">大域切断の間のHomと直積上のsheaf Hom</span></h4><div class="env-body">
+<p> \(Y\)が有限なc柔軟次元を持つ，すなわち，ある\(N \in \mathbb {Z}_{\ge 0}\)が存在して任意の\(F \in \operatorname {Mod}(\mathbf{k}_Y)\)に対して，\(H^n_c(Y;F)=0\)<span class="nobr">（\(n\gt N\)）</span>を満たすと仮定する．\(q_1 \colon X \times Y \to X\)と\(q_2 \colon X \times Y \to Y\)をそれぞれ\(X\)と\(Y\)への射影とすると，\(F \in \mathsf{D}^+(\mathbf{k}_X)\)と\(G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_Y)\)に対して，同型</p>
+<div class="display" id="a0000000407">
+  \[  \mathrm{R}\Gamma (X \times Y;\mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}G,q_1^!F)) \simeq \mathop{\mathrm{R}\mathrm{Hom}}\nolimits (\mathrm{R}\Gamma _c(Y;G),\mathrm{R}\Gamma (X;F))  \]
+</div>
+<p> が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000408"><summary>証明</summary><div class="proof-body">
+<p>位相空間のファイバー積の図式</p>
+<div class="display diagram"><img alt="\xymatrix{
+    X \times Y \ar[r]^-{q_1} \ar[d]_-{q_2} &amp; X \ar[d]^-{a_X} \\
+    Y \ar[r]_-{a_Y} &amp; \pt
+}" loading="lazy" src="img/d4333af02f958.svg" style="width:10.32em"/></div>
+<p> を考えて，随伴と固有基底変換（命題 <a href="subsec-operation_derived_cat.html#proposition:proper_base_change">2.2.18</a>）を用いれば</p>
+<div class="display" id="a0000000409">
+  \begin{align*}  \mathrm{R}\Gamma (X \times Y;\mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}G,q_1^!F)) &amp;  \simeq \mathrm{R}{a_X}_* \mathrm{R}{q_1}_* \mathop{\mathrm{R}\mathcal{H}om}\nolimits _{X \times Y}(q_2^{-1}G,q_1^!F) \\ &amp;  \simeq \mathrm{R}{a_X}_* \mathop{\mathrm{R}\mathcal{H}om}\nolimits _X(\mathrm{R}{q_1}_!q_2^{-1}G,F) \\ &amp;  \simeq \mathrm{R}{a_X}_* \mathop{\mathrm{R}\mathcal{H}om}\nolimits _X(a_X^{-1}\mathrm{R}{a_Y}_!G,F) \\ &amp;  \simeq \mathop{\mathrm{R}\mathrm{Hom}}\nolimits (\mathrm{R}{a_Y}_!G, \mathrm{R}{a_X}_*F) \end{align*}
+</div>
+<p> が得られる．</p>
+</div></details>
+<p>逆像と上付きびっくりはどちらも\(\mathsf{D}^+(\mathbf{k}_Y) \to \mathsf{D}^+(\mathbf{k}_X)\)という函手でした．これらの間には次のように自然な射があります． </p>
+<section class="env env-proposition" id="proposition:upper_shriek_morphism"><h4 class="env-head"><a class="env-label" href="#proposition:upper_shriek_morphism">命題 2.3.11</a><span class="env-title">上付きびっくりと逆像に関わる射</span></h4><div class="env-body">
+<p> \(\mathsf{D}^+(\mathbf{k}_Y) \times \mathsf{D}^+(\mathbf{k}_Y)\)から\(\mathsf{D}^+(\mathbf{k}_X)\)への函手の間の自然な射</p>
+<div class="display" id="a0000000410">
+  \[  f^!(\ast ) \stackrel{\mathrm{L}}{\otimes }f^{-1}(\ast ) \to f^!(\ast \stackrel{\mathrm{L}}{\otimes }\ast )  \]
+</div>
+<p> が存在する．</p>
+</div></section>
+<details class="proof" id="a0000000411"><summary>証明</summary><div class="proof-body">
+<p>\(G_1,G_2 \in \mathsf{D}^+(\mathbf{k}_Y)\)に対して，随伴と射影公式を用いると，同型</p>
+<div class="display" id="a0000000412">
+  \begin{align*}  \operatorname {Hom}_X(f^!G_1 \stackrel{\mathrm{L}}{\otimes }f^{-1}G_2, f^!(G_1 \stackrel{\mathrm{L}}{\otimes }G_2)) &amp;  \simeq \operatorname {Hom}_Y(\mathrm{R}f_!(f^!G_1 \stackrel{\mathrm{L}}{\otimes }f^{-1}G_2),G_1 \stackrel{\mathrm{L}}{\otimes }G_2) \\ &amp;  \simeq \operatorname {Hom}_Y(\mathrm{R}f_!f^!G_1 \stackrel{\mathrm{L}}{\otimes }G_2, G_1 \stackrel{\mathrm{L}}{\otimes }G_2) \end{align*}
+</div>
+<p> が得られる．ゆえに標準的な射\(\mathrm{R}f_!f^!G_1 \to G_1\)から得られる射\(\mathrm{R}f_!f^!G_1 \stackrel{\mathrm{L}}{\otimes }G_2 \to G_1 \stackrel{\mathrm{L}}{\otimes }G_2\)に対応する射\(f^!G_1 \stackrel{\mathrm{L}}{\otimes }f^{-1}G_2 \to f^!(G_1 \stackrel{\mathrm{L}}{\otimes }G_2)\)が存在する．</p>
+</div></details>
+<p>上で特に\(G_1=\mathbf{k}_Y\)と定数層を考えれば，\(G \in \mathsf{D}^+(\mathbf{k}_Y)\)に対して自然な射</p>
+<div class="display" id="a0000000413">
+  \[  f^!\mathbf{k}_Y \stackrel{\mathrm{L}}{\otimes }f^{-1}G \to f^!G  \]
+</div>
+<p> が得られます．左辺は定数層の上付きびっくりと逆像に分解できているので，もしこの射が同型なら上付きびっくりの計算が簡単そうです．同型になる十分条件を考えてみましょう．その前に定数層の上付きびっくりはよく出てくるので記号を準備しておきます． </p>
+<section class="env env-definition" id="a0000000414"><h4 class="env-head"><span class="env-label">定義 2.3.12</span><span class="env-title">双対化複体</span></h4><div class="env-body">
+<p> \(\omega _f \coloneqq f^!\mathbf{k}_Y \in \mathsf{D}^+(\mathbf{k}_X)\)と定め，これを\(f\)に関する<b class="bfseries">相対双対化複体</b>（relative dualizing complex）と呼ぶ．<span class="nobr">\(Y=\mathrm{pt}\)，</span>すなわち\(f=a_X \colon X \to \mathrm{pt}\)のときは，\(\omega _X\)と書き，\(X\)の<b class="bfseries">双対化複体</b>（dualizing complex）と呼ぶ．</p>
+</div></section>
+<section class="env env-remark" id="a0000000415"><h4 class="env-head"><span class="env-label">注意 2.3.13</span><span class="env-title">相対双対化複体の記号</span></h4><div class="env-body">
+<p> Kashiwara–Schapiraでは射\(f\)を明記せずに\(\omega _{X/Y}\)と書いていたが，ここではBernstein–Lunts <span class="cite">[<a href="sect0013.html#BL06">BL06</a>]</span>などを参考に改めて，\(\omega _{X/Y}\)は\(X\)が\(Y\)の部分空間の場合にのみ用いることにする．</p>
+</div></section>
+<p>双対化複体については上で様々な双対性の例を見た際に既に出てきていました．随伴により\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に対して</p>
+<div class="display" id="a0000000416">
+  \[  \mathrm{R}\Gamma (X;\mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,\omega _X)) \simeq \mathop{\mathrm{R}\mathrm{Hom}}\nolimits (F,\omega _X) \simeq \mathop{\mathrm{R}\mathrm{Hom}}\nolimits (\mathrm{R}\Gamma _c(X;F),\mathbf{k})  \]
+</div>
+<p> が成り立ちます．このようにして\(\mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,\omega _X)\)の大域切断で（コンパクト台のずれはあるにしても）双対をあらわせるのでうれしいわけです．これに名前を付けておきましょう． </p>
+<section class="env env-definition" id="a0000000417"><h4 class="env-head"><span class="env-label">定義 2.3.14</span><span class="env-title">Verdier双対</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に対して</p>
+<div class="display" id="a0000000418">
+  \[  \mathbf{D}_X F \coloneqq \mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,\omega _X) \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)  \]
+</div>
+<p> と定めて，\(\mathbf{D}_X F\)を\(F\)の<b class="bfseries">Verdier双対</b>（Verdier dual）と呼ぶ．</p>
+</div></section>
+<p>Verdier双対はあとで見るように構成可能層や偏屈層の理論で重要な役割を果たします． </p>
+<p>さて話を戻して，射\(f^!\mathbf{k}_Y \stackrel{\mathrm{L}}{\otimes }f^{-1}G \to f^!G\)が同型になる\(f\)に関する十分条件を考えましょう． </p>
+<section class="env env-definition" id="a0000000419"><h4 class="env-head"><span class="env-label">定義 2.3.15</span><span class="env-title">位相的沈めこみ</span></h4><div class="env-body">
+<p> 任意の\(x \in X\)に対して，ある\(X\)内の\(x\)の開近傍\(U\)であって次の2条件を満たすものが存在するとき，\(f \colon X \to Y\)をファイバー次元が\(l\)の<b class="bfseries">位相的沈めこみ</b>（topological submersion）と呼ぶ：</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p>\(V \coloneqq f(U)\)は\(Y\)の開部分集合である．</p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>ある同相写像\(h \colon V \times \mathbb {R}^l \xrightarrow {\sim }U\)が存在して，\(q \colon V \times \mathbb {R}^l \to V\)を射影としたときに\(f|_U \circ h=q\)を満たす：</p>
+<div class="display diagram"><img alt="\xymatrix{
+            U \ar[r]^-{f|_U} &amp; V \\
+            V \times \bR^l. \ar[u]_-{\rotatebox{90}{$\sim$}}^-{h} \ar[ru]_-{q} &amp; 
+        }" loading="lazy" src="img/df9d285adb9da.svg" style="width:9.57em"/></div>
+</li>
+</ul>
+</div></section>
+<p>たとえば\(f \colon X \to Y\)が\(C^\infty \)級多様体の間の射であって，沈めこみの場合は位相的沈めこみです． </p>
+<section class="env env-proposition" id="proposition:upper_shriek_submersion"><h4 class="env-head"><a class="env-label" href="#proposition:upper_shriek_submersion">命題 2.3.16</a><span class="env-title">位相的沈めこみに関しては上付きびっくりはほぼ逆像</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)がファイバー次元が\(l\)の位相的沈めこみであると仮定する．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(H^n(\omega _f)=0\)<span class="nobr">（\(n \neq -l\)）</span>であり\(H^{-l}(\omega _f)\)は\(X\)上の階数\(1\)の局所定数層である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>任意の\(G \in \mathsf{D}^+(\mathbf{k}_Y)\)に対して，標準的な射\(\omega _f \otimes f^{-1}G \to f^!G\)は同型である．</p>
+</li>
+</ol>
+</div></section>
+<p>(ii)で\(\stackrel{\mathrm{L}}{\otimes }\)と書かずに\(\otimes \)と書いたのは\(\omega _f\)が平坦層からなる複体で，導来する（擬同型で取り替える）必要がないからです． </p>
+<details class="proof" id="a0000000420"><summary>証明（概略）</summary><div class="proof-body">
+<p> \(Y=\mathrm{pt}\)の場合は実は上のPoincaré双対性で\(\omega _X\)を計算したときに示した．一般の場合は局所的な話なので，\(X=Y \times \mathbb {R}^l\)で\(f\)が第1射影\(q_1 \colon Y \times \mathbb {R}^l \to Y\)の場合に示せばよい．\(q_2 \colon Y \times \mathbb {R}^l \to \mathbb {R}^l\)を第2射影とすると，固有基底変換を考えることにより射\(q_2^{-1}\omega _{\mathbb {R}^l} \to q_1^! \mathbf{k}_Y\)が存在する．ゆえに任意の\(G \in \mathsf{D}^+(\mathbf{k}_Y)\)に対して，射の合成</p>
+<div class="display" id="a0000000421">
+  \[  q_2^{-1}\omega _{\mathbb {R}^l} \otimes q_1^{-1}G \to q_1^! \mathbf{k}_Y \otimes q_1^{-1}G \to q_1^!G  \]
+</div>
+<p> を考えられる．これが同型であることは\(Y\)の開部分集合\(U\)および\(\mathbb {R}^l\)と同相な\(\mathbb {R}^l\)の開部分集合\(V\)をとって\(U \times V\)上の切断を考えることで示せる．</p>
+</div></details>
+<p>上の命題では任意の\(G \in \mathsf{D}^+(\mathbf{k}_Y)\)に対して，射\(\omega _f \otimes f^{-1}G \to f^!G\)が同型になる\(f\)の条件を与えました．しかし，この射が同型になる条件が\(G\)に応じてわかっていると便利だと思いませんか？実は一般に射\(\omega _f \otimes f^{-1}G \to f^!G\)が同型になる十分条件を記述するのが層の<b class="bfseries">マイクロ台</b>という概念なのです．マイクロ台は層の特異性を記述する余接束内の部分集合であって，マイクロ台と多様体の射\(f\)の関係によって上記の射が同型になる十分条件を記述することができます．これは次の第<a href="chapter-microlocal.html">3</a>章で説明します． </p>
+<p>次は大事ですが，若干テクニカルなので認めて飛ばすこともできます．上付きびっくりの応用として位相多様体上の層のアーベル圏の大域ホモロジー次元の上限を与えましょう．ここで，十分多くの入射的対象を持つアーベル圏\(\mathcal{A}\)の<b class="bfseries">大域ホモロジー次元</b>（global homological dimension）が\(n\)以下であるとは，任意の対象\(A \in \mathcal{A}\)に対して長さ\(n\)以下の入射分解がとれることをいいます．これは任意の\(A,B \in \mathcal{A}\)に対して\(\operatorname {Hom}_{\mathsf{D}(\mathcal{A})}(A,B[k])=0\)<span class="nobr">（\(k \gt  n\)）</span>となることと同値です．\(\mathbf{k}\)加群のなすアーベル圏\(\operatorname {Mod}(\mathbf{k})\)の大域次元を\(\operatorname{gld}(\mathbf{k})\)と書いて\(\mathbf{k}\)の大域次元と呼びます．\(\mathbf{k}\)の弱大域次元は\(\operatorname{gld}(\mathbf{k})\)以下になります． </p>
+<section class="env env-proposition" id="a0000000422"><h4 class="env-head"><span class="env-label">命題 2.3.17</span><span class="env-title">位相多様体上の層のアーベル圏のホモロジー次元の上限</span></h4><div class="env-body">
+<p> \(X\)を\(d\)次元の位相多様体とする．このとき，アーベル圏\(\operatorname {Mod}(\mathbf{k}_X)\)の大域ホモロジー次元は\(3d+\operatorname{gld}(\mathbf{k})+1\)以下である．</p>
+</div></section>
+<details class="proof" id="a0000000423"><summary>証明（概略）</summary><div class="proof-body">
+<p> \(F,G \in \operatorname {Mod}(\mathbf{k}_X)\)として</p>
+<div class="display" id="a0000000424">
+  \[  \operatorname {Hom}_{\mathsf{D}(\mathbf{k}_X)}(G,F[k])=0 \quad (k \gt  3d+\operatorname{gld}(\mathbf{k})+1)  \]
+</div>
+<p> を示す．\(\delta \colon X \hookrightarrow X \times X\)を対角集合\(\Delta \)への埋め込みとすると\(\delta ^! \simeq \delta ^{-1} \circ \mathrm{R}\Gamma _\Delta \)であるから</p>
+<div class="display" id="a0000000425">
+  \begin{align*}  \mathrm{R}\Gamma _\Delta (X \times X;\mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}G,q_1^!F)) &amp;  \simeq \mathrm{R}\Gamma (X;\delta ^!\mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}G,q_1^!F)) \\ &amp;  \simeq \mathrm{R}\Gamma (X;\mathop{\mathrm{R}\mathcal{H}om}\nolimits (G,F)) \\ &amp;  \simeq \mathop{\mathrm{R}\mathrm{Hom}}\nolimits (G,F) \end{align*}
+</div>
+<p> が得られる．さらに，\(X\)の開部分集合\(U\)と\(V\)に対して</p>
+<div class="display" id="a0000000426">
+  \[  H^k\mathrm{R}\Gamma (U \times V; \mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}G,q_1^!F)) \simeq \operatorname {Hom}_{\mathsf{D}(\mathbf{k})}(\mathrm{R}\Gamma _c(V;G), \mathrm{R}\Gamma (U;F)[k])  \]
+</div>
+<p> もわかる．\(\mathrm{R}\Gamma (U;F)\)は\(d\)次より大きい次数が\(0\)となる複体なので，入射分解\(I\)としてはさらに\(\operatorname{gld}(\mathbf{k})\)増やした長さ\(d+\operatorname{gld}(\mathbf{k})\)以下でとることができる．すると</p>
+<div class="display" id="a0000000427">
+  \[  \operatorname {Hom}_{\mathsf{D}(\mathbf{k})}(\mathrm{R}\Gamma _c(V;G), \mathrm{R}\Gamma (U;F)[k]) \simeq \operatorname {Hom}_{\mathsf{K}(\mathbf{k})}(\mathrm{R}\Gamma _c(V;G),I[k])  \]
+</div>
+<p> だが，\(\mathrm{R}\Gamma _c(V;G)\)は\([0,d]\)のみ非零で\(I\)は\([0,d+\operatorname{gld}(\mathbf{k})]\)のみ非零なので\(k\gt d+\operatorname{gld}(\mathbf{k})\)でこれは消滅する．結局</p>
+<div class="display" id="a0000000428">
+  \[  H^k \mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}G,q_1^!F)=0 \quad (k \gt  d+\operatorname{gld}(\mathbf{k}))  \]
+</div>
+<p> である．\(X \times X\)は\(2d\)次元なので，任意の\(\operatorname {Mod}(\mathbf{k}_{X \times X})\)の対象は長さ\(2d+1\)以下の脆弱分解をとることができる．このことから，\(\mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}G,q_1^!F)\)は長さ\(3d+\operatorname{gld}(\mathbf{k})+1\)以下の脆弱分解がとれることがわかる．この脆弱分解で\(\mathrm{R}\Gamma _\Delta (X \times X;\mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}G,q_1^!F))\)は計算できるので結論が従う．</p>
+</div></details>
+<p>この証明でやったように\(\delta ^!\mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}G,q_1^!F) \simeq \mathop{\mathrm{R}\mathcal{H}om}\nolimits (G,F)\)を使って\(X\)の上のsheaf Homを\(X \times X\)に持ち上げて議論するとよいことがよくあり頻繁にこの議論は登場します．Verdier双対性を使ってsheaf Homの切断を\(\mathsf{D}(\mathbf{k})\)の間の射に変換して消滅を示す議論も面白いところです． </p>
+<p>上の命題の重要な帰結は，\(\mathbf{k}\)の大域次元が有限で\(X\)が位相多様体の場合，任意の有界導来圏の対象\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)は入射的層からなる<b class="bfseries">有界な</b>複体と擬同型になるということです．これより位相多様体の間の層の演算は有界導来圏の間の函手に制限されて，その上の層理論を考える際には有界導来圏だけで話をすることができます． </p>
+<section class="env env-proposition" id="a0000000429"><h4 class="env-head"><span class="env-label">命題 2.3.18</span><span class="env-title">多様体の間の層の演算は有界導来圏に制限される</span></h4><div class="env-body">
+<p> \(\mathbf{k}\)を有限な大域次元を持つ可換環とするとき，Grothendieckの6演算は位相多様体上の層の有界導来圏に制限される．すなわち，\(f \colon X \to Y\)を位相多様体の射とするとき，</p>
+<div class="display" id="a0000000430">
+  \begin{align*}  \mathop{\mathrm{R}\mathcal{H}om}\nolimits &amp;  \colon \mathsf{D}^\mathrm {b}(\mathbf{k}_X)^\mathrm{op}\times \mathsf{D}^\mathrm {b}(\mathbf{k}_X) \to \mathsf{D}^\mathrm {b}(\mathbf{k}_X), \\ \stackrel{\mathrm{L}}{\otimes }&amp;  \colon \mathsf{D}^\mathrm {b}(\mathbf{k}_X) \times \mathsf{D}^\mathrm {b}(\mathbf{k}_X) \to \mathsf{D}^\mathrm {b}(\mathbf{k}_X), \\ \mathrm{R}f_* &amp;  \colon \mathsf{D}^\mathrm {b}(\mathbf{k}_X) \to \mathsf{D}^\mathrm {b}(\mathbf{k}_Y), \\ f^{-1} &amp;  \colon \mathsf{D}^\mathrm {b}(\mathbf{k}_Y) \to \mathsf{D}^\mathrm {b}(\mathbf{k}_X), \\ \mathrm{R}f_! &amp;  \colon \mathsf{D}^\mathrm {b}(\mathbf{k}_X) \to \mathsf{D}^\mathrm {b}(\mathbf{k}_Y), \\ f^! &amp;  \colon \mathsf{D}^\mathrm {b}(\mathbf{k}_Y) \to \mathsf{D}^\mathrm {b}(\mathbf{k}_X) \end{align*}
+</div>
+<p> が誘導される．</p>
+</div></section>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-upper_shriek_construction.html"><small>前</small>2.3.3 構成の仕方</a><a class="next" href="sect0007.html"><small>次</small> まとめ</a></nav></main></div>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.1.1 前層と茎 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details open><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details open><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html" aria-current="page"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-sheaf_cohomology.html">1 層と層係数コホモロジー</a> › <a href="section-sheaf.html">1.1 前層と層</a></p><div class="title-row"><h1 id="subsec:presheaf_stalk"><span class="num">1.1.1</span> 前層と茎</h1></div><article>
+
+<p>この小節では層を定義する準備として前層というものを定義します． </p>
+<h4 id="a0000000015">前層</h4>
+<p> 前層は，位相空間\(X\)の開部分集合\(U\)に対して\(U\)上の函数全体を対応させる対応を抽象化して定義されるものです．函数はより小さな開部分集合に制限することができました．これと同様により小さな開部分集合上の函数に制限するというような写像たちを考えることで前層は定義されます． </p>
+<section class="env env-definition" id="a0000000016"><h4 class="env-head"><span class="env-label">定義 1.1.1</span><span class="env-title">前層</span></h4><div class="env-body">
+<p> \(X\)上のアーベル群に値をとる<b class="bfseries">前層</b>（presheaf）\(F\)とは次のデータ</p>
+<ul class="itemize">
+<li><p>\(X\)の開部分集合\(U\)に対してアーベル群<span class="nobr">\(F(U)\)，</span></p>
+</li>
+<li><p>\(X\)の開部分集合の組\(U \subset V\)に対してアーベル群の準同型\(\rho _{U,V} \colon F(V) \to F(U)\) </p>
+</li>
+</ul>
+<p> が定まっていて以下の条件を満たすことをいう：</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(1)</span><p>任意の\(X\)の開部分集合\(U\)に対して\(\rho _{U,U}=\operatorname {id}_{F(U)}\)である．</p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>任意の開部分集合の3つ組\(U \subset V \subset W\)に対して<span class="nobr">\(\rho _{U,W}=\rho _{U,V} \circ \rho _{V,W}\)．</span>すなわち，次の図式が可換である：</p>
+<div class="display diagram"><img alt="\xymatrix {
+            F(W) \ar[rr]^{\rho_{V,W}} \ar[rd]_{\rho_{U,W}} &amp; &amp; F(V) \ar[ld]^{\rho_{U,V}} \\
+            &amp; F(U). &amp; 
+        }" loading="lazy" src="img/debfffa906391.svg" style="width:17.21em"/></div>
+</li>
+</ol>
+<p> \(F(U)\)の元を\(F\)の\(U\)上の<b class="bfseries">切断</b>（section）と呼ぶ．\(\Gamma (U;F)=F(U)\)とも書くことがある．\(\rho _{U,V}\)を<b class="bfseries">制限写像</b>（restriction map）とも呼ぶ．誤解がない場合は\(s \in F(V)\)に対して\(\rho _{U,V}(s)\)を\(s|_{U}\)とも書く．</p>
+</div></section>
+<p>2つ目の条件は\(W\)上の函数を\(V\)に制限してからさらに\(U\)に制限することは一気に\(U\)に制限することと同じだということの類似です．前層\(F\)に関する制限写像であることを強調するために\(\rho _{U,V}^F\)とも書きます．以下ではアーベル群に値をとる前層だけを考えるので単に前層といいます． </p>
+<section class="env env-remark" id="a0000000017"><h4 class="env-head"><span class="env-label">注意 1.1.2</span></h4><div class="env-body">
+<p>前層は函手であると見ることもできる．すなわち，位相空間\(X\)に対して圏\(\mathcal{T}_X\)を対象が\(X\)の開部分集合で</p>
+<div class="display" id="a0000000018">
+  \[  \operatorname {Hom}_{\mathcal T_X}(U,V) = \begin{cases}  \{  j \colon U \to V \  \text{包含写像} \}  \quad &amp;  (U \subset V) \\ \emptyset &amp;  (U \not\subset V) \end{cases}  \]
+</div>
+<p> と定めると，前層とは\(\mathcal T_X\)からアーベル群の圏\(Ab\)への反変函手のことである．ここではアーベル群に値をとる前層を考えたが，\(Ab\)を\(\mathbf{k}\)加群の圏（\(\mathbf{k}\)は環）・環の圏などに取り替えることで\(\mathbf{k}\)加群や環に値をとる前層を考えることもできる．あとの定義 <a href="subsec-derived_cat_sheaves.html#definition:sheaf_kmod">2.2.1</a>も参照．</p>
+</div></section>
+<section class="env env-example" id="example:preshaf"><h4 class="env-head"><a class="env-label" href="#example:preshaf">例 1.1.3</a><span class="env-title">前層の例</span></h4><div class="env-body">
+<p> \(X\)を位相空間とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>任意の\(U\)に対して\(F(U)=0\)として制限写像をすべて\(\rho _{U,V}=0\)とすれば，\(F\)は前層になる．これを<b class="bfseries">零前層</b>（zero presheaf）と呼び単に\(0\)であらわす．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(M\)をアーベル群として，任意の開部分集合\(U\)に対して\(F(U)=\{  f \colon U \to M \mid {f\text{は}U\text{上の定数函数}} \} \)として制限写像を通常の函数の制限として定めれば，\(F\)は前層になる（定数前層と呼ぶこともある）．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>各\(x \in X\)に対してアーベル群\(M_x\)が定まっているときに\(F(U)=\prod _{x \in U} M_x\)として制限写像を単なる制限とすれば，\(F\)は前層になる．</p>
+</li>
+<li class="labeled"><span class="item-label">(iv)</span><p>開部分集合\(U\)に対して\(C^0_X(U)=\{  f \colon U \to \mathbb {R}\mid {f\text{は}U\text{上連続}} \} \)として，制限写像を通常の函数の制限として定めれば\(C^0_X\)は前層になる．</p>
+</li>
+<li class="labeled"><span class="item-label">(v)</span><p>\(X\)が\(C^\infty \)級多様体であるとする．このとき，開部分集合\(U\)に対して\(C^\infty _X(U)=\{  f \colon U \to \mathbb {R}\mid {f\text{は}U\text{上}C^\infty \text{級}} \} \)として，制限写像を通常の函数の制限として定めれば\(C^\infty _X\)は前層になる．</p>
+</li>
+<li class="labeled"><span class="item-label">(vi)</span><p>\(X\)が\(\mathbb {C}\)内の領域であるとする．このとき，開部分集合\(U\)に対して\(\mathcal O_X(U)=\{  f \colon U \to \mathbb {C}\mid {f\text{は}U\text{上正則}} \} \)として，制限写像を通常の函数の制限として定めれば\(\mathcal O_X\)は前層になる．また\(\mathcal{M}_X(U)=\{  {U\text{上の有理型函数}} \} \)と定めると\(\mathcal{M}_X\)も前層になる．</p>
+</li>
+<li class="labeled"><span class="item-label">(vii)</span><p>\(X=\mathbb {R}^n\)とする．このとき，開部分集合\(U\)に対して\(L^1(U)=\{  f \colon U \to \mathbb {R}\mid {f\text{は}U\text{上可積分}} \} \)として，制限写像を通常の函数の制限として定めれば\(L^1\)は前層になる．</p>
+</li>
+</ol>
+</div></section>
+<p>前層の間の射を定義しましょう．前層は各開部分集合にアーベル群が対応するものなので，それらのアーベル群の間の写像の族を前層の射とするのが自然です．さらに前層には制限写像というデータも付いているので，これらと両立するという条件も加える必要があるでしょう．こうして次の定義を得ます． </p>
+<section class="env env-definition" id="a0000000019"><h4 class="env-head"><span class="env-label">定義 1.1.4</span><span class="env-title">前層の射</span></h4><div class="env-body">
+<p> \(F\)と\(G\)を位相空間\(X\)上の前層とする．<b class="bfseries">前層の射</b>（morphism of presheaves）\(\varphi \colon F \to G\)とは，\(X\)の開部分集合\(U\)に対して\(\varphi _U \colon F(U) \to G(U)\)が定まっていて，任意の開部分集合の組\(U \subset V\)に対して\(\varphi _U \circ \rho ^F_{U,V}=\rho ^G_{U,V} \circ \varphi _V\)を満たすことをいう．言い換えると前層の射とは前層を函手とみなしたときの自然変換である．このように射を定義した\(X\)上の前層全体のなす圏を\(\operatorname {\mathrm{PSh}}(X)\)と書く．</p>
+</div></section>
+<p>2つの前層の射\(\varphi , \varphi ' \colon F \to G\)に対して，\((\varphi +\varphi ')_U \coloneqq \varphi _U+\varphi '_U\)と定めると\(\varphi +\varphi '\)は前層の射となります．こうして前層の射の集合に加法が入ります．さらに前層の射\(\varphi \colon F \to G\)に対して，<span class="nobr">\(K(U) \coloneqq \operatorname {Ker}\varphi _U\)，</span>\(I(U) \coloneqq \operatorname {Im}\varphi _U\)と定めると，これらは前層になることが確認できます．これらを核と像と定めることで\(\mathrm{PSh}(X)\)はアーベル圏をなすことがわかります．核と像の定義から前層の射の列\(F \xrightarrow {\varphi } G \xrightarrow {\psi } H\)が完全であることは，任意の\(X\)の開部分集合\(U\)に対して\(F(U) \xrightarrow {\varphi _U} G(U) \xrightarrow {\psi _U} H(U)\)が完全であることと同値です． </p>
+<h4 id="a0000000020">前層の茎</h4>
+<p> 点がある普通の空間で前層を扱う際に便利な茎という概念を導入します． </p>
+<section class="env env-definition" id="a0000000021"><h4 class="env-head"><span class="env-label">定義 1.1.5</span><span class="env-title">前層の茎</span></h4><div class="env-body">
+<p> \(F\)を位相空間\(X\)上の前層とする．\(x \in X\)に対して\(x\)の開近傍をわたる帰納系\((F(U), \rho _{U,V})_U\)に関する帰納極限を</p>
+<div class="display" id="a0000000022">
+  \[  F_x \coloneqq \varinjlim _{x \in U} F(U)  \]
+</div>
+<p> と書き，\(F\)の\(x\)における<b class="bfseries">茎</b>（stalk）と呼ぶ．\(x\)の開近傍\(U\)に対して定まる標準的な写像\(F(U) \to F_x\)を\(\rho _{x,U}\)と書き，\(s \in F(U)\)に対して\(s_x \coloneqq \rho _{x,U}(s)\)と書く．</p>
+</div></section>
+<p>\(s_x\)は\(x\)における函数の値\(s(x)\)とは異なることに注意しましょう．\(s_x\)は一点\(x\)の情報だけでなく\(x\)の十分小さな近傍の情報も持っています．\(x\)からちょっとだけ染み出している感覚です．帰納極限の性質から\(x \in X\)に対して任意の\(F_x\)の元はある\(x\)の開近傍\(U\)と\(s \in F(U)\)により\(s_x\)の形にあらわされます．また\(s \in F(U)\)が\(x \in U\)に対して\(s_x=0\)を満たすならば，ある\(x\)の\(U\)内の開近傍\(U_x\)が存在して\(s|_{U_x}=0\)となります． </p>
+<p>帰納極限の性質より\(\varphi \colon F \to G\)を位相空間\(X\)上の前層の射とすると，任意の\(x \in X\)に対して準同型\(\varphi _x \colon F_x \to G_x\)であって任意の\(x\)の開近傍\(U\)に対して\(\varphi _x \circ \rho ^F_{x,U} = \rho ^G_{x,U} \circ \varphi _U\)を満たすものがただ1つ存在します：</p>
+<div class="display diagram"><img alt="\xymatrix{
+    F(U) \ar[r]^{\varphi_U} \ar[d] &amp; G(U) \ar[d] \\
+    F_x \ar@{--&gt;}[r]_{\varphi_x} &amp; G_x.
+    }" loading="lazy" src="img/d9d6441a5d487.svg" style="width:10.24em"/></div>
+<p> \(\varphi \colon F \to G\)と\(\psi \colon G \to H\)を前層の射とすると，一意性から任意の\(x \in X\)に対して\(\psi _x \circ \varphi _x = (\psi \circ \varphi )_x\)がわかります．帰納極限は完全性を保つので，任意の\(x \in X\)に対して\(F \mapsto F_x\)は完全函手\(\operatorname {\mathrm{PSh}}(X) \to Ab\)を定めます． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="section-sheaf.html"><small>前</small>1.1 前層と層</a><a class="next" href="subsec-sheafification.html"><small>次</small>1.1.2 層の定義と層化</a></nav></main></div>
+</body>
+</html>

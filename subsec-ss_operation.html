@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.1.2 層の演算に対するマイクロ台のふるまい – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details open><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html" aria-current="page"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-microlocal.html">3 超局所層理論</a> › <a href="section-ss.html">3.1 層のマイクロ台と圏論的超局所化</a></p><div class="title-row"><h1 id="subsec:ss_operation"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>この小節ではマイクロ台が様々な層の操作によってどのようにふるまうかを調べます．またマイクロ台を小さく切り落とすための超局所切り落としという操作についても説明します． </p>
+<h4 id="a0000000557">順像と逆像のマイクロ台</h4>
+<p>多様体の射\(f \colon X \to Y\)による順像・逆像のマイクロ台について考えます．射\(f\)は次の可換図式を誘導します：</p>
+<div class="display diagram"><img alt="\xymatrix{
+    T^*X \ar[rd]_-{\pi_X} &amp; X \times_Y T^*Y \ar[l]_-{f_d} \ar[r]^-{f_\pi} \ar[d] &amp; T^*Y \ar[d]^-{\pi_Y} \\
+    &amp; X \ar[r]_-{f} &amp; Y.
+}" loading="lazy" src="img/d17e3e98ecef0.svg" style="width:19.11em"/></div>
+<p> ここで，右の四角は引き戻しの図式（よって\(f_\pi \colon X \times _Y T^*Y \to T^*Y\)は標準的な射影）で\(f_d \colon X \times _Y T^*Y \to T^*X\)は微分写像\(T_x f \colon T_xX \to T_{f(x)}Y\)の転置から誘導される射です． </p>
+<section class="env env-remark" id="a0000000558"><h4 class="env-head"><span class="env-label">注意 3.1.13</span><span class="env-title">多様体の射に付随する余接束の射の記号について</span></h4><div class="env-body">
+<p> <span class="cite">[<a href="sect0013.html#KS90">KS90</a>]</span>では上の射\(f_d\)は\({}^t f'\)という記号で書かれていた．別の文献では\(f_d\)を<span class="nobr">\(\rho _f\)，</span>\(f_\pi \)を\(\varpi _f\)と書くこともあるので注意せよ．</p>
+</div></section>
+<p>さて上の記号の準備のもとで，まず順像のマイクロ台について考えます． </p>
+<section class="env env-proposition" id="proposition:ss_push"><h4 class="env-head"><a class="env-label" href="#proposition:ss_push">命題 3.1.14</a><span class="env-title">順像のマイクロ台</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)として，\(f\)が\(\operatorname {Supp}(F)\)上固有であると仮定する．このとき，</p>
+<div class="display" id="a0000000559">
+  \[  \operatorname{SS}(\mathrm{R}f_*F) \subset f_\pi f_d^{-1}(\operatorname{SS}(F))  \]
+</div>
+<p> が成立する．さらに\(f\)が閉埋め込みの場合は等式が成立する．</p>
+</div></section>
+<details class="proof" id="a0000000560"><summary>証明（概略）</summary><div class="proof-body">
+<p> \(y_0 \in Y\)として\(\psi \colon Y \to \mathbb {R}\)を\(\psi (y_0)=0\)となる\(C^\infty \)級函数とすると，同型</p>
+<div class="display" id="a0000000561">
+  \begin{align*}  \mathrm{R}\Gamma _{\{ \psi \ge 0 \} }(\mathrm{R}f_*F)_{y_0} &amp;  \simeq (\mathrm{R}f_* \mathrm{R}\Gamma _{\{ \psi \circ f \ge 0 \} }(F))_{y_0} \\ &amp;  \simeq \mathrm{R}\Gamma (f^{-1}(y_0);\mathrm{R}\Gamma _{\{ \psi \circ f \ge 0 \} }(F)|_{f^{-1}(y_0)}) \end{align*}
+</div>
+<p> が得られる．ここで2つ目の同型に固有であることを用いた．よって包含が成立することがわかる．閉埋め込みの場合は零延長なのでもう少し頑張ればよい．</p>
+</div></details>
+<p>次に逆像について考えましょう．まずは沈めこみの場合を述べたいのですが，その前に本質的な例を見てみます． </p>
+<section class="env env-example" id="a0000000562"><h4 class="env-head"><span class="env-label">例 3.1.15</span><span class="env-title">2次元から1次元への射影による引き戻し</span></h4><div class="env-body">
+<p> \(q_1 \colon \mathbb {R}^2 \to \mathbb {R}\)を第1射影とする．このとき，\(G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_\mathbb {R})\)に対して</p>
+<div class="display" id="a0000000563">
+  \[  \operatorname{SS}(q_1^{-1}G) \subset \{  (x,y;\xi ,0) \mid (x,y) \in \mathbb {R}^2, \xi \in \mathbb {R}\}   \]
+</div>
+<p> が成り立つ．\(q_1^{-1}G\)は第2成分の方向には同じものを並べているので，この方向に動かしても層は変化しないからである．状況は図 <a href="subsec-ss_operation.html#fig:inverse_first_proj">3.1.8</a>に示されている． </p>
+<figure id="fig:inverse_first_proj">
+<div class="centered"><img alt="第1射影による引き戻しのマイクロ台" class="photo" loading="lazy" src="img/MST-3.jpg" style="width:70%"/> <figcaption>
+<span class="caption_title">図</span>
+<span class="caption_ref">3.1.8</span>
+<span class="caption_text">第1射影による引き戻しのマイクロ台</span>
+</figcaption> </div>
+</figure>
+<p>大事なことは，ある意味でこの逆が成立することである．すなわち，\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_{\mathbb {R}^2})\)が</p>
+<div class="display" id="a0000000564">
+  \[  \operatorname{SS}(F) \subset \{  (x,y;\xi ,0) \mid (x,y) \in \mathbb {R}^2, \xi \in \mathbb {R}\}   \]
+</div>
+<p> を満たせば，ある\(G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_\mathbb {R})\)が存在して\(F \simeq q_1^{-1}G\)を満たす．これもマイクロ台が層の形を制限するタイプの主張である．</p>
+</div></section>
+<p>上の例は次のように沈めこみに一般化できます．\(f \colon X \to Y\)が沈めこみの場合は\(f_d \colon X \times _Y T^*Y \to T^*X\)は単射であることに注意します．沈めこみによる逆像についてはマイクロ台の定義に出てくる相対コホモロジーの茎が計算できることから証明できますが，詳細は省略します． </p>
+<section class="env env-proposition" id="proposition:ss_submersion"><h4 class="env-head"><a class="env-label" href="#proposition:ss_submersion">命題 3.1.16</a><span class="env-title">沈めこみによる逆像のマイクロ台</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)が沈めこみであると仮定する．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_Y)\)に対して，</p>
+<div class="display" id="a0000000565">
+  \[  \operatorname{SS}(f^{-1}G) = f_d f_\pi ^{-1}(\operatorname{SS}(G))  \]
+</div>
+<p> が成り立つ．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)に対して次の3条件は同値である．</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p>\(f\)のファイバー上で\(F\)は局所定数層である．</p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>\(X\)上局所的に\(G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_Y)\)が存在して\(F \simeq f^{-1}G\)が成り立つ．</p>
+</li>
+<li class="labeled"><span class="item-label">(3)</span><p>\(\operatorname{SS}(F) \subset f_d(X \times _Y T^*Y)\)が成り立つ．</p>
+</li>
+</ul>
+</li>
+</ol>
+</div></section>
+<p>(ii)もやはりマイクロ台が層の形を制限するというタイプの主張であることにも注目しましょう． </p>
+<p>次に一般の射\(f \colon X \to Y\)に対する逆像を考えます．評価の主張を述べるためには次の非特性的という概念が必要になります． </p>
+<section class="env env-definition" id="a0000000566"><h4 class="env-head"><span class="env-label">定義 3.1.17</span><span class="env-title">非特性条件</span></h4><div class="env-body">
+<p> \(A\)を\(T^*Y\)の錐状閉部分集合とする．このとき，\(f \colon X \to Y\)が\(A\)に対して<b class="bfseries">非特性的</b>（non-characteristic）であるとは</p>
+<div class="display" id="a0000000567">
+  \[  f_\pi ^{-1}(A) \cap f_d^{-1}(0_X) \subset X \times _Y 0_Y  \]
+</div>
+<p> を満たすことをいう．\(G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_Y)\)のとき，\(f\)が\(G\)に対して非特性的であるとは\(\operatorname{SS}(G)\)に対して非特性的であることをいう．\(f\)が埋め込みであるときは\(X\)が非特性的ともいう．</p>
+</div></section>
+<p>\(f\)が沈めこみならば\(f_d^{-1}(0_X)=X \times _Y 0_Y\)なので，\(T^*Y\)の任意の錐状閉部分集合\(A\)に対して非特性的であることに注意しましょう．\(f\)が\(A\)に対して非特性的ならば\(f_d f_\pi ^{-1}(A)\)は\(T^*X\)の錐状閉部分集合であることが示せます． </p>
+<p>次が射がマイクロ台に対して非特性的な場合の逆像の性質です．命題 <a href="subsec-upper_shriek_properties.html#proposition:upper_shriek_morphism">2.3.11</a>で見たように，\(G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_Y)\)に対して標準的な射\(f^{-1}G \otimes \omega _f \to f^!G\)があることを思い出しましょう． </p>
+<section class="env env-proposition" id="proposition:ss_inverse"><h4 class="env-head"><a class="env-label" href="#proposition:ss_inverse">命題 3.1.18</a><span class="env-title">逆像のマイクロ台</span></h4><div class="env-body">
+<p> \(G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_Y)\)として，\(f\)が\(G\)に対して非特性的であると仮定する．このとき，</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(\operatorname{SS}(f^{-1}G) \subset f_d f_\pi ^{-1}(\operatorname{SS}(G))\)が成り立つ．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>標準的な射\(f^{-1}G \otimes \omega _f \to f^!G\)は同型である．</p>
+</li>
+</ol>
+</div></section>
+<details class="proof" id="a0000000568"><summary>証明（概略）</summary><div class="proof-body">
+<p> \(f\)をグラフへの埋め込みと射影<span class="nobr">\(X \xrightarrow {g} X \times Y \xrightarrow {h} Y\)，</span>\(g(x)=(x,f(x))\)に分解する．よく考えると，\(f_d, f_\pi \)と\(g_d, g_\pi , h_d, h_\pi \)に付随したファイバー積の図式があるので，\(g\)と\(h\)についてそれぞれ示せば十分である．沈めこみ\(h\)については命題 <a href="subsec-ss_operation.html#proposition:ss_submersion">3.1.16</a>で示した．閉部分多様体の埋め込みの場合は，順像のマイクロ台の評価（命題 <a href="subsec-ss_operation.html#proposition:ss_push">3.1.14</a>）を用いて頑張ることで示せる．</p>
+</div></details>
+<p>上の(ii)が命題 <a href="subsec-upper_shriek_properties.html#proposition:upper_shriek_submersion">2.3.16</a>の直後で予告していた「上付きびっくりと逆像が（相対向き付け層の差を除いて）同型になる条件を層に応じて述べたもの」なのです．多様体の間の沈めこみは任意の層に対して非特性的なので，その状況での命題 <a href="subsec-upper_shriek_properties.html#proposition:upper_shriek_submersion">2.3.16</a>は上の命題の特殊な場合と思うこともできます．このようにして基本的な同型が成り立つ条件を述べる際にもマイクロ台の概念が必要なのです． </p>
+<h4 id="a0000000569">テンソル積とsheaf Homのマイクロ台</h4>
+<p>次にテンソル積とsheaf Homのマイクロ台について考えます．そのために外テンソル積と直積上のsheaf Homのマイクロ台はどうなるかを述べておきましょう．ここで余接束\(T^*X\)の錐状閉部分集合\(A\)に対して，\(-A \subset T^*X\)で対蹠写像\(T^*X \to T^*X, (x;\xi ) \mapsto (x;-\xi )\)による\(A\)の像をあらわします．証明は\(X\)と\(Y\)の側で別々に分解されていることからできますが詳細は省略します． </p>
+<section class="env env-lemma" id="lemma:product_ss"><h4 class="env-head"><a class="env-label" href="#lemma:product_ss">補題 3.1.19</a><span class="env-title">直積上のマイクロ台の評価</span></h4><div class="env-body">
+<p> \(X\)と\(Y\)を多様体，\(q_X \colon X \times Y \to X\)と\(q_Y \colon X \times Y \to Y\)をそれぞれ射影とし，<span class="nobr">\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)，</span>\(G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_Y)\)とする．このとき，以下が成り立つ．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(\operatorname{SS}(F \stackrel{\mathrm{L}}{\boxtimes }G) \subset \operatorname{SS}(F) \times \operatorname{SS}(G)\). </p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(\operatorname{SS}(\mathop{\mathrm{R}\mathcal{H}om}\nolimits _{X \times Y}(q_Y^{-1}G, q_X^!F)) \subset \operatorname{SS}(F) \times (-\operatorname{SS}(G))\). </p>
+</li>
+</ol>
+</div></section>
+<p>さて上の直積上の評価に基づいてテンソル積とsheaf Homのマイクロ台の評価を与えましょう．余接束\(T^*X\)の2つの錐状閉部分集合\(A\)と\(B\)に対して，\(T^*X\)の部分集合\(A+B\)を</p>
+<div class="display" id="a0000000570">
+  \[  A+B \coloneqq \{  (x;a+b) \mid x \in \pi (A) \cap \pi (B), a \in A \cap \pi ^{-1}(x), b \in B \cap \pi ^{-1}(x) \}   \]
+</div>
+<p> により定めます．もし\(A \cap (-B) \subset 0_X\)ならば，\(A+B\)も\(T^*X\)の錐状閉部分集合となることがチェックできます． </p>
+<section class="env env-proposition" id="proposition:ss_tensor_hom"><h4 class="env-head"><a class="env-label" href="#proposition:ss_tensor_hom">命題 3.1.20</a><span class="env-title">テンソル積とsheaf Homのマイクロ台</span></h4><div class="env-body">
+<p> \(F,G \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(\operatorname{SS}(F) \cap (-\operatorname{SS}(G)) \subset 0_X\)ならば，\(\operatorname{SS}(F \stackrel{\mathrm{L}}{\otimes }G) \subset \operatorname{SS}(F)+\operatorname{SS}(G)\)が成り立つ．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(\operatorname{SS}(F) \cap \operatorname{SS}(G) \subset 0_X\)ならば，\(\operatorname{SS}(\mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,G)) \subset (-\operatorname{SS}(F))+\operatorname{SS}(G)\)が成り立つ．</p>
+</li>
+</ol>
+</div></section>
+<details class="proof" id="a0000000571"><summary>証明（概略）</summary><div class="proof-body">
+<p> \(\delta \colon X \to X \times X, x \mapsto (x,x)\)を対角射とする．すると，</p>
+<div class="display" id="a0000000572">
+  \begin{align*}  F \stackrel{\mathrm{L}}{\otimes }G &amp;  \simeq \delta ^{-1}(F \stackrel{\mathrm{L}}{\boxtimes }G), \\ \mathop{\mathrm{R}\mathcal{H}om}\nolimits (F,G) &amp;  \simeq \delta ^! \mathop{\mathrm{R}\mathcal{H}om}\nolimits (q_2^{-1}F,q_1^!G) \end{align*}
+</div>
+<p> が成り立つ．ゆえに命題 <a href="subsec-ss_operation.html#proposition:ss_inverse">3.1.18</a>の逆像のマイクロ台の評価と上の補題 <a href="subsec-ss_operation.html#lemma:product_ss">3.1.19</a>から結果が従う．</p>
+</div></details>
+<p>以上が基本的な層の演算に対するマイクロ台のふるまいです．しかしながら，上で見た主張たちには非特性的という条件に由来する仮定がついていました．一般の状況で逆像・テンソル積・sheaf Homのマイクロ台を知りたい場合もあり，そのときは<span class="nobr">\(f_d\)，</span>\(f_\pi \)やファイバーごとの和\(+\)だけではない，もっと高度な余接束の部分集合に対する操作を考える必要があります．ここでは詳細は述べませんが，あとの第<a href="subsec-constructible_ss.html">3.3.1</a>小節でその一端を垣間見ます．なんにせよ大事なことは，<b class="bfseries">層から基本演算の組合せで新しい層を作れば，その層のマイクロ台を評価することができる</b>ということです．またここでは説明しませんでしたが，第<a href="subsec-operation_derived_cat.html">2.2.2</a>小節で見た層の合成演算（積分変換）についても，非特性的な条件下でマイクロ台を評価することができることにも注意しておきましょう． </p>
+<h4 id="a0000000573">超局所切り落とし</h4>
+<p>上で層の演算を施した後のマイクロ台の評価を見てきました．これらに基づいて「マイクロ台を切り落とす」ことができないかということを考えます．すなわち，有限次元実ベクトル空間\(E\)と\(E\)の閉凸錐\(\gamma \)に対して，\(X \times E\)上の層に対する演算でマイクロ台が\(T^*X \times E \times \gamma ^\circ \)に入るようになるものを作ることを考えます．ここで\(\gamma ^\circ \coloneqq \{  \xi \in E^* \mid \langle \xi ,v \rangle \ge 0 \  (v \in \gamma ) \} \)は双対錐でした．もしこれができれば層\(F\)に対して，閉部分集合\(Z\)への台の切り落とし\(F_Z\)ができたように，余接束の中で<b class="bfseries">マイクロ台の切り落とし</b>ができることになります．このアナロジーで考えると切り落としの操作は\(T^*X \times E \times \gamma ^\circ \)の中ではなるべく層を変更しないようにもなっていてほしいわけです． </p>
+<p>上で述べたマイクロ台の切り落としは次のように実現することができます．\(\tilde{q}_i \colon X \times E \times E \to X \times E\)<span class="nobr">（\(i=1,2\)）</span>を\(E \times E\)を第\(i\)成分に射影する射，\(s \colon X \times E \times E \to X \times E, (x,v_1,v_2) \mapsto (x,v_1+v_2)\)を\(E\)における加法による射とします．ここで\(\mathbf{k}_\gamma \in \mathsf{D}^\mathrm {b}(\mathbf{k}_E)\)のマイクロ台は\(\operatorname{SS}(\mathbf{k}_\gamma ) \subset E \times \gamma ^\circ \)であったことを思い出しましょう（例 <a href="subsec-ss_definition.html#example:ss_cone">3.1.7</a>）．すると，逆像・順像・テンソル積のマイクロ台の評価を用いると\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_{X \times E})\)に対して</p>
+<div class="display" id="a0000000574">
+  \[  \operatorname{SS}(\mathrm{R}s_*(\tilde{q}_1^{-1}F \stackrel{\mathrm{L}}{\otimes }\mathbf{k}_{X \times E \times \gamma })) \subset T^*X \times E \times \gamma ^\circ  \]
+</div>
+<p> となることがチェックできます．ここで，順像は台の上で固有とは限らないので命題 <a href="subsec-ss_operation.html#proposition:ss_push">3.1.14</a>をそのまま使うことはできないのですが，\(s\)が線形写像であることを使うと評価ができます．そこで\(P_\gamma (F) \coloneqq \mathrm{R}s_*(\tilde{q}_1^{-1}F \stackrel{\mathrm{L}}{\otimes }\mathbf{k}_{X \times E \times \gamma } ) \in \mathsf{D}^\mathrm {b}(\mathbf{k}_{X \times E})\)とおきましょう．実はこの操作はマイクロ台の切り落としができるのみでなく，またしても「層のマイクロ台がこの錐状集合\(T^*X \times E \times \gamma ^\circ \)に入っていればこの形に書ける」というタイプの命題が成り立ちます．任意の\(E\)の閉凸錐\(\gamma \)に対して\(\mathbf{k}_{X \times E \times \gamma } \to \mathbf{k}_{X \times E \times \{ 0\} }\)という標準的な射が存在して，しかも\(\mathrm{R}s_*(\tilde{q}_1^{-1}F \stackrel{\mathrm{L}}{\otimes }\mathbf{k}_{X \times E \times \{ 0\} } ) \simeq F\)が成り立つことに注意します．したがって，任意の\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_{X \times E})\)に対して，標準的な射</p>
+<div class="display" id="a0000000575">
+  \[  P_\gamma (F) \to F  \]
+</div>
+<p> が存在します． </p>
+<section class="env env-theorem" id="theorem:microlocal_cut-off"><h4 class="env-head"><a class="env-label" href="#theorem:microlocal_cut-off">定理 3.1.21</a><span class="env-title">超局所切り落とし</span></h4><div class="env-body">
+<p> \(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_{X \times E})\)とする．</p>
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(\operatorname{SS}(F) \subset T^*X \times E \times \gamma ^\circ \)であることと標準的な射\(P_\gamma (F) \to F\)が同型であることは同値である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>完全三角\(P_\gamma (F) \to F \to F' \to P_\gamma (F)[1]\)であって\(\operatorname{SS}(F') \cap (T^*X \times E \times \operatorname{Int}(\gamma ^\circ ))=\emptyset \)となるものが存在する．ここで\(\operatorname{Int}(A)\)は\(A\)の内部をあらわす．</p>
+</li>
+</ol>
+</div></section>
+<section class="env env-remark" id="a0000000576"><h4 class="env-head"><span class="env-label">注意 3.1.22</span><span class="env-title">超局所切り落としの主張について</span></h4><div class="env-body">
+<p> 上の定理は<span class="cite">[<a href="sect0013.html#KS90">KS90</a>]</span>では\(\gamma \)位相を用いて主張が述べられていたが，ここでは近年のシンプレクティック幾何学への応用で発展した層の畳み込みを用いた主張に書き直した．これはたとえばGuillermou–Schapira <span class="cite">[<a href="sect0013.html#GS14">GS14</a>]</span>で見つけられる．</p>
+</div></section>
+<p>(ii)は\(T^*X \times E \times \operatorname{Int}(\gamma ^\circ )\)だけで見て，それ以外のところのマイクロ台を無視してやれば標準的な射\(P_\gamma (F) \to F\)が同型のように思えるということを述べています．このように余接束\(T^*X\)の中である部分だけに着目して局所的に見ることを<b class="bfseries">超局所的</b>な考え方というのでした．こうして段々と超局所的な観点が現れてきたと思います．(ii)の証明は完全三角\(\mathbf{k}_{\gamma \setminus \{ 0\} } \to \mathbf{k}_\gamma \to \mathbf{k}_{\{ 0\} } \to \mathbf{k}_{\gamma \setminus \{ 0\} }[1]\)を考えて\(\operatorname{SS}(\mathbf{k}_{\gamma \setminus \{ 0\} }) \subset E \times (E^* \setminus \operatorname{Int}(\gamma ^\circ ))\)であることを使えば得られます．定理からわかるように，\(P_\gamma (F)\)は余接束\(T^*X\)内でマイクロ台をうまく切り落としているため<b class="bfseries">超局所切り落とし</b>（microlocal cut-off）と呼ばれています．函手\(P_\gamma \colon \mathsf{D}^\mathrm {b}(\mathbf{k}_{X \times E}) \to \mathsf{D}^\mathrm {b}(\mathbf{k}_{X \times E})\)は\(P_\gamma \circ P_\gamma =P_\gamma \)を満たし射影子となります．この射影子は近年（2021年現在）特にシンプレクティック幾何学との関係で有効に用いられています． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-ss_definition.html"><small>前</small>3.1.1 マイクロ台の定義</a><a class="next" href="subsec-involutivity.html"><small>次</small>3.1.3 マイクロ台の包合性定理</a></nav></main></div>
+</body>
+</html>

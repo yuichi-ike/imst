@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.3.2 順像と逆像 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details open><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html" aria-current="page"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-sheaf_cohomology.html">1 層と層係数コホモロジー</a> › <a href="section-operation.html">1.3 層に対する様々な演算</a></p><div class="title-row"><h1 id="subsec:direct_inverse_image"><span class="num">1.3.2</span> 順像と逆像</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>次に位相空間の間の連続写像\(f \colon X \to Y\)に関して層を変形させる演算を考えましょう．この連続写像で\(X\)上の層を押し出して\(Y\)上の層を作ったり，\(Y\)上の層を引き戻して\(X\)上の層を作ったりします．この操作で別の空間の層を作るので外部演算とも呼ばれたりします． </p>
+<h4 id="a0000000147">順像</h4>
+<p> \(f \colon X \to Y\)を位相空間の間の連続写像とします．これによって\(X\)上の層\(F \in \operatorname {\mathrm{Sh}}(X)\)から\(Y\)上の層\(G \in \operatorname {\mathrm{Sh}}(Y)\)を作ることを考えましょう．このためにはまず\(Y\)の開部分集合\(V\)に対して切断を定めなければなりません．\(f\)は連続より\(f^{-1}(V)\)は\(X\)の開部分集合になるので，\(G(V) \coloneqq F(f^{-1}(V))\)としてみます．すると，\(Y\)の開部分集合の組\(V \subset V'\)に対して\(f^{-1}(V) \subset f^{-1}(V')\)なので\(\rho ^F_{f^{-1}(V), f^{-1}(V')} \colon F(f^{-1}(V')) \to F(f^{-1}(V))\)が定まっています．これを\(\rho ^G_{V,V'}\)とすれば\(F\)が前層であることから\(G\)も前層になることがわかります．さらに\(Y\)の開部分集合\(V\)とその開被覆\((V_i)_{i \in I}\)に対して，\((f^{-1}(V_i))_{i \in I}\)が\(f^{-1}(V)\)の開被覆になること・\(G\)の制限写像の定義・\(F\)が層であることから\(G\)が貼り合わせ条件を満たして層になることがわかります．上の\(G \in \operatorname {\mathrm{Sh}}(Y)\)を\(f_*F\)と書きます．\(X\)上の層の射\(\varphi \colon F \to F'\)と\(Y\)の開部分集合\(V\)に対して，\((f_*\varphi )_V \coloneqq \varphi _{f^{-1}(V)} \colon (f_*F)(V) \to (f_*F')(V)\)と定めると\(f_*\varphi \)は\(f_*F\)から\(f_*F'\)への層の射となります．\(f_*\)は射の合成を保つこともチェックできます． </p>
+<section class="env env-definition" id="a0000000148"><h4 class="env-head"><span class="env-label">定義 1.3.9</span><span class="env-title">層の順像</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)を位相空間の間の連続写像，\(F \in \operatorname {\mathrm{Sh}}(X)\)とする．このとき，\(Y\)の開部分集合\(V\)に対して<span class="nobr">\((f_*F)(V) \coloneqq F(f^{-1}(V))\)，</span>開部分集合の組\(V \subset V'\)に対して\(\rho ^{f_*F}_{V,V'} \coloneqq \rho ^F_{f^{-1}(V), f^{-1}(V')}\)と定めた層\(f_*F\)を\(F\)の\(f\)による<b class="bfseries">順像</b>（direct image）または<b class="bfseries">押し出し</b>（pushforward）と呼ぶ．また，函手\(f_* \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(Y)\)を\(f\)による<b class="bfseries">順像函手</b>（direct image functor）と呼ぶ．</p>
+</div></section>
+<p>定義より\(\operatorname {Supp}(f_*F) \subset \overline{f(\operatorname {Supp}(F))}\)となることに注意しましょう． </p>
+<section class="env env-remark" id="a0000000149"><h4 class="env-head"><span class="env-label">注意 1.3.10</span><span class="env-title">大域切断は一点への順像</span></h4><div class="env-body">
+<p> 一点からなる位相空間を\(\mathrm{pt}=\{ \mathrm{pt}\} \)と書く．\(\mathrm{pt}\)上の層はその一点の切断を決めれば定まるので，\(\operatorname {\mathrm{Sh}}(\mathrm{pt})\)はアーベル群の圏\(Ab\)と同一視できる．さて，位相空間\(X\)から\(\mathrm{pt}\)への連続写像を\(a_X \colon X \to \mathrm{pt}\)と書く．このとき，\(a_X^{-1}(\mathrm{pt})=X\)であることと上の同一視から，\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して自然に\({a_X}_*F \simeq \Gamma (X;F)=F(X)\)となる．すなわち，\({a_X}_* \simeq \Gamma (X;\ast ) \colon \operatorname {\mathrm{Sh}}(X) \to Ab\)である．</p>
+</div></section>
+<section class="env env-example" id="a0000000150"><h4 class="env-head"><span class="env-label">例 1.3.11</span><span class="env-title">包含写像による順像</span></h4><div class="env-body">
+<p> \(Z\)を\(X\)の閉部分集合として\(i \colon Z \hookrightarrow X\)を包含写像とする．このとき，\(F \in \operatorname {\mathrm{Sh}}(Z)\)に対して\(i_*F\)の茎は</p>
+<div class="display" id="a0000000151">
+  \[  (i_*F)_x \simeq \begin{cases}  F_x &amp;  (x \in Z) \\ 0 &amp;  (x \in X \setminus Z) \end{cases}  \]
+</div>
+<p> を満たす．特にこのときは順像函手\(i_* \colon \operatorname {\mathrm{Sh}}(Z) \to \operatorname {\mathrm{Sh}}(X)\)は完全函手である．\(Z\)が閉点一点で\(i_x \colon \{ x\}  \hookrightarrow X\)を包含写像とするとき，\(M \in Ab\)に対して\({i_x}_*M\)を<b class="bfseries">摩天楼層</b>（skyscraper sheaf）とも呼ぶ．一方で，\(U\)を\(X\)の開部分集合として\(j \colon U \hookrightarrow X\)を包含写像とするとき，\(F \in \operatorname {\mathrm{Sh}}(U)\)と\(x \in X \setminus U\)に対して\((j_*F)_x \simeq 0\)は一般にはわからない．実際，包含写像\(j \colon (0,+\infty ) \hookrightarrow \mathbb {R}\)に対して\((j_*\mathbb {Z}_{(0,+\infty )})_0 \simeq \mathbb {Z}\)である．</p>
+</div></section>
+<section class="env env-remark" id="a0000000152"><h4 class="env-head"><span class="env-label">注意 1.3.12</span><span class="env-title">開部分集合・閉部分集合の包含写像の記号</span></h4><div class="env-body">
+<p> このノートでは開部分集合の包含写像を<span class="nobr">\(j\)，</span>閉部分集合の包含写像を\(i\)と書く記号法を採用しているが，他の文献では逆の記号法を用いる場合もあるので注意．</p>
+</div></section>
+<p>定義から次もすぐにわかります． </p>
+<section class="env env-proposition" id="a0000000153"><h4 class="env-head"><span class="env-label">命題 1.3.13</span><span class="env-title">順像は連続写像の合成に関しても函手的</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)と\(g \colon Y \to Z\)を2つの連続写像とするとき，\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して自然に\(g_*(f_*F) \simeq (g \circ f)_*F\)である．すなわち，函手として自然同値\(g_* \circ f_* \simeq (g \circ f)_* \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(Z)\)が成り立つ．</p>
+</div></section>
+<p>上の命題から特に連続写像\(f \colon X \to Y\)と\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して，</p>
+<div class="display" id="a0000000154">
+  \[  \Gamma (Y;f_*F) \simeq {a_Y}_* f_* F \simeq {a_X}_* F \simeq \Gamma (X;F)  \]
+</div>
+<p> が成り立ちます． </p>
+<section class="env env-example" id="example:double_cover"><h4 class="env-head"><a class="env-label" href="#example:double_cover">例 1.3.14</a><span class="env-title">二重被覆による順像</span></h4><div class="env-body">
+<p> \(X=Y=\mathbb {C}\setminus \{ 0\} \)として\(f \colon X \to Y, z \mapsto z^2\)とする．このとき，\(X\)上の定数層\(\mathbb {Z}_X\)の\(f\)による順像\(f_*\mathbb {Z}_X\)を考える．\(Y\)内の開円盤\(V\)に対して\(f^{-1}(V)\)は\(V\)のコピー2つの非交和\(V \sqcup V\)と同じなので\(f_*\mathbb {Z}_X|_V \simeq \mathbb {Z}^2_V\)であることがわかる．このように各点の近傍で定数層と同型になる層のことを<b class="bfseries">局所定数層</b>（locally constant sheaf）または<b class="bfseries">局所系</b>（local system）と呼ぶ（局所系には各茎に有限性を課すこともある）．しかし，\(f_*\mathbb {Z}_X\)は定数層ではない．実際，\(\Gamma (Y;f_*\mathbb {Z}_X) \simeq \Gamma (X;\mathbb {Z}_X) \simeq \mathbb {Z}\)より\(f_*\mathbb {Z}_X\)と\(\mathbb {Z}^2_Y\)は同型ではない（後者の大域切断は<span class="nobr">\(\mathbb {Z}^2\)）．</span></p>
+</div></section>
+<p>第<a href="subsec-flabby_cohomology.html">1.2.1</a>小節で脆弱層というものを定義しました．\(F \in \operatorname {\mathrm{Sh}}(X)\)が脆弱であるとは任意の\(X\)の開部分集合\(U\)に対して制限写像\(\rho ^F_{U,X} \colon F(X) \to F(U)\)が全射になることでした．脆弱層の順像も脆弱層になります． </p>
+<section class="env env-lemma" id="lemma:push_flabby"><h4 class="env-head"><a class="env-label" href="#lemma:push_flabby">補題 1.3.15</a><span class="env-title">脆弱層の順像も脆弱</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)を位相空間の間の連続写像，\(F \in \operatorname {\mathrm{Sh}}(X)\)を\(X\)上の脆弱層とする．このとき，\(f_*F \in \operatorname {\mathrm{Sh}}(Y)\)は\(Y\)上の脆弱層である．</p>
+</div></section>
+<details class="proof" id="a0000000155"><summary>証明</summary><div class="proof-body">
+<p>任意の\(Y\)の開部分集合\(V\)に対して\(\rho ^{f_*F}_{V,Y}=\rho ^F_{f^{-1}(V),X}\)であるから全射である．</p>
+</div></details>
+<h4 id="a0000000156">逆像</h4>
+<p> 次に連続写像\(f \colon X \to Y\)によって\(Y\)上の層\(G \in \operatorname {\mathrm{Sh}}(Y)\)を\(X\)上に引き戻すことを考えましょう．\(X\)の開部分集合\(U\)に対して，\(f(U) \subset V\)を満たす\(Y\)の開部分集合\(V\)をわたるときの\(G(V)\)の帰納極限</p>
+<div class="display" id="a0000000157">
+  \[  \varinjlim _{f(U) \subset V} G(V)  \]
+</div>
+<p> を対応させて，\(X\)の開部分集合の組\(U \subset U'\)に対して帰納極限に誘導される写像\(\varinjlim _{f(U') \subset V'} G(V') \to \varinjlim _{f(U) \subset V} G(V)\)を制限写像とすれば，これは前層になります．これをここだけの記号で\(f^\vee G\)と書くことにしましょう．残念ながら\(f^\vee G\)は一般には層ではありません． </p>
+<section class="env env-example" id="a0000000158"><h4 class="env-head"><span class="env-label">例 1.3.16</span><span class="env-title">安直な引き戻しが層にならない例</span></h4><div class="env-body">
+<p> \(Y=\mathrm{pt}\)として\(a_X \colon X \to \mathrm{pt}\)を一点への写像とすると，\(a_X^{\vee } \mathbb {Z}\)は任意の空でない開部分集合に対して\(\mathbb {Z}\)を返し空でない開部分集合間の制限写像が恒等写像となる前層である．これは例 <a href="subsec-presheaf_stalk.html#example:preshaf">1.1.3</a>の(ii)で見た定数前層であるから例 <a href="subsec-sheafification.html#example:sheaves">1.1.7</a>の(ii)で見たように一般には層ではない．</p>
+</div></section>
+<p>一般に層ではない前層があったらどうするかというのはだんだんわかってきたと思いますが，層化をとればよいわけです．\(f^\vee \)の対応は層の射\(\varphi \colon G \to G'\)に対して前層の射\(f^\vee \varphi \colon f^\vee G \to f^\vee G'\)を引き起こし，それを層化すれば\((f^\vee \varphi )^+ \colon (f^\vee G)^+ \to (f^\vee G')^+\)が引き起こされることにも注意します． </p>
+<section class="env env-definition" id="a0000000159"><h4 class="env-head"><span class="env-label">定義 1.3.17</span><span class="env-title">層の逆像</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)を位相空間の間の連続写像，\(G \in \operatorname {\mathrm{Sh}}(Y)\)とする．このとき，\(X\)の開部分集合\(U\)に対して<span class="nobr">\((f^\vee G)(U) \coloneqq \varinjlim _{f(U) \subset V} G(V)\)，</span>開部分集合の組\(U \subset U'\)に対して帰納極限から誘導された写像\(\varinjlim _{f(U') \subset V'} G(V') \to \varinjlim _{f(U) \subset V} G(V)\)を制限写像\(\rho ^{f^\vee G}_{U,U'}\)と定めた前層\(f^\vee G\)の層化を\(f^{-1}G\)と書き，\(G\)の\(f\)による<b class="bfseries">逆像</b>（inverse image）または<b class="bfseries">引き戻し</b>（pullback）と呼ぶ．また，\(f^{-1}\)は函手\(f^{-1} \colon \operatorname {\mathrm{Sh}}(Y) \to \operatorname {\mathrm{Sh}}(X)\)を定め，これを\(f\)による<b class="bfseries">逆像函手</b>（inverse image functor）と呼ぶ．</p>
+</div></section>
+<section class="env env-remark" id="a0000000160"><h4 class="env-head"><span class="env-label">注意 1.3.18</span><span class="env-title">逆像函手の記号のブレについて</span></h4><div class="env-body">
+<p> 最近は\(f\)による逆像函手を\(f^*\)と書く場合も多い．以前は代数幾何などで\(f^*G\)は別の意味\(\mathcal{O}_X \otimes _{f^{-1}\mathcal{O}_Y} f^{-1}G\)（\(f^{-1}\)は我々の定義）に使うことが多いので，もっぱら\(f^{-1}\)の記号が使われていた．</p>
+</div></section>
+<section class="env env-example" id="a0000000161"><h4 class="env-head"><span class="env-label">例 1.3.19</span><span class="env-title">定数層・茎は逆像の特殊な場合</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(X\)を位相空間として\(a_X \colon X \to \mathrm{pt}\)を一点への写像とする．このとき，アーベル群\(M \in Ab\)に対して\(a_X^{-1}M \simeq M_X\)（定数層）である．実際，\(a_X^{\vee } M\)は定数前層なのでその層化は定数層\(M_X\)である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(X\)を位相空間，\(x \in X\)として\(i_x \colon \{ x\}  \hookrightarrow X\)を包含写像とする．一点からなる空間上の層は\(Ab\)と同一視されたことを思い出せば，逆像と茎の定義から\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して\(i_x^{-1}F \simeq F_x\)である．</p>
+</li>
+</ol>
+</div></section>
+<p>開部分集合の包含写像\(j \colon U \hookrightarrow X\)と\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して\(j^{-1}F \simeq F|_U\)であることがわかります．これに基づいて逆像を使って層の制限の概念を拡張しておきます． </p>
+<section class="env env-definition" id="a0000000162"><h4 class="env-head"><span class="env-label">定義 1.3.20</span><span class="env-title">局所閉部分集合への制限</span></h4><div class="env-body">
+<p> \(Z\)を位相空間\(X\)の局所閉部分集合，すなわち開部分集合と閉部分集合の共通部分として，\(i \colon Z \hookrightarrow X\)を包含写像とする．このとき，\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して，\(F|_Z \coloneqq i^{-1}F \in \operatorname {\mathrm{Sh}}(Z)\)と定めて\(F\)の\(Z\)への<b class="bfseries">制限</b>（restriction）と呼ぶ．</p>
+</div></section>
+<p>たとえば\(C^0_X|_Z\)は\(X\)内の\(Z\)の近傍で定義された連続函数の層になります． </p>
+<p>逆像に関して重要なことは茎が次のように計算できることです． </p>
+<section class="env env-proposition" id="proposition:inverse_stalk"><h4 class="env-head"><a class="env-label" href="#proposition:inverse_stalk">命題 1.3.21</a><span class="env-title">逆像の茎は像での茎</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)を位相空間の間の連続写像，\(G \in \operatorname {\mathrm{Sh}}(Y)\)とする．このとき，同型\((f^{-1}G)_x \simeq G_{f(x)}\)が成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000163"><summary>証明</summary><div class="proof-body">
+<p>層化は茎を保つので\((f^{-1}G)_x \simeq (f^\vee G)_x\)である．ここで\(f\)の連続性と帰納極限の性質から</p>
+<div class="display" id="a0000000164">
+  \[  (f^\vee G)_x = \varinjlim _{x \in U} \varinjlim _{f(U) \subset V} G(V) \simeq \varinjlim _{f(x) \in V} G(V) = G_{f(x)}  \]
+</div>
+<p> となることがわかる．</p>
+</div></details>
+<p>命題より\(\operatorname {Supp}(f^{-1}G) \subset f^{-1}(\operatorname {Supp}(G))\)であることもわかります． </p>
+<section class="env env-example" id="a0000000165"><h4 class="env-head"><span class="env-label">例 1.3.22</span><span class="env-title">射影による逆像</span></h4><div class="env-body">
+<p> \(X=Y \times Z\)として\(p \colon X \to Y\)を第1射影とする．このとき，\(G \in \operatorname {\mathrm{Sh}}(Y)\)に対して\((p^{-1}G)_{(y,z)} \simeq G_y\)である．すなわち，\(p^{-1}G\)は\(Z\)方向に\(G\)のコピーを並べた\(X=Y \times Z\)上の層になる．</p>
+</div></section>
+<p>ここでときどき便利な外テンソル積の記号も準備しておきましょう． </p>
+<section class="env env-definition" id="a0000000166"><h4 class="env-head"><span class="env-label">定義 1.3.23</span><span class="env-title">外テンソル積</span></h4><div class="env-body">
+<p> \(X\)と\(Y\)を2つの位相空間，\(q_X \colon X \times Y \to X\)と\(q_Y \colon X \times Y \to Y\)をそれぞれ射影とする．このとき，\(F \in \operatorname {\mathrm{Sh}}(X)\)と\(G \in \operatorname {\mathrm{Sh}}(Y)\)に対して</p>
+<div class="display" id="a0000000167">
+  \[  F \boxtimes _\mathbb {Z}G \coloneqq q_X^{-1}F \otimes _\mathbb {Z}q_Y^{-1}G \in \operatorname {\mathrm{Sh}}(X \times Y)  \]
+</div>
+<p> と定めて，\(F\)と\(G\)の<b class="bfseries">外テンソル積</b>（external tensor product）と呼ぶ．</p>
+</div></section>
+<p>\(X=Y\)の場合，\(\delta \colon X \to X \times X\)を対角写像とすると，同型</p>
+<div class="display" id="a0000000168">
+  \[  F \otimes _\mathbb {Z}G \simeq \delta ^{-1} (F \boxtimes _\mathbb {Z}G)  \]
+</div>
+<p> が成り立つことにも注意しましょう． </p>
+<h4 id="a0000000169">逆像と順像との随伴</h4>
+<p> 上で定義した層の逆像と順像は実は随伴の関係になっています． </p>
+<section class="env env-theorem" id="a0000000170"><h4 class="env-head"><span class="env-label">定理 1.3.24</span><span class="env-title">層の逆像と順像は随伴</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)を位相空間の間の連続写像とする．このとき，\(F \in \operatorname {\mathrm{Sh}}(X)\)と\(G \in \operatorname {\mathrm{Sh}}(Y)\)に対して自然な同型</p>
+<div class="display" id="a0000000171">
+  \[  \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(X)}(f^{-1}G,F) \simeq \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(Y)}(G,f_*F)  \]
+</div>
+<p> が成り立つ．また，これらに対して自然な同型</p>
+<div class="display" id="a0000000172">
+  \[  f_*\mathop{{\mathcal{H}}om}\nolimits _X(f^{-1}G,F) \simeq \mathop{{\mathcal{H}}om}\nolimits _Y(G,f_*F)  \]
+</div>
+<p> も成り立つ．</p>
+</div></section>
+<details class="proof" id="a0000000173"><summary>証明</summary><div class="proof-body">
+<p>後半の同型で大域切断をとれば前半が得られるが，後半の同型は前半の議論を各開部分集合ごとに行えばよいので，前半の概略だけ説明する．層化の普遍性より\(\operatorname {Hom}_{\operatorname {\mathrm{Sh}}(X)}(f^{-1}G,F) \simeq \operatorname {Hom}_{\operatorname {\mathrm{PSh}}(X)}(f^\vee G,F)\)であるから，同型</p>
+<div class="display" id="a0000000174">
+  \[  \operatorname {Hom}_{\operatorname {\mathrm{PSh}}(X)}(f^\vee G,F) \simeq \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(Y)}(G,f_*F)  \]
+</div>
+<p> を示せばよい． </p>
+<p>前層の射\(\varphi \colon f^\vee G \to F\)が与えられたとする．つまり，任意の\(X\)の開部分集合\(U\)に対して\(\varphi _U \colon (f^\vee G)(U)=\varinjlim _{f(U) \subset V'} G(V') \to F(U)\)が定まっている．一方で\(V\)を任意の\(Y\)の開部分集合とすると，\(f(f^{-1}(V)) \subset V\)だから帰納極限への射\(G(V) \to \varinjlim _{f(f^{-1}(V)) \subset V'}G(V')\)が定まる（ここから層の射\(G \to f_*f^{-1}G\)が定まる）．上で\(U=f^{-1}(V)\)として合成</p>
+<div class="display" id="a0000000175">
+  \[  G(V) \to \varinjlim _{f(f^{-1}(V)) \subset V'}G(V') \to F(f^{-1}(V))  \]
+</div>
+<p> を考えれば，これは\(\psi _V \colon G(V) \to (f_*F)(V)\)を与えて\(\psi =(\psi _V)_{V \subset Y}\)は層の射\(\psi \colon G \to f_*F\)を定めることがチェックできる． </p>
+<p>逆に層の射\(\psi \colon G \to f_*F\)が与えられたとする．つまり，任意の\(Y\)の開部分集合\(V\)に対して\(\psi _V \colon G(V) \to (f_*F)(V)=F(f^{-1}(V))\)が定まっている．\(X\)の開部分集合\(U\)と\(f(U) \subset V'\)なる\(Y\)の開部分集合\(V'\)に対して，\(U \subset f^{-1}(V')\)であるから制限写像\(F(f^{-1}(V')) \to F(U)\)がある．帰納極限をとれば\(\varinjlim _{f(U) \subset V'} F(f^{-1}(V')) \to F(U)\)が定まる（ここから層の射\(f^{-1}f_* F \to F\)が定まる）．よって，帰納極限に誘導される写像との合成</p>
+<div class="display" id="a0000000176">
+  \[  \varinjlim _{f(U) \subset V'} G(V') \to \varinjlim _{f(U) \subset V'} F(f^{-1}(V')) \to F(U)  \]
+</div>
+<p> を考えれば，これは\(\varphi _U \colon (f^\vee G)(U) \to F(U)\)を与えて\(\varphi =(\varphi _U)_{U \subset X}\)は前層の射\(\varphi \colon f^\vee G \to F\)を定めることがチェックできる． </p>
+<p>これらの対応は互いに逆を与えるので，同型が証明された．</p>
+</div></details>
+<p>上の随伴（または証明中での構成）から，\(F \in \operatorname {\mathrm{Sh}}(X)\)と\(G \in \operatorname {\mathrm{Sh}}(Y)\)に対して標準的な層の射</p>
+<div class="display" id="a0000000177">
+  \[  G \to f_*f^{-1}G, \quad f^{-1}f_*F \to F  \]
+</div>
+<p> が存在します（それぞれ随伴のunit・counitのこと）．随伴の証明はunit・counitの条件を調べる方が簡単かもしれませんが，上では愚直に説明しました．\(X\)を位相空間として，\(X\)に離散位相を入れたものを\(\hat{X}\)と書き，\(p \colon \hat{X} \to X\)を標準的な連続写像とします．このとき，\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して\(p_*p^{-1}F\)は不連続切断の層\([F]\)と同型であり，自然な層の射\(F \to p_*p^{-1}F \simeq [F]\)は\(\varepsilon \colon F \to [F]\)と同一視されます．このようにして脆弱層への埋め込みを構成することもできます． </p>
+<p>随伴を用いると様々なことが系として得られます． </p>
+<section class="env env-proposition" id="a0000000178"><h4 class="env-head"><span class="env-label">命題 1.3.25</span><span class="env-title">逆像は連続写像の合成に関しても函手的</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)と\(g \colon Y \to Z\)を2つの連続写像とするとき，\(H \in \operatorname {\mathrm{Sh}}(Z)\)に対して自然に\(f^{-1}(g^{-1}H) \simeq (g \circ f)^{-1}H\)である．すなわち，函手としての自然同値\(f^{-1} \circ g^{-1} \simeq (g \circ f)^{-1} \colon \operatorname {\mathrm{Sh}}(Z) \to \operatorname {\mathrm{Sh}}(X)\)が成り立つ．</p>
+</div></section>
+<p>これを使うと逆像の茎の計算は次のようにも説明できます．\(f \colon X \to Y\)を位相空間の間の連続写像，\(G \in \operatorname {\mathrm{Sh}}(Y)\)とします．\(i_x \colon \{ x\}  \hookrightarrow X\)を包含写像としたとき，\((f^{-1}G)_x \simeq i_x^{-1}f^{-1}G \simeq (f \circ i_x)^{-1}G\)であって\(f \circ i_x\)は\(i_{f(x)} \colon \{ f(x) \}  \hookrightarrow Y\)と同一視できるので，結局\(i_{f(x)}^{-1}G \simeq G_{f(x)}\)と同型になります． </p>
+<section class="env env-proposition" id="proposition:inverse_direct_exactness"><h4 class="env-head"><a class="env-label" href="#proposition:inverse_direct_exactness">命題 1.3.26</a><span class="env-title">逆像の完全性と順像の左完全性</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)を連続写像とする．このとき，逆像函手\(f^{-1} \colon \operatorname {\mathrm{Sh}}(Y) \to \operatorname {\mathrm{Sh}}(X)\)は完全函手であり，順像函手\(f_* \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(Y)\)は左完全函手である．</p>
+</div></section>
+<details class="proof" id="a0000000179"><summary>証明</summary><div class="proof-body">
+<p>\(f^{-1}\)の完全性は命題 <a href="subsec-direct_inverse_image.html#proposition:inverse_stalk">1.3.21</a>の茎の同型から，\(f_*\)の左完全性は右随伴函手であることから従う．</p>
+</div></details>
+<p>随伴を使うと順像函手が入射的層を入射的層に送ることもわかります．次の証明は著者は初めて見たときに随伴って偉いんだなぁと結構感動した記憶があります． </p>
+<section class="env env-proposition" id="proposition:injective_push"><h4 class="env-head"><a class="env-label" href="#proposition:injective_push">命題 1.3.27</a><span class="env-title">入射的層の順像も入射的</span></h4><div class="env-body">
+<p> \(f \colon X \to Y\)を位相空間の間の連続写像として，\(I \in \operatorname {\mathrm{Sh}}(X)\)を入射的層とする．このとき，\(f_*I \in \operatorname {\mathrm{Sh}}(Y)\)も入射的層である．</p>
+</div></section>
+<details class="proof" id="a0000000180"><summary>証明</summary><div class="proof-body">
+<p>随伴性から</p>
+<div class="display" id="a0000000181">
+  \[  \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(X)}(f^{-1}(\ast ),I) \simeq \operatorname {Hom}_{\operatorname {\mathrm{Sh}}(Y)}(\ast ,f_*I)  \]
+</div>
+<p> が成り立つが，左辺の函手は完全函手の合成だから完全である．よって，右辺も完全であり\(f_*I\)は入射的である．</p>
+</div></details>
+<h4 id="a0000000182">高次順像について少し</h4>
+<p> 連続写像\(f \colon X \to Y\)に対して順像函手\(f_* \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(Y)\)は左完全でした．一般に左完全函手に対して第<a href="subsec-derived_functor.html">1.2.2</a>小節で右導来函手を定義したので，\(n \in \mathbb {Z}_{\ge 0}\)に対して\(f_*\)の\(n\)次の右導来函手\(\mathrm{R}^n f_* \colon \operatorname {\mathrm{Sh}}(X) \to \operatorname {\mathrm{Sh}}(Y)\)を考えることができます．この\(\mathrm{R}^nf_*\)を<b class="bfseries">高次順像</b>（higher direct image）とも呼びます．具体的には\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して入射分解\(0 \to F \to I^\bullet \)を1つとり，\(f_*I^\bullet \)という\(\operatorname {\mathrm{Sh}}(Y)\)における複体の\(n\)次コホモロジーを\(\mathrm{R}^nf_*F\)とすればよいのでした．高次順像は別の記述もあります． </p>
+<section class="env env-proposition" id="a0000000183"><h4 class="env-head"><span class="env-label">命題 1.3.28</span><span class="env-title">高次順像は開部分集合の引き戻し上のコホモロジーを対応させる前層の層化</span></h4><div class="env-body">
+<p> 連続写像\(f \colon X \to Y\)と\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して，任意の\(n \in \mathbb {Z}_{\ge 0}\)について\(\mathrm{R}^nf_*F \in \operatorname {\mathrm{Sh}}(Y)\)は\(Y\)上の前層</p>
+<div class="display" id="a0000000184">
+  \[  V \mapsto H^n(f^{-1}(V);F)  \]
+</div>
+<p> の層化である．</p>
+</div></section>
+<details class="proof" id="a0000000185"><summary>証明</summary><div class="proof-body">
+<p>\(F\)の入射分解\(0 \to F \to I^0 \xrightarrow {d^0} I^1 \xrightarrow {d^1} I^2 \xrightarrow {d^2} \cdots \)を1つとると，\(\mathrm{R}^nf_*F \simeq \operatorname {Ker}f_*(d^n)/ \operatorname {Im}f_*(d^{n-1})\)（ただし<span class="nobr">\(d^{-1}=0\)）</span>であった．右辺は商層の意味なので，これは\(Y\)上の前層</p>
+<div class="display" id="a0000000186">
+  \[  V \mapsto \operatorname {Ker}f_*(d^n)_V / \operatorname {Im}f_*(d^{n-1})_V = \operatorname {Ker}d^n_{f^{-1}(V)} / \operatorname {Im}d^{n-1}_{f^{-1}(V)} = H^n(f^{-1}(V);F)  \]
+</div>
+<p> の層化である．</p>
+</div></details>
+<p>別の説明として普遍\(\delta \)函手を使っても以下のように証明できます．\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して\(V \mapsto H^n(f^{-1}(V);F)\)という\(Y\)上の前層の層化を対応させる函手を\(T^n\)と書くと，層化函手が完全函手である（たとえば茎を見ればわかる）ことから\(T^\bullet =(T^n)_n\)は\(\delta \)函手となることがわかります．任意の\(X\)上の入射的層\(I \in \operatorname {\mathrm{Sh}}(X)\)に対して\(T^n(I)=0\)（層化する前に\(0\)だから）で\(T^0 \simeq f_*\)なので導来函手の普遍性によって\(\mathrm{R}^\bullet f_* \simeq T^\bullet \)となります． </p>
+<p>さて，連続写像\(f \colon X \to Y\)と\(F \in \operatorname {\mathrm{Sh}}(X)\)に対して，同型\(\Gamma (Y;f_*F) \simeq \Gamma (X;F)\)が成り立ったのでした．それでは層係数コホモロジーと高次順像についても同様のことが期待できるでしょうか？答えはそのままではNoですが，スペクトル系列というものを使うというのがひとつの手です．詳しくは説明しませんが，</p>
+<div class="display" id="a0000000187">
+  \[  E_2^{p,q}=H^p(Y;\mathrm{R}^qf_*F) \Longrightarrow H^{p+q}(X;F)  \]
+</div>
+<p> となるスペクトル系列（Lerayスペクトル系列と呼ばれます）が存在するので，\(H^n(X;F)\)を高次順像のコホモロジーで計算することはできます．しかし，スペクトル系列などが出てきて何だか複雑ですね．これは完全からのずれをはかるために商空間をとってコホモロジーを考えたことが原因なのです．そこで「コホモロジーが同じものは同じだとみなしたいが，コホモロジーはとりたくない」という贅沢で矛盾めいた（？）悩みが出てきます．これを実現したのが<b class="bfseries">導来圏</b>という概念なのです．すると，実際にコホモロジーや高次順像などを導来圏に適切に持ち上げてやると合成が簡単に計算できます．これについては次の章で説明します． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-internal_hom_tensor.html"><small>前</small>1.3.1 内部Homと内部テンソル積</a><a class="next" href="subsec-proper_direct_image.html"><small>次</small>1.3.3 固有順像</a></nav></main></div>
+</body>
+</html>

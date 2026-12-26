@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3.4.2 純層および単純層 – 超局所層理論入門</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], tags: 'none',
+  processEnvironments: true, packages: {'[+]': ['mathtools']}}, loader: {load: ['[tex]/mathtools']}, options: {ignoreHtmlClass: 'no-math'}, chtml: {mtextInheritFont: true}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<script defer src="assets/site.js"></script>
+</head>
+<body>
+<header class="bar"><a class="site" href="index.html">超局所層理論入門</a></header>
+
+<div class="layout"><nav class="toc" aria-label="目次"><details class="toc-box" open><summary>目次</summary><ul><li><a href="sect0001.html"><span class="num"></span> はじめに</a></li><li><details><summary><a href="chapter-sheaf_cohomology.html"><span class="num">1</span> 層と層係数コホモロジー</a></summary><ul><li><details><summary><a href="section-sheaf.html"><span class="num">1.1</span> 前層と層</a></summary><ul><li><a href="subsec-presheaf_stalk.html"><span class="num">1.1.1</span> 前層と茎</a></li><li><a href="subsec-sheafification.html"><span class="num">1.1.2</span> 層の定義と層化</a></li><li><a href="subsec-abelian_category_sheaves.html"><span class="num">1.1.3</span> 層のアーベル圏と層の完全列</a></li><li><a href="sect0002.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-sheaf_cohomology.html"><span class="num">1.2</span> 層係数コホモロジー</a></summary><ul><li><a href="subsec-flabby_cohomology.html"><span class="num">1.2.1</span> 標準脆弱分解を用いた層係数コホモロジー</a></li><li><a href="subsec-derived_functor.html"><span class="num">1.2.2</span> 導来函手と層係数コホモロジー</a></li><li><a href="sect0003.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-operation.html"><span class="num">1.3</span> 層に対する様々な演算</a></summary><ul><li><a href="subsec-internal_hom_tensor.html"><span class="num">1.3.1</span> 内部Homと内部テンソル積</a></li><li><a href="subsec-direct_inverse_image.html"><span class="num">1.3.2</span> 順像と逆像</a></li><li><a href="subsec-proper_direct_image.html"><span class="num">1.3.3</span> 固有順像</a></li><li><a href="subsec-relative_cohomology.html"><span class="num">1.3.4</span> 台の切り落としと相対コホモロジー</a></li><li><a href="sect0004.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details><summary><a href="chapter-derived_category.html"><span class="num">2</span> 導来圏と層理論</a></summary><ul><li><details><summary><a href="section-derived_cat.html"><span class="num">2.1</span> 導来圏と導来函手</a></summary><ul><li><a href="subsec-derived_cat_abelian.html"><span class="num">2.1.1</span> アーベル圏の導来圏</a></li><li><a href="subsec-derived_functor_derived_cat.html"><span class="num">2.1.2</span> 導来圏における導来函手</a></li><li><a href="sect0005.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-derived_sheaves.html"><span class="num">2.2</span> 層の導来圏</a></summary><ul><li><a href="subsec-derived_cat_sheaves.html"><span class="num">2.2.1</span> 層の導来圏</a></li><li><a href="subsec-operation_derived_cat.html"><span class="num">2.2.2</span> 層の導来圏の間の函手</a></li><li><a href="sect0006.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-upper_shriek.html"><span class="num">2.3</span> 上付きびっくり（Poincaré–Verdier双対性） </a></summary><ul><li><a href="subsec-upper_shriek_existence.html"><span class="num">2.3.1</span> 上付きびっくりの存在定理の主張</a></li><li><a href="subsec-upper_shriek_application.html"><span class="num">2.3.2</span> 上付きびっくりのうれしさ</a></li><li><a href="subsec-upper_shriek_construction.html"><span class="num">2.3.3</span> 構成の仕方</a></li><li><a href="subsec-upper_shriek_properties.html"><span class="num">2.3.4</span> 上付きびっくりの性質</a></li><li><a href="sect0007.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-homology.html"><span class="num">2.4</span> 層の導来圏とホモロジー・特性類</a></summary><ul><li><a href="subsec-sheaf_homology.html"><span class="num">2.4.1</span> 層理論的ホモロジー</a></li><li><a href="subsec-characteristic_class.html"><span class="num">2.4.2</span> 層の導来圏と特性類</a></li><li><a href="sect0008.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><details open><summary><a href="chapter-microlocal.html"><span class="num">3</span> 超局所層理論</a></summary><ul><li><details><summary><a href="section-ss.html"><span class="num">3.1</span> 層のマイクロ台と圏論的超局所化</a></summary><ul><li><a href="subsec-ss_definition.html"><span class="num">3.1.1</span> マイクロ台の定義</a></li><li><a href="subsec-ss_operation.html"><span class="num">3.1.2</span> 層の演算に対するマイクロ台のふるまい</a></li><li><a href="subsec-involutivity.html"><span class="num">3.1.3</span> マイクロ台の包合性定理</a></li><li><a href="subsec-microlocalized_cat.html"><span class="num">3.1.4</span> 圏論的超局所化</a></li><li><a href="sect0009.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-specialization_microlocalization.html"><span class="num">3.2</span> 層の特殊化と超局所化・\(\mu hom\)函手</a></summary><ul><li><a href="subsec-specialization.html"><span class="num">3.2.1</span> 層の特殊化</a></li><li><a href="subsec-fourier_sato.html"><span class="num">3.2.2</span> Fourier–Sato変換</a></li><li><a href="subsec-microlocalization.html"><span class="num">3.2.3</span> 層の超局所化</a></li><li><a href="subsec-muhom.html"><span class="num">3.2.4</span> \(\mu hom\)函手</a></li><li><a href="sect0010.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details><summary><a href="section-constructible.html"><span class="num">3.3</span> 構成可能層</a></summary><ul><li><a href="subsec-constructible_ss.html"><span class="num">3.3.1</span> 構成可能層とマイクロ台</a></li><li><a href="subsec-stratified_morse.html"><span class="num">3.3.2</span> Stratifiedモース理論と超局所層理論</a></li><li><a href="subsec-nearby_vanishing_cycles.html"><span class="num">3.3.3</span> 近接・消滅サイクル</a></li><li><a href="subsec-characteristic_cycle.html"><span class="num">3.3.4</span> 特性サイクルと柏原の指数定理</a></li><li><a href="sect0011.html"><span class="num"></span> まとめ</a></li></ul></details></li><li><details open><summary><a href="section-QCT_simple.html"><span class="num">3.4</span> 量子化接触変換と純層・単純層</a></summary><ul><li><a href="subsec-QCT.html"><span class="num">3.4.1</span> 量子化接触変換</a></li><li><a href="subsec-pure_simple.html" aria-current="page"><span class="num">3.4.2</span> 純層および単純層</a></li><li><a href="subsec-perverse_sheaves.html"><span class="num">3.4.3</span> 偏屈層とその超局所的特徴づけ</a></li><li><a href="sect0012.html"><span class="num"></span> まとめ</a></li></ul></details></li></ul></details></li><li><a href="sect0013.html"><span class="num"></span> 参考文献</a></li></ul></details></nav><main><p class="crumbs"><a href="index.html">超局所層理論入門</a> › <a href="chapter-microlocal.html">3 超局所層理論</a> › <a href="section-QCT_simple.html">3.4 量子化接触変換と純層・単純層</a></p><div class="title-row"><h1 id="subsec:pure_simple"><span class="num">3.4.2</span> 純層および単純層</h1><button class="toggle-proofs" type="button" hidden>証明をすべて開く</button></div><article>
+
+<p>この小節ではこれまでに頻繁に現れた超局所的な障害\(\mathrm{R}\Gamma _{\{  \varphi \ge \varphi (x_0) \} }(F)_{x_0}\)がどこかの次数に集中している場合について調べます． </p>
+<h4 id="a0000000769">慣性指数</h4>
+<p>超局所的な障害\(\mathrm{R}\Gamma _{\{  \varphi \ge \varphi (x_0) \} }(F)_{x_0}\)がどこかの次数に集中している場合，次数と函数\(\varphi \)の関係は何でしょうか？もし部分多様体\(M\)と\(V \in \operatorname {Mod}(\mathbf{k})\)に対して\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X;p)\)において同型\(F \simeq V_M\)が成り立つならば，\(d\varphi (x_0)=p\)かつ\(M\)上\(x_0\)の近傍でモース的な函数に対しては</p>
+<div class="display" id="a0000000770">
+  \[  \mathrm{R}\Gamma _{\{ \varphi \ge \varphi (x_0) \} }(V_M)_{x_0} \simeq V[-\operatorname{ind}(x_0;\varphi |_M)]  \]
+</div>
+<p> となっていました（定義 <a href="subsec-microlocalized_cat.html#definition:microlocalized_category">3.1.26</a>の直後）．ここでは一般の場合にはシフト部分のモース指数がどうなるかを調べてみたいと思います． </p>
+<p>まず，モース的であるという条件を超局所的に書き直して一般化することを考えましょう．\(\varphi \colon X \to \mathbb {R}\)を\(C^\infty \)級函数，\(M\)を\(X\)の閉部分多様体としたとき，\(\varphi |_M\)がモース函数であるとは\(d\varphi \)のグラフ\(\Gamma _{d\varphi } \coloneqq \{  (x;d\varphi (x)) \mid x \in X \} \)と\(T^*_MX\)が横断的に交わることと同値です．これをもとに\(T^*X\)の錐状ラグランジュ部分多様体に対しても横断的な条件を考えます．用語を準備した方が便利なので，ここで用意します． </p>
+<section class="env env-definition" id="a0000000771"><h4 class="env-head"><span class="env-label">定義 3.4.4</span><span class="env-title">ラグランジュ部分多様体と横断的に交わる函数</span></h4><div class="env-body">
+<p> \(\Lambda \)を\(T^*X\)の錐状ラグランジュ部分多様体，\(p \in \Lambda \)とする．\(C^\infty \)級函数\(\varphi \colon X \to \mathbb {R}\)が\(p\)において\(\Lambda \)に<b class="bfseries">横断的</b>（transverse）であるとは次の2条件を満たすことをいう：</p>
+<ul class="itemize">
+<li class="labeled"><span class="item-label">(1)</span><p><span class="nobr">\(\varphi (\pi (p))=0\)，</span></p>
+</li>
+<li class="labeled"><span class="item-label">(2)</span><p>\(\Lambda \)と\(\Gamma _{d \varphi }\)は\(p\)において横断的に交わる．</p>
+</li>
+</ul>
+</div></section>
+<p>(1)の条件は本質的ではなくて，\(\{  \varphi \ge \varphi (x_0) \} \)を単に\(\{  \varphi \ge 0 \} \)と書きたいためだけのものです．上でも言ったように\(X\)の閉部分多様体\(M\)について\(\Lambda =T^*_MX\)のときは，(2)の条件は\(\pi (p)\)が\(\varphi |_M\)の非退化な臨界点であることと同値です． </p>
+<p>さて，\(\Lambda \)を\(T^*X\)の錐状ラグランジュ部分多様体，<span class="nobr">\(p \in \Lambda \)，</span>\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)として，\(p\)の近傍で\(\operatorname{SS}(F) \subset \Lambda \)であると仮定します．\(\varphi \colon X \to \mathbb {R}\)が\(p\)において\(\Lambda \)に横断的な場合に\(\mathrm{R}\Gamma _{\{  \varphi \ge 0 \} }(F)_{\pi (p)}\)に我々は興味があります．この超局所的な障害の\(\varphi \)の依存性について述べるためにシンプレクティックベクトル空間の3つのラグランジュ部分空間に関する慣性指数というものを導入します．\((E,\sigma )\)を（有限次元）シンプレクティックベクトル空間として<span class="nobr">\(\lambda _1\)，</span><span class="nobr">\(\lambda _2\)，</span>\(\lambda _3\)を3つのラグランジュ線形部分空間とします．このとき，線形空間の抽象的な直和\(\lambda _1 \oplus \lambda _2 \oplus \lambda _3\)上の2次形式\(q\)を</p>
+<div class="display" id="a0000000772">
+  \[  q(x_1,x_2,x_3) \coloneqq \sigma (x_1,x_2)+\sigma (x_2,x_3)+\sigma (x_3,x_1)  \]
+</div>
+<p> と定めて，その正の固有値の個数から負の固有値の個数を引いた符号\(\operatorname {sgn}(q)\)を\(\tau _E(\lambda _1,\lambda _2,\lambda _3)\)と定義して<b class="bfseries">慣性指数</b>（inertia index）と呼びます．これはシンプレクティック幾何におけるMaslov指数と関係があり，HörmanderがFourier積分作用素を調べる際に導入した指数と本質的に同じであることが知られています．さて，\(\varphi \colon X \to \mathbb {R}\)を\(p\)において\(\Lambda \)に横断的な\(C^\infty \)級函数とするとき，シンプレクティックベクトル空間\(T_p(T^*X)\)の3つのラグランジュ線形部分空間が次のように得られます：</p>
+<div class="display" id="a0000000773">
+  \[  \lambda _0(p) \coloneqq T_p(T^*_{\pi (p)}X), \quad \lambda _\Lambda (p) \coloneqq T_p\Lambda , \quad \lambda _\varphi (p) \coloneqq T_p\Gamma _{d\varphi }.  \]
+</div>
+<p> これらを使って</p>
+<div class="display" id="a0000000774">
+  \[  \tau _\varphi (p) \coloneqq \tau _{T_p(T^*X)}(\lambda _0(p),\lambda _\Lambda (p),\lambda _\varphi (p))  \]
+</div>
+<p> と定めます．この慣性指数はモース指数と次のように関係しています．\(X\)の閉部分多様体\(M\)に対して\(\Lambda =T^*_MX\)のとき，モースの補題により\(M\)上の局所座標\((x_1,\dots ,x_l)\)をとって\(\varphi |_M=\sum _{j=1}^l a_j x_j^2\)<span class="nobr">（\(a_j \in \mathbb {R}\setminus \{ 0\} \)）</span>と書くと</p>
+<div class="display" id="a0000000775">
+  \[  \tau _\varphi (p)=\# \{  j \mid a_j\lt 0 \}  - \# \{  j \mid a_j\gt 0 \}   \]
+</div>
+<p> となることがチェックできます．すなわち，</p>
+<div class="display" id="a0000000776">
+  \[  \tau _\varphi (p) = \operatorname{ind}(\pi (p);\varphi |_M)-(\dim M - \operatorname{ind}(\pi (p);\varphi |_M)) = 2 \cdot \operatorname{ind}(\pi (p);\varphi |_M)-\dim M  \]
+</div>
+<p> となります． </p>
+<h4 id="a0000000777">純層と単純層</h4>
+<p>さて，上の準備のもとで超局所的な障害についてもう一度考え直してみましょう．上で定義した慣性指数の分だけ超局所的な障害をシフトしておくと\(\varphi \)のとり方によらないというのが次の命題です．命題中の\(k\)の条件はシフトが整数値になるためのものです． </p>
+<section class="env env-proposition" id="proposition:microlocal_type"><h4 class="env-head"><a class="env-label" href="#proposition:microlocal_type">命題 3.4.5</a><span class="env-title">超局所的な障害の函数依存性</span></h4><div class="env-body">
+<p> \(\Lambda \)を\(T^*X\)の錐状ラグランジュ部分多様体，\(p \in \Lambda \)とする．\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)として\(p\)の近傍で\(\operatorname{SS}(F) \subset \Lambda \)と仮定する．さらに\(\varphi \colon X \to \mathbb {R}\)を\(p\)において\(\Lambda \)に横断的な\(C^\infty \)級函数とする．このとき，\(k \equiv \frac{1}{2} (\dim X + \dim (\lambda _0(p) \cap \lambda _\Lambda (p)))\) mod \(\mathbb {Z}\)を満たす\(k \in \frac{1}{2} \mathbb {Z}\)に対して，</p>
+<div class="display" id="a0000000778">
+  \[  \mathrm{R}\Gamma _{\{  \varphi \ge 0 \} }(F)_{\pi (p)}\left[k + \frac{1}{2} \tau _{\varphi }(p) \right]  \]
+</div>
+<p> は\(\varphi \)のとり方によらない．</p>
+</div></section>
+<details class="proof" id="a0000000779"><summary>証明（概略）</summary><div class="proof-body">
+<p> まず\(X\)の閉部分多様体\(M\)に対して\(\Lambda =T^*_MX\)である場合に示す．このときは命題 <a href="subsec-microlocalized_cat.html#proposition:microlocal_isom">3.1.27</a>の(ii)より\(V \in \mathsf{D}^\mathrm {b}(\mathbf{k})\)が存在して，\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X;p)\)において\(F \simeq V_M\)が成り立つ．さらに，上で述べたように\(\pi (p)\)は\(\varphi |_M\)の非退化臨界点であり，同型</p>
+<div class="display" id="a0000000780">
+  \[  \mathrm{R}\Gamma _{\{  \varphi \ge 0 \} }(F)_{\pi (p)} \simeq V [-\operatorname{ind}(\pi (p);\varphi |_M)]  \]
+</div>
+<p> が成り立つ．ここで，\(\tau _\varphi (p)=2 \cdot \operatorname{ind}(\pi (p);\varphi |_M)-\dim M\)であるから，結局</p>
+<div class="display" id="a0000000781">
+  \[  \mathrm{R}\Gamma _{\{  \varphi \ge 0 \} }(F)_{\pi (p)} \simeq V \left[-\frac{1}{2} \dim M -\frac{1}{2} \tau _\varphi (p) \right]  \]
+</div>
+<p> が得られる．よって，この場合に命題は正しい． </p>
+<p>\(\Lambda \)が一般で\(p \not\in 0_X\)の場合は量子化接触変換で上の場合に帰着する（\(p \in 0_X\)のときは別にやる）．\(p\)の近傍で定義された接触変換<span class="nobr">\(\chi \colon T^*X \to T^*X\)，</span>\(X\)の閉部分多様体<span class="nobr">\(M\)，</span>\(C^\infty \)級函数\(\psi \colon X\to \mathbb {R}\)であって，\(\chi (p)\)の近傍で\(\chi (\Lambda )=T^*_MX\)かつ\(\chi (\mathring {T}^*_{\{  \varphi =0 \} }X)=\mathring {T}^*_{\{  \psi =0 \} }X\)なるものが存在する．この\(\chi \)の量子化接触変換\(\Phi _K\)を考える．超局所化の性質（定理 <a href="subsec-microlocalization.html#theorem:microlocalization">3.2.12</a>）と\(\mu hom\)が超局所化を回復すること（命題 <a href="subsec-muhom.html#proposition:muhom_microlocalization">3.2.17</a>）から，同型</p>
+<div class="display" id="a0000000782">
+  \[  \mathrm{R}\Gamma _{\{  \varphi \ge 0 \} }(F)_{\pi (p)} \simeq \mu hom(\mathbf{k}_{\{  \varphi = 0 \} },F)_p  \]
+</div>
+<p> が成り立つ．よって，量子化接触変換が\(\mu hom\)と両立することを用いてシフトの計算を頑張ると，\(\varphi \)や\(\psi \)に依存しない\(\delta \in \frac{1}{2}\mathbb {Z}\)が存在して</p>
+<div class="display" id="a0000000783">
+  \[  \mathrm{R}\Gamma _{\{  \varphi \ge 0 \} }(F)_{\pi (p)}\left[k + \frac{1}{2} \tau _{\varphi }(p) \right] \simeq \mathrm{R}\Gamma _{\{  \psi \ge 0 \} }(\Phi _K(F))_{\pi (\chi (p))}\left[k + \frac{1}{2} \tau _{\psi }(\chi (p)) + \delta \right]  \]
+</div>
+<p> となることがチェックできる．これで証明が完了する．</p>
+</div></details>
+<section class="env env-definition" id="definition:pure_simple"><h4 class="env-head"><a class="env-label" href="#definition:pure_simple">定義 3.4.6</a><span class="env-title">純層・単純層</span></h4><div class="env-body">
+<p> \(\Lambda \)を\(T^*X\)の錐状ラグランジュ部分多様体，\(p \in \Lambda \)とする．\(F \in \mathsf{D}^\mathrm {b}(\mathbf{k}_X)\)として\(p\)の近傍で\(\operatorname{SS}(F) \subset \Lambda \)と仮定する．さらに\(\varphi \colon X \to \mathbb {R}\)を\(p\)において\(\Lambda \)に横断的な\(C^\infty \)級函数，\(d \in \frac{1}{2} \mathbb {Z}\)を\(d \equiv \frac{1}{2} \dim (\lambda _0(p) \cap \lambda _\Lambda (p))\) mod \(\mathbb {Z}\)を満たす数とする．このとき，</p>
+<div class="display" id="a0000000784">
+  \[  \mathrm{R}\Gamma _{\{  \varphi \ge 0 \} }(F)_{\pi (p)}\left[-d + \frac{1}{2} \dim X + \frac{1}{2} \tau _{\varphi }(p) \right] \simeq V  \]
+</div>
+<p> であるならば，\(F\)は\(p\)においてシフト\(d\)の<b class="bfseries">超局所的タイプ</b>（microlocal type）\(V\)を持つという．さらに，\(L \in \operatorname {Mod}(\mathbf{k})\)（複体として\(0\)次に集中しているとみる）が存在して\(V \simeq L\)のとき，\(F\)は\(p\)においてシフト\(d\)の<b class="bfseries">純</b>（pure）であるという．\(V \simeq \mathbf{k}\)であるとき，\(F\)は\(p\)においてシフト\(d\)の<b class="bfseries">単純</b>（simple）であるという．\(F\)が\(\Lambda \)に沿って純（単純）であるとはすべての\(p \in \Lambda \)に対して，\(p\)において純（単純）であることをいう．</p>
+</div></section>
+<section class="env env-example" id="a0000000785"><h4 class="env-head"><span class="env-label">例 3.4.7</span><span class="env-title">単純層の例</span></h4><div class="env-body">
+<ol class="enumerate">
+<li class="labeled"><span class="item-label">(i)</span><p>\(M\)を\(X\)の閉部分多様体とするとき，上の命題 <a href="subsec-pure_simple.html#proposition:microlocal_type">3.4.5</a>の証明の概略中の計算から\(\mathbf{k}_M\)は\(T^*_MX\)に沿ってシフト\(\frac{1}{2} \operatorname {codim}M\)の単純層である．</p>
+</li>
+<li class="labeled"><span class="item-label">(ii)</span><p>\(\psi \colon X \to \mathbb {R}\)を\(C^\infty \)級函数として，<span class="nobr">\(Z \coloneqq \{  \psi \ge 0\} \)，</span>\(U \coloneqq \{ \psi \lt 0\} \)とおく．\(d\psi (x_0) \neq 0\)なる\(x_0 \in \psi ^{-1}(0)\)をとり，\(p=(x_0;d\psi (x_0))\)とする．すると，\(p\)において\(\mathbf{k}_Z\)はシフト\(\frac{1}{2}\)の単純層であることが次数を真面目に調べることでチェックできる．\(\mathsf{D}^\mathrm {b}(\mathbf{k}_X;p)\)において\(\mathbf{k}_Z \simeq \mathbf{k}_U[1]\)であるから，\(\mathbf{k}_U\)はシフト\(-\frac{1}{2}\)の単純層である．</p>
+</li>
+<li class="labeled"><span class="item-label">(iii)</span><p>\(Z \coloneqq \{  (x_1,x_2) \in \mathbb {R}^2 \mid x_1\gt 0, -x_1^{3/2} \le x_2 \lt x_1^{3/2} \} \)として，\(\mathbf{k}_Z\)を考える．このとき，</p>
+<div class="display" id="a0000000786">
+  \[  \operatorname{SS}(\mathbf{k}_Z) \setminus 0_{\mathbb {R}^2} = \left\{  (x_1,x_2;\xi _1,\xi _2) \mid \xi _2\gt 0, x_1=(2\xi _1/3\xi _2)^2, x_2=-(2\xi _1/3\xi _2)^3 \right\}  =:\Lambda  \]
+</div>
+<p> となる（図 <a href="subsec-pure_simple.html#fig:simple_shift">3.4.1</a>を参照）．(ii)より\(\mathbf{k}_Z\)は\(\Lambda \cap \{  x_2 \lt 0\} \)でシフト\(\frac{1}{2}\)の単純層，\(\Lambda \cap \{  x_2 \gt 0\} \)でシフト\(-\frac{1}{2}\)の単純層である．さらに\((0,0;0,1)\)におけるシフトは\(0\)であることもチェックできる．このように，その近傍で余法束の形になっていない点を越える際にシフトは1だけジャンプする． </p>
+<figure id="fig:simple_shift">
+<div class="centered"><img alt="\(\mathbf{k}_Z\)のマイクロ台とシフト" class="photo" loading="lazy" src="img/MST-9.jpg" style="width:50%"/> <figcaption>
+<span class="caption_title">図</span>
+<span class="caption_ref">3.4.1</span>
+<span class="caption_text">\(\mathbf{k}_Z\)のマイクロ台とシフト</span>
+</figcaption> </div>
+</figure>
+</li>
+</ol>
+</div></section>
+<p>\(\Lambda \)が連結な場合は\(p_0 \in \Lambda \)における超局所的タイプが\(V\)ならば，任意の\(p \in \Lambda \)における超局所的タイプは\(V\)であることがチェックできます．これが第<a href="subsec-characteristic_cycle.html">3.3.4</a>小節で重複度を計算する際に\(p\)のとり方によらないといった理由です．\(\mathbf{k}\)は体なので，\(F\)が\(\Lambda \)に沿って単純であることと，同型</p>
+<div class="display" id="a0000000787">
+  \[  \mathbf{k}_\Lambda \xrightarrow {\sim }\mu hom(F,F)|_{\Lambda }  \]
+</div>
+<p> が成り立つことは同値であることもチェックできます．様々な層の演算で純層のシフトがどのように変化するかも調べることができますが，大変なのでここでは述べません．実際，既に上の命題 <a href="subsec-pure_simple.html#proposition:microlocal_type">3.4.5</a>の証明の概略中では量子化接触変換に関するシフト変化の結果が使われていました． </p>
+</article><nav class="pager" aria-label="前後のページ"><a class="prev" href="subsec-QCT.html"><small>前</small>3.4.1 量子化接触変換</a><a class="next" href="subsec-perverse_sheaves.html"><small>次</small>3.4.3 偏屈層とその超局所的特徴づけ</a></nav></main></div>
+</body>
+</html>
